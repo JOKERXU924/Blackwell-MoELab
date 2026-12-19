@@ -1,6 +1,13 @@
 # Blackwell-MoELab
 
-**OLMoE expert parallelism on two RTX 5090 GPUs.** This first release contains the EP2 consistency path, a vLLM plugin, fixed scheduling traces and an open-loop benchmark. It covers one model and a single host. The research question is whether tuning expert execution and inter-GPU communication can reduce queueing without changing greedy outputs.
+Two independent inference experiments on RTX 5090 GPUs.
+
+|Module|Model|Start here|
+|---|---|---|
+|v0.2.0 · Native C++/CUDA, one GPU|Qwen3-0.6B FP32|[Build, test and benchmark](engine/README.md) · [Results](engine/RESULTS.md)|
+|v0.1.0 · vLLM EP2, two GPUs|OLMoE BF16|[Replay and capacity](#reproduce) · [Results](results/points.csv)|
+
+Use separate environments for these modules. The rest of this page describes EP2.
 
 [中文说明](README.zh-CN.md) · [Measurements](results/points.csv) · [Reverse-order check](results/paired_points.csv) · [Replay errors](results/replay.csv) · [Apache-2.0](LICENSE)
 

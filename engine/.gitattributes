@@ -1,0 +1,3 @@
+*.json -text
+vendor/json.hpp -text
+*.csv -text

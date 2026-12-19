@@ -6,3 +6,8 @@ OLMoE, distributed and scheduler interfaces. vLLM is a separate dependency
 under Apache-2.0. The PyTorch, Triton, NVIDIA and model distributions remain
 subject to their own licenses. No model weights or upstream binaries are bundled.
 See README.md for sources and attribution.
+
+The standalone engine uses NVIDIA CUDA and cuBLAS, OpenSSL and the Qwen3
+model architecture. Transformers is used only for offline reference checks.
+engine/vendor/json.hpp is nlohmann/json v3.11.3 by Niels Lohmann and
+contributors. See engine/vendor/LICENSE.MIT and the original file header.

@@ -1,0 +1,27 @@
+{
+  "torch": "2.8.0+cu128",
+  "transformers": "5.12.1",
+  "device": "cuda:0",
+  "diagnostic": false,
+  "tensors": 19779,
+  "failed_tensors": 0,
+  "failed_elements": 0,
+  "elements": 95866304,
+  "greedy": {
+    "cached_tokens": 10,
+    "generated_ids": [
+      25,
+      330,
+      34,
+      23817
+    ],
+    "stop_reason": "length"
+  },
+  "reference_ids": [
+    25,
+    330,
+    34,
+    23817
+  ],
+  "mask_and_cache_prefix": "PASS"
+}

@@ -1,6 +1,13 @@
 # Blackwell-MoELab
 
-首版公开双 RTX 5090 上的 OLMoE BF16 专家并行实验。仓库包含可安装的 vLLM 插件、Triton 专家计算、投影一致性控制、两套调度重放、固定开环负载与统计结果。
+本仓库包含两套可独立复现的 RTX 5090 推理实验。
+
+|模块|模型|入口|
+|---|---|---|
+|v0.2.0 · 单卡 C++/CUDA 引擎|Qwen3-0.6B FP32|[一键构建与验证](engine/README.zh-CN.md) · [实测报告](engine/RESULTS.md)|
+|v0.1.0 · 双卡 vLLM EP2|OLMoE BF16|[重放与容量测试](README.md#reproduce) · [实测结果](results/points.csv)|
+
+两套模块分别安装依赖。以下内容介绍 EP2。
 
 [安装和复现](README.md#reproduce) · [完整测量表](results/points.csv) · [反序复测](results/paired_points.csv) · [重放误差](results/replay.csv)
 

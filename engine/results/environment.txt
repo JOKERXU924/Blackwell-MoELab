@@ -1,0 +1,39 @@
+2026-12-19T08:30:04Z
+cmake version 3.22.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Cpus_allowed_list:	52
+21c8a7b6dc7895e117e72a902b80f165c3fd0adbc9fd2ecbf35bcc007131b47a  model.cu
+56fb72b3b3a3cedb7c38a1999bffc06856a8f226e29c0f79a6adfff844c7bd88  bench.cpp
+d34b1c0f91ad896b6980cc66c691cd02bfdb8d5c356075db4daf73dbd0f024ce  cli.cpp
+bda4ef2f8f9821a59873e3d0fee8cb1f4d0b0be366e63731168c1d1cdf097ec1  layers.cpp
+bb96cf31997b5d031c6c0486e0acbcd95642cf8f6baddb2b0440f8693f8a5955  weights.cpp
+037cfc0917b66852d7e87b444df19b3a91bf8bccee947375e0aeb5e618e3c7ba  calls.hpp
+42d9a7e352686476dc793f3eceb98995d7829e34601a6f861aa264024d0574c2  inv_freq.hpp
+b329cb2f3b49b5ec90542762552003a133b3560758d8385e748873e50d83713e  model.hpp
+969e714d7fb22b5a3d5991ff3071ca266b787a428ab04915dea180348d524309  attention.cuh
+39c8dc4c39f0115e04146d41475036f6f942a03bb9e8ac69ab8433d5d928c377  mask_test.cuh
+7514783558653b76c420bfaa11372a5d73428d535a1674aae6e81b4a9c6b4c04  audit.py
+cec9bacca0f362e37bbdd07768310a422d22c71834ffbbc81b7b29e20d6dcf44  common.py
+4256e38f31db718d13f0c179cc121ee4447bf694d23113522640dce0f13c2edf  compare.py
+b9135be55b5d558a2d670039bdf12d229ce562b975d5d30b12402b58e071a5ca  stream_export.py
+9c35b46bc51eb5779664bd3ff98c28017e7ea26dc05682bdf8264d8e1daa3c0d  summarize.py
+fa4b1d8d0c072694c3fc5f583dbbf56709bba59565f471a7d9a08fd994218fe4  tokens.py
+65a19ee16ff64389fe8bd753b7a80a0527c336ce67ab415819187005233405e9  weight_reader.py
+93373bbb2914cb2f04a1a1dee2fded5b34570a7d13227e818c6aed58476367bb  eos-ids.json
+debb4025e8b6f40148dd17150b90dcd255c833ee8bd5e473d53fb9bc86cd9e18  plan.json
+5e87da260a1163abaa85363faf72c8bed3be3c4f0a3add947f57080c6cd15f20  spec.json
+debb4025e8b6f40148dd17150b90dcd255c833ee8bd5e473d53fb9bc86cd9e18  teachers.json
+7ede6e3b47249a93030580c31cc7a30a710709ac4b8e7cdca9b942093ca158d4  CMakeLists.txt
+ea5507a3f18df950d2d9a3730ad82c7c97386805e826fd0b0b5916bf2406458f  reproduce.sh
+9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6  vendor/json.hpp

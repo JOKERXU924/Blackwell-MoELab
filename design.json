@@ -1,0 +1,23 @@
+{
+  "sweep": [
+    10,
+    11,
+    12
+  ],
+  "cycles": 3,
+  "confirm_cycles": 6,
+  "trim": 25,
+  "queue_segment": 30,
+  "drift_ms": 100,
+  "knee_ms": 50,
+  "min_complete": 0.95,
+  "attempts": 4,
+  "refine_step": 1,
+  "arms": [
+    "graph",
+    "mixed",
+    "fusion",
+    "expert",
+    "local"
+  ]
+}

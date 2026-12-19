@@ -1,0 +1,12 @@
+runs/
+*.f32
+*.log
+*.egg-info/
+__pycache__/
+build/
+dist/
+.venv/
+.env
+*.safetensors
+*.pt
+*.bin

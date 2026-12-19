@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blackwell-moelab"
+version = "0.1.0"
+description = "OLMoE EP2 consistency and open-loop capacity experiments on a two-GPU host"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+dependencies = ["torch==2.8.0", "triton==3.4.0", "vllm==0.11.0", "aiohttp"]
+
+[project.entry-points."vllm.general_plugins"]
+moelab_ep = "moelab_ep:register"
+queue17 = "queue17:register"
+
+[tool.setuptools]
+packages = ["moelab_ep"]
+py-modules = ["parity", "stable", "queue17"]

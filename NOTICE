@@ -1,0 +1,8 @@
+Blackwell-MoELab
+Copyright 2026 Blackwell-MoELab contributors
+
+This research extension uses vLLM's public plugin loader and version-specific
+OLMoE, distributed and scheduler interfaces. vLLM is a separate dependency
+under Apache-2.0. The PyTorch, Triton, NVIDIA and model distributions remain
+subject to their own licenses. No model weights or upstream binaries are bundled.
+See README.md for sources and attribution.

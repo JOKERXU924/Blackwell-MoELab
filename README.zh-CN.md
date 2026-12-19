@@ -1,0 +1,37 @@
+# Blackwell-MoELab
+
+首版公开双 RTX 5090 上的 OLMoE BF16 专家并行实验。仓库包含可安装的 vLLM 插件、Triton 专家计算、投影一致性控制、两套调度重放、固定开环负载与统计结果。
+
+[安装和复现](README.md#reproduce) · [完整测量表](results/points.csv) · [反序复测](results/paired_points.csv) · [重放误差](results/replay.csv)
+
+## 主要结果
+
+在同一台跨 NUMA 节点的双卡主机上，保留混合投影分组与专家融合，设置 `NCCL_SHM_LOCALITY=1`。最高通过两轮判据的到达率从 11 升到 15 请求/秒。各自容量档的实测输出吞吐从 369.25 升到 503.52 token/s。16 请求/秒仍有持续积压。
+
+|固定 12 请求/秒，长复测|原配置 expert|优化配置 local|
+|---|---:|---:|
+|调度排队 P95|632.82 ms|0.27 ms|
+|首 token 延迟 P95|736.63 ms|64.72 ms|
+|每输出 token 时间中位数|20.15 ms|9.76 ms|
+|64 token 长输出端到端 P95|2020.14 ms|728.00 ms|
+|满足全部时延目标的请求/秒|2.64|12.00|
+
+各档连续发送 300 条，扣除头尾各 25 条后按计划到达的 250 条统计达标率。目标同时要求 TTFT ≤350 ms、TPOT ≤35 ms 和 E2E ≤1300 ms。原配置 55 条达标，优化配置 250 条达标。调换启动顺序后再次测得 1.73 和 12.00 请求/秒。无效重试保留在表中。
+
+这些结果仅覆盖指定硬件、NCCL 2.27.3 和周期性合成请求。相同配置以往在临界档也出现过波动。建议在目标主机上逐项复测。不要将这里的收益解释为相对原生 vLLM 的加速。
+
+## 如何验证
+
+在仓库根目录执行 `python -m unittest -v`，仅依赖 Python 标准库。双卡测试需要 Linux、Python 3.12、两张空闲 RTX 5090 和固定版本的 OLMoE 模型。先按[英文说明](README.md#reproduce)安装依赖并设置 OLMOE，随后依次运行
+
+```bash
+bash run.sh local smoke
+bash run.sh expert bench
+bash run.sh local bench
+```
+
+每次运行都从头计算 eager BMM 参考。base 和 direct 各重放 150 条，逐行比较全词表 logits，并检查生成 ID 和两卡实际 Graph 回放次数。运行目录中保留较大的浮点文件。基准请求发送至本机 18751 端口，退出时关闭本次服务。
+
+首版聚焦 EP2 核心。历史表中的 trim、fix、tile 是未采用的实验分支，不在首版运行入口内。独立通信测试中复制引擎候选曾超时。原实验重放结束时有 Python 共享内存清理告警。未公开模型权重、个人数据、原始请求日志、机器标识或大体积 logits。
+
+代码采用 [Apache-2.0](LICENSE)。上游框架、通信库和模型的贡献范围与链接见 [Attribution](README.md#attribution)。

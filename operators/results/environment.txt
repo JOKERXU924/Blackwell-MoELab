@@ -1,0 +1,18 @@
+2026-12-19T15:20:10Z
+cmake version 3.22.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+Cpus_allowed_list:	52
+9bd3a44458205671eab191520137d00c01b3700f21f794f855b041eaeea2b27d  CMakeLists.txt
+53a412319ec2611945f5656d1a8f02ae3d1f80915697050d104a7a765a82e05b  bench.cu
+e7d17ae965db879a012508ae3232d8bd85f3015a09fa4da85c449d7468bc2ca8  half.cuh
+6944e94e3aab11b2393faaef507d1d01988f766a719d40a59e70c3ac0d3e0a00  calls.hpp
+9b5b4bf9533e45a3abd81d2a0311f8dd9f65da23fd34bc2cdc2710fd6abc5163  freeze.py
+3caf54a71f11534756a5d444caed1f463d3b0301c17f688ec88b1a3dde1df4de  stats.py
+8786f5666e2622515409ec6f381affaef693d7453c6372d3073750fdc47ec517  reproduce.sh
+0034f48a215438a3be4f1101b06238f865bf7473b06a4233f1172141488a0ff0  shapes.csv

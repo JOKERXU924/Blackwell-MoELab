@@ -1,9 +1,10 @@
 # Blackwell-MoELab
 
-Two independent inference experiments on RTX 5090 GPUs.
+Three independent inference experiments on RTX 5090 GPUs.
 
 |Module|Model|Start here|
 |---|---|---|
+|CUDA operator lab · one GPU|Qwen3-0.6B shapes, FP32 and FP16 inputs|[Reproduce](operators/README.md) · [Results and model rejection](operators/RESULTS.md)|
 |v0.2.0 · Native C++/CUDA, one GPU|Qwen3-0.6B FP32|[Build, test and benchmark](engine/README.md) · [Results](engine/RESULTS.md)|
 |v0.1.0 · vLLM EP2, two GPUs|OLMoE BF16|[Replay and capacity](#reproduce) · [Results](results/points.csv)|
 

@@ -1,13 +1,14 @@
 # Blackwell-MoELab
 
-本仓库包含两套可独立复现的 RTX 5090 推理实验。
+本仓库包含三套可独立复现的 RTX 5090 推理实验。
 
 |模块|模型|入口|
 |---|---|---|
+|单卡 CUDA 算子实验室|Qwen3-0.6B 形状，FP32 与 FP16 输入|[一键复现](operators/README.zh-CN.md) · [实测和整模超差](operators/RESULTS.md)|
 |v0.2.0 · 单卡 C++/CUDA 引擎|Qwen3-0.6B FP32|[一键构建与验证](engine/README.zh-CN.md) · [实测报告](engine/RESULTS.md)|
 |v0.1.0 · 双卡 vLLM EP2|OLMoE BF16|[重放与容量测试](README.md#reproduce) · [实测结果](results/points.csv)|
 
-两套模块分别安装依赖。以下内容介绍 EP2。
+三套模块分别安装依赖。以下内容介绍 EP2。
 
 [安装和复现](README.md#reproduce) · [完整测量表](results/points.csv) · [反序复测](results/paired_points.csv) · [重放误差](results/replay.csv)
 

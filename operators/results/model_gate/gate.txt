@@ -1,0 +1,6 @@
+fp_candidate.csv tensors 19779 outside 117 logits_max 2.19345e-05 top1_diff 0
+custom launches 3388
+fp_candidate rejected by strict FP32 gate, keeping cuBLAS
+wmma_diagnostic.csv tensors 19779 outside 69171531 logits_max 0.0233402 top1_diff 0
+custom launches 3743
+wmma_diagnostic rejected by strict FP32 gate, keeping cuBLAS

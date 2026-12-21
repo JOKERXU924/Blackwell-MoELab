@@ -1,0 +1,38 @@
+The bookshop opened at eight each morning. Before the first customer arrived, Mira checked the orders that had come in overnight, unpacked a carton of maps, and put a small bowl of water outside for the dog that followed the postman.
+
+A clock on the station wall showed eleven minutes past four. The train was already moving when the conductor noticed a red scarf on the platform. He wrote down the number of the carriage and asked the next station to call back.
+
+In a controlled experiment, the investigator changes one factor at a time while keeping other conditions as similar as possible. A result that disappears on repetition deserves the same careful record as a result that confirms the original hypothesis.
+
+If a rectangle has sides of length three and four, its area is twelve square units. Its diagonal divides it into two congruent right triangles. The length of the diagonal is the square root of the sum of nine and sixteen.
+
+For an empty list, the sum is zero. To add the elements of a nonempty list, start with the first element and then add each remaining element in turn. This algorithm visits every element exactly once and requires a constant amount of additional space.
+
+The following Python function counts the occurrences of a word in a sequence.
+def count_word(words, target):
+    count = 0
+    for word in words:
+        if word == target:
+            count += 1
+    return count
+
+A user reports that a scheduled backup failed last night. The operator first checks the available disk space, then verifies the timestamp of the last successful backup. After restoring a sample file, the operator compares its checksum with the original.
+
+A cache stores recently used data near the processor. When two requests share a prefix, some of the stored keys and values can be reused. The number of tokens that need to be processed depends on the length of the shared prefix and the block size.
+
+Question: Why does the moon look bright at night?
+Answer: The moon reflects sunlight. As the moon moves around the Earth, an observer sees different fractions of its illuminated surface. These changes are known as the phases of the moon.
+
+The rain stopped shortly before dawn. From the kitchen window I could see a narrow band of light between the hills and the clouds. A bicycle leaned against the garden fence, its wheels still wet from the night before.
+
+早晨六点，渔船陆续离开港口。码头上的工人把昨天修好的渔网叠起来，放进一个蓝色的箱子里。远处的灯塔还亮着，海面上已经能看见细小的波纹。
+
+为了比较两种计算方法，研究人员固定输入数据和随机种子，分别记录运行时间与内存占用。实验完成后，他们重新加载原始数据，逐项核对输出，并将不符合预期的样本单独保存。
+
+A clay pot loses water slowly through tiny pores in its surface. Evaporation carries heat away from the pot. The effect is strongest in dry air, while humid conditions reduce the rate at which water evaporates.
+
+The museum keeps its oldest letters in shallow drawers. Visitors may read a digital copy in the reading room. To protect the ink from light, the original pages are displayed for only a few weeks each year.
+
+A delivery truck leaves the warehouse with thirty boxes. At the first stop the driver unloads eight boxes and picks up three more. At the second stop the driver delivers five boxes. The truck now carries twenty boxes.
+
+When a program reads a file in chunks, it must also handle the last chunk, which may be shorter than the others. The reader should check the number of bytes actually returned before passing the buffer to the next stage.

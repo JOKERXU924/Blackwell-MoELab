@@ -1,0 +1,3 @@
+mode,bad,n,diff,cold_hot_equal
+native,0,55,[],True
+apc,0,55,[],False

@@ -1,0 +1,19 @@
+2026-12-20T05:42:58Z
+index, name, driver_version
+1, NVIDIA GeForce RTX 5090, 580.105.08
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+988445eed491deefe0ec6361f764d86d76ea7114c11ecc3e6ad0095130edf6f6  lifecycle.cpp
+f234409c17eae5213e5e6026c00e6d13f50877866fe7d4bf44772ea00338fd0d  requests.cpp
+9c13b81cc141f90651a6302edb2e400b125377f70c23129470481f4a9f9109a1  requests.hpp
+9f376a5858851afb1a5df630cf077a794d7ee20b0d9e87901c09c0001da51c8b  audit.awk
+f9a9c3640e3685e168e517f80bdaa44b208b44a4e9d6fd18171c6ac44eb3dfe6  reproduce.sh
+e5af3163ad006c700faf11884246248e6563dfbdf8814e4d1b1e051c634cb8d4  CMakeLists.txt
+21c8a7b6dc7895e117e72a902b80f165c3fd0adbc9fd2ecbf35bcc007131b47a  ../engine/model.cu
+b329cb2f3b49b5ec90542762552003a133b3560758d8385e748873e50d83713e  ../engine/model.hpp
+bb96cf31997b5d031c6c0486e0acbcd95642cf8f6baddb2b0440f8693f8a5955  ../engine/weights.cpp
+7ede6e3b47249a93030580c31cc7a30a710709ac4b8e7cdca9b942093ca158d4  ../engine/CMakeLists.txt
+843f712d5e052361026f7e13f59f498b6a964bd715ad52d688f5610928b40e74  -

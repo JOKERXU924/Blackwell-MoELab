@@ -1,14 +1,15 @@
 # Blackwell-MoELab
 
-本仓库包含三套可独立复现的 RTX 5090 推理实验。
+**v0.4.0** · [许可与脱敏审查](RELEASE_AUDIT.md) · [逐文件清单](FILE_REVIEW.csv) · [研究交接与限制](RESEARCH.md) · [KV 生命周期](kv/README.zh-CN.md) · [权重转换和专家复测](research/README.zh-CN.md)。
 
 |模块|模型|入口|
 |---|---|---|
-|单卡 CUDA 算子实验室|Qwen3-0.6B 形状，FP32 与 FP16 输入|[一键复现](operators/README.zh-CN.md) · [实测和整模超差](operators/RESULTS.md)|
+|v0.4.0 · KV 管理、流式转换和分组专家|Qwen3-0.6B FP32、OLMoE BF16|[KV 测试](kv/README.zh-CN.md) · [复现](research/README.zh-CN.md) · [证据索引](RESEARCH.md)|
+|v0.3.0 · 单卡 CUDA 算子实验室|Qwen3-0.6B 形状，FP32 与 FP16 输入|[一键复现](operators/README.zh-CN.md) · [实测和整模超差](operators/RESULTS.md)|
 |v0.2.0 · 单卡 C++/CUDA 引擎|Qwen3-0.6B FP32|[一键构建与验证](engine/README.zh-CN.md) · [实测报告](engine/RESULTS.md)|
 |v0.1.0 · 双卡 vLLM EP2|OLMoE BF16|[重放与容量测试](README.md#reproduce) · [实测结果](results/points.csv)|
 
-三套模块分别安装依赖。以下内容介绍 EP2。
+各模块分别安装依赖。以下内容介绍 EP2。
 
 [安装和复现](README.md#reproduce) · [完整测量表](results/points.csv) · [反序复测](results/paired_points.csv) · [重放误差](results/replay.csv)
 

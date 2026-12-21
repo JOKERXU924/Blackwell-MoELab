@@ -1,0 +1,1 @@
+{"kl_nats":0.02,"ppl_ratio":1.05,"nonfinite":0,"grouped_vs_dequant_exact":true,"primary_group":64,"sensitivity_group":16,"warmups":2,"repeats":7,"lengths":[32,256],"output_tokens":16,"seed":5090,"max_len":1024,"kv_blocks":80}

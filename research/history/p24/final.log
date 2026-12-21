@@ -1,0 +1,19 @@
+Frozen files verified
+fullqkv first change None first router set None logits [('bad', 0), ('topdiff', 0), ('n', 846)]
+decode bad 0
+PASS {'pending': 0, 'grants': 0, 'acked': True, 'P_free': 255, 'P_missing': 0, 'D_free': 255, 'D_missing': 0, 'incomplete': 0, 'completed_pd': 70}
+native 0 55 [] True
+apc 0 55 [] True
+cross-APC, all completed cases passed
+cuda PASS
+fullqkv PASS
+decode PASS
+pd PASS
+aligned PASS
+legacy BLOCKED ValueError('P17-20261218T142412-quality-single-tp failed')
+tp BLOCKED ValueError('teacher-forced mismatch')
+epnative BLOCKED ValueError('teacher-forced mismatch')
+exact BLOCKED ValueError('teacher-forced mismatch')
+cpu BLOCKED ValueError('CPU full trajectory differs')
+apc BLOCKED ValueError('ngram/APC mismatch')
+PASS selected paths and regression rejection tests

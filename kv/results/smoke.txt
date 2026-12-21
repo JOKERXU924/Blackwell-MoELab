@@ -1,0 +1,11 @@
+seed=20261215 rounds=1 weights=2384199680
+PASS bounds, exhaustion, duplicate batch, terminal, stale generation 1 -> 2
+PASS cancelled owner=0 retiring=1 pending=1 blocked reuse until consumer event
+PASS injected failure committed=2, rollback by discard, reallocation, failure during consumer
+PASS last owner outlives pool facade, drains pending consumer
+batch 1 order 102 101 100
+batch 2 order 101 102
+batch 3 order 102
+round 0 checks=9 active=0 reserved=16515072
+PASS churn replacements=3 cancelled=1 injected=1 completed=1 stale_rejections=6 peer_KV_checks=9 async_release=1
+PASS checks=16 KV_bytes=16515072 logits_elements=2430976 final_resources=0

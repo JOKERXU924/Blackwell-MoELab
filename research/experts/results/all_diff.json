@@ -1,0 +1,1125 @@
+{
+  "first": [],
+  "steps": [
+    {
+      "length": 5,
+      "step": 0,
+      "native": {
+        "ids": [
+          7785,
+          1925
+        ],
+        "values": [
+          14.625,
+          11.75
+        ],
+        "gap": 2.875
+      },
+      "custom": {
+        "ids": [
+          7785,
+          1925
+        ],
+        "values": [
+          14.625,
+          11.75
+        ],
+        "gap": 2.875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999998,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 5,
+      "step": 1,
+      "native": {
+        "ids": [
+          15,
+          13
+        ],
+        "values": [
+          16.75,
+          16.0
+        ],
+        "gap": 0.75
+      },
+      "custom": {
+        "ids": [
+          15,
+          13
+        ],
+        "values": [
+          16.75,
+          16.0
+        ],
+        "gap": 0.75
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 5,
+      "step": 2,
+      "native": {
+        "ids": [
+          187,
+          380
+        ],
+        "values": [
+          14.6875,
+          14.1875
+        ],
+        "gap": 0.5
+      },
+      "custom": {
+        "ids": [
+          187,
+          380
+        ],
+        "values": [
+          14.6875,
+          14.1875
+        ],
+        "gap": 0.5
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 5,
+      "step": 3,
+      "native": {
+        "ids": [
+          187,
+          510
+        ],
+        "values": [
+          18.0,
+          16.0
+        ],
+        "gap": 2.0
+      },
+      "custom": {
+        "ids": [
+          187,
+          510
+        ],
+        "values": [
+          18.0,
+          16.0
+        ],
+        "gap": 2.0
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 5,
+      "step": 4,
+      "native": {
+        "ids": [
+          510,
+          33639
+        ],
+        "values": [
+          17.75,
+          16.75
+        ],
+        "gap": 1.0
+      },
+      "custom": {
+        "ids": [
+          510,
+          33639
+        ],
+        "values": [
+          17.75,
+          16.75
+        ],
+        "gap": 1.0
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999998,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 5,
+      "step": 5,
+      "native": {
+        "ids": [
+          14731,
+          3072
+        ],
+        "values": [
+          12.875,
+          12.6875
+        ],
+        "gap": 0.1875
+      },
+      "custom": {
+        "ids": [
+          14731,
+          3072
+        ],
+        "values": [
+          12.875,
+          12.6875
+        ],
+        "gap": 0.1875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 5,
+      "step": 6,
+      "native": {
+        "ids": [
+          273,
+          908
+        ],
+        "values": [
+          19.125,
+          16.875
+        ],
+        "gap": 2.25
+      },
+      "custom": {
+        "ids": [
+          273,
+          908
+        ],
+        "values": [
+          19.125,
+          16.875
+        ],
+        "gap": 2.25
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 5,
+      "step": 7,
+      "native": {
+        "ids": [
+          6181,
+          253
+        ],
+        "values": [
+          20.125,
+          12.75
+        ],
+        "gap": 7.375
+      },
+      "custom": {
+        "ids": [
+          6181,
+          253
+        ],
+        "values": [
+          20.125,
+          12.75
+        ],
+        "gap": 7.375
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 17,
+      "step": 0,
+      "native": {
+        "ids": [
+          1347,
+          41614
+        ],
+        "values": [
+          13.4375,
+          13.125
+        ],
+        "gap": 0.3125
+      },
+      "custom": {
+        "ids": [
+          1347,
+          41614
+        ],
+        "values": [
+          13.4375,
+          13.125
+        ],
+        "gap": 0.3125
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 17,
+      "step": 1,
+      "native": {
+        "ids": [
+          247,
+          271
+        ],
+        "values": [
+          13.25,
+          11.625
+        ],
+        "gap": 1.625
+      },
+      "custom": {
+        "ids": [
+          247,
+          271
+        ],
+        "values": [
+          13.25,
+          11.625
+        ],
+        "gap": 1.625
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999999,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 17,
+      "step": 2,
+      "native": {
+        "ids": [
+          13283,
+          3711
+        ],
+        "values": [
+          12.1875,
+          11.1875
+        ],
+        "gap": 1.0
+      },
+      "custom": {
+        "ids": [
+          13283,
+          3711
+        ],
+        "values": [
+          12.1875,
+          11.1875
+        ],
+        "gap": 1.0
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 17,
+      "step": 3,
+      "native": {
+        "ids": [
+          6604,
+          2829
+        ],
+        "values": [
+          14.3125,
+          14.3125
+        ],
+        "gap": 0.0
+      },
+      "custom": {
+        "ids": [
+          6604,
+          2829
+        ],
+        "values": [
+          14.3125,
+          14.3125
+        ],
+        "gap": 0.0
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 17,
+      "step": 4,
+      "native": {
+        "ids": [
+          31994,
+          4254
+        ],
+        "values": [
+          13.6875,
+          13.0625
+        ],
+        "gap": 0.625
+      },
+      "custom": {
+        "ids": [
+          31994,
+          4254
+        ],
+        "values": [
+          13.6875,
+          13.0625
+        ],
+        "gap": 0.625
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 17,
+      "step": 5,
+      "native": {
+        "ids": [
+          15,
+          13
+        ],
+        "values": [
+          15.5625,
+          13.375
+        ],
+        "gap": 2.1875
+      },
+      "custom": {
+        "ids": [
+          15,
+          13
+        ],
+        "values": [
+          15.5625,
+          13.375
+        ],
+        "gap": 2.1875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999998,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 17,
+      "step": 6,
+      "native": {
+        "ids": [
+          380,
+          187
+        ],
+        "values": [
+          13.375,
+          12.1875
+        ],
+        "gap": 1.1875
+      },
+      "custom": {
+        "ids": [
+          380,
+          187
+        ],
+        "values": [
+          13.375,
+          12.1875
+        ],
+        "gap": 1.1875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999999,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 17,
+      "step": 7,
+      "native": {
+        "ids": [
+          10149,
+          24720
+        ],
+        "values": [
+          13.875,
+          13.6875
+        ],
+        "gap": 0.1875
+      },
+      "custom": {
+        "ids": [
+          10149,
+          24720
+        ],
+        "values": [
+          13.875,
+          13.6875
+        ],
+        "gap": 0.1875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999998,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 65,
+      "step": 0,
+      "native": {
+        "ids": [
+          11897,
+          10173
+        ],
+        "values": [
+          20.875,
+          12.875
+        ],
+        "gap": 8.0
+      },
+      "custom": {
+        "ids": [
+          11897,
+          10173
+        ],
+        "values": [
+          20.875,
+          12.875
+        ],
+        "gap": 8.0
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 65,
+      "step": 1,
+      "native": {
+        "ids": [
+          4116,
+          1051
+        ],
+        "values": [
+          18.375,
+          10.5
+        ],
+        "gap": 7.875
+      },
+      "custom": {
+        "ids": [
+          4116,
+          1051
+        ],
+        "values": [
+          18.375,
+          10.5
+        ],
+        "gap": 7.875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999999,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 65,
+      "step": 2,
+      "native": {
+        "ids": [
+          15,
+          13
+        ],
+        "values": [
+          18.375,
+          12.4375
+        ],
+        "gap": 5.9375
+      },
+      "custom": {
+        "ids": [
+          15,
+          13
+        ],
+        "values": [
+          18.375,
+          12.4375
+        ],
+        "gap": 5.9375
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 65,
+      "step": 3,
+      "native": {
+        "ids": [
+          187,
+          329
+        ],
+        "values": [
+          14.8125,
+          13.5
+        ],
+        "gap": 1.3125
+      },
+      "custom": {
+        "ids": [
+          187,
+          329
+        ],
+        "values": [
+          14.8125,
+          13.5
+        ],
+        "gap": 1.3125
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 65,
+      "step": 4,
+      "native": {
+        "ids": [
+          187,
+          19
+        ],
+        "values": [
+          17.5,
+          15.6875
+        ],
+        "gap": 1.8125
+      },
+      "custom": {
+        "ids": [
+          187,
+          19
+        ],
+        "values": [
+          17.5,
+          15.6875
+        ],
+        "gap": 1.8125
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999999,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 65,
+      "step": 5,
+      "native": {
+        "ids": [
+          32869,
+          510
+        ],
+        "values": [
+          16.5,
+          16.375
+        ],
+        "gap": 0.125
+      },
+      "custom": {
+        "ids": [
+          32869,
+          510
+        ],
+        "values": [
+          16.5,
+          16.375
+        ],
+        "gap": 0.125
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 65,
+      "step": 6,
+      "native": {
+        "ids": [
+          436,
+          27
+        ],
+        "values": [
+          17.125,
+          17.125
+        ],
+        "gap": 0.0
+      },
+      "custom": {
+        "ids": [
+          436,
+          27
+        ],
+        "values": [
+          17.125,
+          17.125
+        ],
+        "gap": 0.0
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 65,
+      "step": 7,
+      "native": {
+        "ids": [
+          380,
+          831
+        ],
+        "values": [
+          17.625,
+          17.125
+        ],
+        "gap": 0.5
+      },
+      "custom": {
+        "ids": [
+          380,
+          831
+        ],
+        "values": [
+          17.625,
+          17.125
+        ],
+        "gap": 0.5
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 128,
+      "step": 0,
+      "native": {
+        "ids": [
+          329,
+          187
+        ],
+        "values": [
+          16.25,
+          14.9375
+        ],
+        "gap": 1.3125
+      },
+      "custom": {
+        "ids": [
+          329,
+          187
+        ],
+        "values": [
+          16.25,
+          14.9375
+        ],
+        "gap": 1.3125
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 0.9999999999999999,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 128,
+      "step": 1,
+      "native": {
+        "ids": [
+          24720,
+          12874
+        ],
+        "values": [
+          19.375,
+          13.1875
+        ],
+        "gap": 6.1875
+      },
+      "custom": {
+        "ids": [
+          24720,
+          12874
+        ],
+        "values": [
+          19.375,
+          13.1875
+        ],
+        "gap": 6.1875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 128,
+      "step": 2,
+      "native": {
+        "ids": [
+          9563,
+          48169
+        ],
+        "values": [
+          17.75,
+          11.0
+        ],
+        "gap": 6.75
+      },
+      "custom": {
+        "ids": [
+          9563,
+          48169
+        ],
+        "values": [
+          17.75,
+          11.0
+        ],
+        "gap": 6.75
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 128,
+      "step": 3,
+      "native": {
+        "ids": [
+          10149,
+          187
+        ],
+        "values": [
+          21.25,
+          11.3125
+        ],
+        "gap": 9.9375
+      },
+      "custom": {
+        "ids": [
+          10149,
+          187
+        ],
+        "values": [
+          21.25,
+          11.3125
+        ],
+        "gap": 9.9375
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 128,
+      "step": 4,
+      "native": {
+        "ids": [
+          285,
+          187
+        ],
+        "values": [
+          21.25,
+          12.375
+        ],
+        "gap": 8.875
+      },
+      "custom": {
+        "ids": [
+          285,
+          187
+        ],
+        "values": [
+          21.25,
+          12.375
+        ],
+        "gap": 8.875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 128,
+      "step": 5,
+      "native": {
+        "ids": [
+          2193,
+          187
+        ],
+        "values": [
+          22.125,
+          13.0625
+        ],
+        "gap": 9.0625
+      },
+      "custom": {
+        "ids": [
+          2193,
+          187
+        ],
+        "values": [
+          22.125,
+          13.0625
+        ],
+        "gap": 9.0625
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 128,
+      "step": 6,
+      "native": {
+        "ids": [
+          432,
+          281
+        ],
+        "values": [
+          20.875,
+          12.6875
+        ],
+        "gap": 8.1875
+      },
+      "custom": {
+        "ids": [
+          432,
+          281
+        ],
+        "values": [
+          20.875,
+          12.6875
+        ],
+        "gap": 8.1875
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    },
+    {
+      "length": 128,
+      "step": 7,
+      "native": {
+        "ids": [
+          3541,
+          187
+        ],
+        "values": [
+          22.375,
+          12.375
+        ],
+        "gap": 10.0
+      },
+      "custom": {
+        "ids": [
+          3541,
+          187
+        ],
+        "values": [
+          22.375,
+          12.375
+        ],
+        "gap": 10.0
+      },
+      "metrics": {
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "relative_l2": 0.0,
+        "peak_scaled": 0.0,
+        "cos_min": 1.0,
+        "pass": true
+      },
+      "same": true
+    }
+  ]
+}

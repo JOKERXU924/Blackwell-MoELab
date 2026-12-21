@@ -1,0 +1,7 @@
+tag,requests,tokens,forks,rows,maxabs,rel_l2,cos,rank0_graphs,rank1_graphs
+bmm_base,150,5040,0,5040,0.0,0.0,1.0,0,0
+bmm_direct,150,5040,0,5043,0.0,0.0,1.0,0,0
+graph_base,150,5040,0,5040,0.0,0.0,1.0,600,600
+graph_direct,150,5040,0,5043,0.0,0.0,1.0,627,627
+expert_base,150,5040,0,5040,0.0,0.0,1.0,600,600
+expert_direct,150,5040,0,5043,0.0,0.0,1.0,627,627

@@ -1,0 +1,814 @@
+file,sha256,origin,category,distribution,action
+.gitattributes,f0eeb89274c00e6f53156f7e4eea733f5db1c30ca8af22a09492273bb258152e,EP2 project,project metadata,Apache-2.0,reviewed
+.gitignore,a7c5f333a081403154c28e0ffb3d63bd207655864818c9b988af5482bd2dd3db,EP2 project,project metadata,Apache-2.0,reviewed
+LICENSE,cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30,Apache Software Foundation,license text,Apache-2.0,retained
+NOTICE,9d371ea1bebf9d181dcd26593c93e32e854cc0cba0567bf2f78d99848fc97b37,Project and NVIDIA tutorial,attribution,Apache-2.0 AND MIT,third-party notice included
+README.md,ffdde2f0f2ea3afc69bdf1d9aaa288d123c52f35fd6aebfb9b45d7bf39cd1f72,Release tooling and documentation,documentation,Apache-2.0,reviewed
+README.zh-CN.md,53dec2e9624d8622ce44f05cc3955048d166dd9e6f32d7af173037189e27cdee,Release tooling and documentation,documentation,Apache-2.0,reviewed
+RELEASE_AUDIT.md,11a81df99859284008781b73b75db2c6373182fefa4d11485701a072e85bcc97,Release tooling and documentation,documentation,Apache-2.0,reviewed
+RESEARCH.md,bf75051ad8b3f727bfb724e6ec03c1b51020c09dcfaccaf5239ba3bb1f632bf7,Release tooling and documentation,documentation,Apache-2.0,reviewed
+base.json,d6f17527c9517bd623285786a04afce5ebacda4a55cf9b95f36abc7f2cefbd5a,EP2 project,fixture or configuration,Apache-2.0,reviewed
+check.py,f267aab31f13171b623581e9eaf26a8a5da69eacb32c0b191e874e63fccb4138,EP2 project,implementation,Apache-2.0,reviewed
+client.py,6b9483352826c2c9b89ccc8634d0f77129bc276765977419bf002952130a72f0,EP2 project,implementation,Apache-2.0,reviewed
+design.json,6286950d21c6e16555f31862623ac9028a121e331791af4b6970916f06db6388,EP2 project,fixture or configuration,Apache-2.0,reviewed
+direct.json,997dec6301b75fb2033258b09288d75f6f116f0da9050fcf8950dc32f9de9604,EP2 project,fixture or configuration,Apache-2.0,reviewed
+engine/.gitattributes,42c81870920fca67fa849ef43ec34bb4c4ab13ba546b8104ab38cfbcabb991b0,Native engine project,project metadata,Apache-2.0,reviewed
+engine/CMakeLists.txt,7ede6e3b47249a93030580c31cc7a30a710709ac4b8e7cdca9b942093ca158d4,Native engine project,environment or record,Apache-2.0,reviewed
+engine/README.md,44a406082487c133212fd0f93305f186baabca8bc185832d3f29869cd6947c80,Native engine project,documentation,Apache-2.0,reviewed
+engine/README.zh-CN.md,f92d21b6f78a84e2d60d0b50e4cdfdb699d73bd7d466084e1e9ca0ab50b9e701,Native engine project,documentation,Apache-2.0,reviewed
+engine/RESULTS.md,d514d0b7f08f350f6de4c5e5fa611d3d76ccd0b9ccf52f7d52d372ecc2967c83,Native engine project,documentation,Apache-2.0,reviewed
+engine/attention.cuh,969e714d7fb22b5a3d5991ff3071ca266b787a428ab04915dea180348d524309,Native engine project,CUDA,Apache-2.0,reviewed
+engine/audit.py,7514783558653b76c420bfaa11372a5d73428d535a1674aae6e81b4a9c6b4c04,Native engine project,implementation,Apache-2.0,reviewed
+engine/bench.cpp,56fb72b3b3a3cedb7c38a1999bffc06856a8f226e29c0f79a6adfff844c7bd88,Native engine project,C++,Apache-2.0,reviewed
+engine/calls.hpp,037cfc0917b66852d7e87b444df19b3a91bf8bccee947375e0aeb5e618e3c7ba,Native engine project,C++,Apache-2.0,reviewed
+engine/cli.cpp,d34b1c0f91ad896b6980cc66c691cd02bfdb8d5c356075db4daf73dbd0f024ce,Native engine project,C++,Apache-2.0,reviewed
+engine/common.py,cec9bacca0f362e37bbdd07768310a422d22c71834ffbbc81b7b29e20d6dcf44,Native engine project,implementation,Apache-2.0,reviewed
+engine/compare.py,4256e38f31db718d13f0c179cc121ee4447bf694d23113522640dce0f13c2edf,Native engine project,implementation,Apache-2.0,reviewed
+engine/eos-ids.json,93373bbb2914cb2f04a1a1dee2fded5b34570a7d13227e818c6aed58476367bb,Native engine project,fixture or configuration,Apache-2.0,reviewed
+engine/inv_freq.hpp,42d9a7e352686476dc793f3eceb98995d7829e34601a6f861aa264024d0574c2,Native engine project,C++,Apache-2.0,reviewed
+engine/layers.cpp,bda4ef2f8f9821a59873e3d0fee8cb1f4d0b0be366e63731168c1d1cdf097ec1,Native engine project,C++,Apache-2.0,reviewed
+engine/mask_test.cuh,39c8dc4c39f0115e04146d41475036f6f942a03bb9e8ac69ab8433d5d928c377,Native engine project,CUDA,Apache-2.0,reviewed
+engine/model.cu,21c8a7b6dc7895e117e72a902b80f165c3fd0adbc9fd2ecbf35bcc007131b47a,Native engine project,CUDA,Apache-2.0,reviewed
+engine/model.hpp,b329cb2f3b49b5ec90542762552003a133b3560758d8385e748873e50d83713e,Native engine project,C++,Apache-2.0,reviewed
+engine/plan.json,debb4025e8b6f40148dd17150b90dcd255c833ee8bd5e473d53fb9bc86cd9e18,Native engine project,fixture or configuration,Apache-2.0,reviewed
+engine/prepare_rope.py,64788c82ad56f28741341373d260c2768872b017bfbc6113557ec85323226faa,Native engine project,implementation,Apache-2.0,reviewed
+engine/reproduce.sh,ea5507a3f18df950d2d9a3730ad82c7c97386805e826fd0b0b5916bf2406458f,Native engine project,launcher,Apache-2.0,reviewed
+engine/requirements-gpu.txt,043cb5b2fa91d76b49ce7971e390ccca9b4c94cab61d9185e3d128134234cde4,Native engine project,environment or record,Apache-2.0,reviewed
+engine/results/environment.txt,912d92f58dd61c7e664b7694428a00d08635d9e90459bf1b9d869cab2bff8ba4,Native engine project,environment or record,Apache-2.0,reviewed
+engine/results/generate.json,e3b42f6d1deac93886a2329176284fa9a22fce1ec35b02fcddb81912d9a50cea,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/long-result.json,e9c2b877bc5b2003c0031ebf866bd7ac6074b13221a7620f0894c881857b6ae4,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/prefix256.json,e3b42f6d1deac93886a2329176284fa9a22fce1ec35b02fcddb81912d9a50cea,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r1/after.csv,af91d6fbcef37c4382a58eac79eb8ec2c7622de26def76a4a7e8ed1b78b27da5,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r1/before.csv,7a913042e0884c2908402b91623e70ffe487ad3e7b2a151f23e7c4cd0e1d681f,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r1/monitor.csv,babe5dd50a8b383408f6fe59e090647c204d2a64eecd5a78ef985e3360698922,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r1/raw.csv,c3e9a1d21cbec03a6343393ea3cfcf48223316104ea1e6001271ec8c7c844b77,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r2/after.csv,677bd817e69679dbf8ab692067488d6ddc0f40b9ea49e65ebcd4c59902634179,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r2/before.csv,15d978f92e2206b9886c5b4ed86912e153641da6e01bb81611ac66ad21fce0f4,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r2/monitor.csv,920d6b703b614096dc777152001a51ebad4700c08a19f7f4de03370abe467ecc,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r2/raw.csv,15e1f99c863f81fbb1c56a46fb9bcbcb1161a58b39a75de63ece8a7789076ceb,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r3/after.csv,87d010ba22c4625ad34345b0be9fd4a638fb3a1ef8b6b2fcf574fda16255b3d2,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r3/before.csv,948469df46f3a975aa39c7558e99db5747caafb5b43590d942dc72cfed78338e,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r3/monitor.csv,124cb012ce5428c6fd10411e539fa772ffc2f70c616ab2b0ee8f7fad9923c9dc,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/r3/raw.csv,985857f11bebd008d3658267c2ce7d757896f7ced5dedfb18c225cb55449cf1b,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/report/errors.csv,320ab4e86eb5d23efd52eeb4938934730ada53be8d3cf598423e097e9b7641b4,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/report/summary.json,b62c6f7c96b98a35ec46845412aae1b71c79f96440a771dbb6ec56261f061581,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/summary.csv,ed3319b3473036e56bde95c83070d83bab29f3ad7d4b8ad55d24c71b85cd8c80,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/validation/actual.csv,add315f5de0ea32550d4ce3c6a8388a5355592f3f6390c6e66ad025ca70db912,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/validation/layers.csv,60b4924fef72acce1b7346ab05aaff195c28873ba8412051f6c88fcafc519005,Native engine project,experiment record,Apache-2.0,reviewed
+engine/results/validation/trace.csv,85d0744f0744891edc49d434b2e927712b798c6992463fe79b191f03222db290,Native engine project,experiment record,Apache-2.0,reviewed
+engine/spec.json,5e87da260a1163abaa85363faf72c8bed3be3c4f0a3add947f57080c6cd15f20,Native engine project,fixture or configuration,Apache-2.0,reviewed
+engine/stream_export.py,b9135be55b5d558a2d670039bdf12d229ce562b975d5d30b12402b58e071a5ca,Native engine project,implementation,Apache-2.0,reviewed
+engine/summarize.py,9c35b46bc51eb5779664bd3ff98c28017e7ea26dc05682bdf8264d8e1daa3c0d,Native engine project,implementation,Apache-2.0,reviewed
+engine/teachers.json,debb4025e8b6f40148dd17150b90dcd255c833ee8bd5e473d53fb9bc86cd9e18,Native engine project,fixture or configuration,Apache-2.0,reviewed
+engine/tokens.py,fa4b1d8d0c072694c3fc5f583dbbf56709bba59565f471a7d9a08fd994218fe4,Native engine project,implementation,Apache-2.0,reviewed
+engine/vendor/LICENSE.MIT,86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14,nlohmann/json 3.11.3,upstream MIT file,MIT,matched upstream SHA256
+engine/vendor/json.hpp,9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6,nlohmann/json 3.11.3,upstream MIT file,MIT,matched upstream SHA256
+engine/weight_reader.py,65a19ee16ff64389fe8bd753b7a80a0527c336ce67ab415819187005233405e9,Native engine project,implementation,Apache-2.0,reviewed
+engine/weights.cpp,bb96cf31997b5d031c6c0486e0acbcd95642cf8f6baddb2b0440f8693f8a5955,Native engine project,C++,Apache-2.0,reviewed
+kv/CMakeLists.txt,e5af3163ad006c700faf11884246248e6563dfbdf8814e4d1b1e051c634cb8d4,P04 project,environment or record,Apache-2.0,reviewed
+kv/README.md,e28004f6f01150c5468a748dc502dcffd32cb5984463764befc90d707ee4b688,P04 project,documentation,Apache-2.0,reviewed
+kv/README.zh-CN.md,f2924a9a7327086818fe90ebf339e20ad3ce310df859ddee7f2bd4b1cb8995e8,P04 project,documentation,Apache-2.0,reviewed
+kv/audit.awk,9f376a5858851afb1a5df630cf077a794d7ee20b0d9e87901c09c0001da51c8b,P04 project,validation,Apache-2.0,reviewed
+kv/lifecycle.cpp,988445eed491deefe0ec6361f764d86d76ea7114c11ecc3e6ad0095130edf6f6,P04 project,C++,Apache-2.0,reviewed
+kv/reproduce.sh,f9a9c3640e3685e168e517f80bdaa44b208b44a4e9d6fd18171c6ac44eb3dfe6,P04 project,launcher,Apache-2.0,reviewed
+kv/requests.cpp,f234409c17eae5213e5e6026c00e6d13f50877866fe7d4bf44772ea00338fd0d,P04 project,C++,Apache-2.0,reviewed
+kv/requests.hpp,9c13b81cc141f90651a6302edb2e400b125377f70c23129470481f4a9f9109a1,P04 project,C++,Apache-2.0,reviewed
+kv/results/environment.txt,25731a9d5c20bfe433828d9032f8104db6046d9b123a0557eb522e0e74d76c30,P04 project,environment or record,Apache-2.0,reviewed
+kv/results/memcheck.csv,a4edee263657a2428494a90ebf442388e6cd624c222ec9a0e7eb5001b4ffbfc1,P04 project,experiment record,Apache-2.0,reviewed
+kv/results/memcheck.txt,0c8ccf8812632557bc254d5cdf234ca368e167800d42d78352c904e68248bb72,P04 project,environment or record,Apache-2.0,reviewed
+kv/results/sanitizer.txt,be43266a7d902f3876c503fc344bb7ca8b0dc750da7ca06ce64389b6b8a019db,P04 project,environment or record,Apache-2.0,reviewed
+kv/results/smoke.csv,84a9941e77337f42bfc8d9536eb66b0bf8d0f53833c957da3ba299c2a854e3eb,P04 project,experiment record,Apache-2.0,reviewed
+kv/results/smoke.txt,384d4d08810ad3c2c03a2f128a8141a912f5182f94e5d37c4465c6a6425a3a21,P04 project,environment or record,Apache-2.0,reviewed
+kv/results/stress.csv,6d2a49d249bd58613e62b003d9857416cef8fa11d8e9df0c63360439394b196d,P04 project,experiment record,Apache-2.0,reviewed
+kv/results/stress.txt,7e1b1af216bc3942e97aef50e4d61cecbfd527e51e11c6951eb74f7bd23e2de4,P04 project,environment or record,Apache-2.0,reviewed
+measure.py,d1c19f9598222bf2353bbfed60b958f3e581fa949484dbf89d45658ee8c405a3,EP2 project,implementation,Apache-2.0,reviewed
+moelab_ep/__init__.py,e45a94261d0f4d67a186810590b1ad18f500700988996a56fdde4cc71c71914d,EP2 project,implementation,Apache-2.0,reviewed
+moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,EP2 project,implementation,Apache-2.0,reviewed
+moelab_ep/direct.py,682d720c8e6c862a02f11ce595daee4b7b2b65a22a1b95515a2b9382de3f0718,EP2 project,implementation,Apache-2.0,reviewed
+moelab_ep/indexed.py,0722f6b9f3814c30ca9a9d9637829afe1913dae36ed266b3eff5d55bf9158d4f,EP2 project,implementation,Apache-2.0,reviewed
+moelab_ep/model.py,39a5db12b56fc10ae504488731ece599775dfb2f8d6100c3919b442e5e475790,EP2 project,implementation,Apache-2.0,reviewed
+moelab_ep/owner.py,8483bd456c3452b3e6617488005a18ae5369191bfc9585d3cc52dd81e8da9c16,EP2 project,implementation,Apache-2.0,reviewed
+operators/.gitattributes,d519e06555ecf48ade2fe98eb7d957f65001129dfe71b9240bb88546ca5aab07,Operator lab project,project metadata,Apache-2.0,reviewed
+operators/CMakeLists.txt,9bd3a44458205671eab191520137d00c01b3700f21f794f855b041eaeea2b27d,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/README.md,698e71331982dc119c1526b636b772ab4d45d09ecb4d496bb61f9c62b400df10,Operator lab project,documentation,Apache-2.0,reviewed
+operators/README.zh-CN.md,882e3d1f8dd0c0a5f460e7eb15c6327c5088d5ffb34b2d284572aae2542f7080,Operator lab project,documentation,Apache-2.0,reviewed
+operators/RESULTS.md,70d75db8f3fd61e74ca931984a576c899cb9724a72d3d371f809fca2b1a292e0,Operator lab project,documentation,Apache-2.0,reviewed
+operators/audit.py,6cc9ab0a3212e081701ea87688fd6d6b646c0548a1d9a553f038f9fe254f311c,Operator lab project,implementation,Apache-2.0,reviewed
+operators/bench.cu,53a412319ec2611945f5656d1a8f02ae3d1f80915697050d104a7a765a82e05b,Operator lab project,CUDA,Apache-2.0,reviewed
+operators/calls.hpp,6944e94e3aab11b2393faaef507d1d01988f766a719d40a59e70c3ac0d3e0a00,Operator lab project,C++,Apache-2.0,reviewed
+operators/freeze.py,9b5b4bf9533e45a3abd81d2a0311f8dd9f65da23fd34bc2cdc2710fd6abc5163,Operator lab project,implementation,Apache-2.0,reviewed
+operators/half.cuh,e7d17ae965db879a012508ae3232d8bd85f3015a09fa4da85c449d7468bc2ca8,Operator lab project,CUDA,Apache-2.0,reviewed
+operators/model_gate/CMakeLists.txt,09bfc66b586875d47a6a5c9333b4c5622e96d1cd65eadb0d9c6a477901688401,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/model_gate/regression.cpp,c5b080c4a88241ebee3ea64cadc80d448f4fbb922a7ba018fb40a4611068d4b6,Operator lab project,C++,Apache-2.0,reviewed
+operators/model_gate/run.sh,ef053705ade4c4053bc140214b073d45b86a6d76d2c26fa229a788a47ae85c3f,Operator lab project,launcher,Apache-2.0,reviewed
+operators/model_gate/select.inc,05f0e576d0be6f0470aecbb0d0aaa3367c292ab307033584a3b1799663e863fa,Operator lab project,CUDA,Apache-2.0,reviewed
+operators/profile.sh,2cbe11ea6b4392942ce4fb0af42bbee26fa059f4c1605287c1bb1bdacd3849fc,Operator lab project,launcher,Apache-2.0,reviewed
+operators/profile_summary.py,3d06263808bf2391ef1e1ad560f24ded283be63f18d0d76e925946123fe2b12a,Operator lab project,implementation,Apache-2.0,reviewed
+operators/reproduce.sh,8786f5666e2622515409ec6f381affaef693d7453c6372d3073750fdc47ec517,Operator lab project,launcher,Apache-2.0,reviewed
+operators/results/environment.txt,fef06440cfffb4c9071952576dc468a152da5019215547100663425ca36c8392,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/fp/ablation.csv,39574ab1b782a2a10800c5a78806d491e86ebc618bd3c80ed96f79bba4537d7f,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/aggregate.csv,a8301544c492325d5c1d16969755900f152ddf322276449c43bd67df5f50389f,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/check/check.csv,7f0ae5dc89a1e9992684673ed8bb147e56c9f519b92231a07234b85913c711ce,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/dispatch.csv,8c062e7bd1c47d0639759afb5dfd6aed0127e2c28e94e80b00f1c09af7b3e918,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/frozen.json,693d9c108a6b0738f902223e48991bd958f9e651d71b11d3a1a72b78020693a7,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/initcheck/log.txt,a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/fp/memcheck/log.txt,a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/fp/policy.txt,7115507d3763f7b6442d6edc16d85e3339d98898b87099244679f0c8ed9ddf84,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/fp/r0/after.csv,598381ed0436eba45bf3e155191de95c2ef81e78d82abe5ecf558329c2c8f684,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r0/before.csv,8ddc8c5d204b671bfcd1219f185f0e726bbaf7a60c7b4fcb1fe88d77f635cd4a,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r0/check.csv,7dd14d23affbaf0bd66b25449750e776df8808e82be2a6c8e726b9a5e9e67971,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r0/monitor.csv,4e9ded32ba44f2a66e7a86e11378feff60937b97ed3b84d87d8d8ece93a1cd60,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r0/raw.csv,fe8a43cd311e7807754696477276f54a252b1bb88f0595d3b7b0e996b56b9c9a,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r1/after.csv,cbf2dd06fe3526e1d15624850f2f16cdb736a4bdee32413cbbc580f9cf78dfeb,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r1/before.csv,a9f97fc623f8be9f057c673835aeb215a725e57604b816751747fc803359b352,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r1/check.csv,f077ccf452b2c11e0743ad809ae3e3ab19f5c2faff90b3f3bf914c0648289990,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r1/monitor.csv,eb59a7f1c9cd25e5906a0d1bd878ae1cdce8117f7f96bcb8656ca073d0339b5a,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r1/raw.csv,133ffb91d2c50de8f7ee5baf9059c766a6c0523f6461482fd2d3f6a023325eda,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r2/after.csv,95f52686b4100811f375d316b3b8bedde38f1e3488ab2d7b3c7d6afc6d762617,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r2/before.csv,be0fc8b122a7ebdda2c5bc356a5a832075a78fc551736422b385e79cd529f3c9,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r2/check.csv,96b9c1f37b1c9dfd253b76018400e9e14002129cd88f6f8fb946fff007e3a417,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r2/monitor.csv,4eeeb62f3c19bd7982dcd8cd98957ba7125d428c0978c539fbd550b83b727aeb,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r2/raw.csv,3d4ff8341c6ae1fb907830139e8fd3316a0548eec4579554e6aebe1c282b02bb,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r3/after.csv,d9efd44fa46b5e7dba508fc6c378987bff53bd07e255b163223491da8de517f2,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r3/before.csv,1e4c9321d2fbae935f97172bc70bbc9b1e9a86db89314e052c06338432666acb,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r3/check.csv,1132685ae3f0fdf5ba7d59649709c36763c91917f40fafa7b99e662866994703,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r3/monitor.csv,7684d00b5768a8c3eca479efcaec894a8feeab2d3d55822388b4963367a75b77,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/r3/raw.csv,87967610570fb0e5f4dc73aceef2fa6b63404a4d6d8c30523bfa3cbad604ab40,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/racecheck/log.txt,91dbb142f8feb8786cd6fde6ac035e816b67db14e4b7b400a01386ec106b75c4,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/fp/stats.csv,c815a1e45ed8b62a19a2fd55e43ed980c5bf5bdcb378401de933d4f575c2e24d,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/fp/synccheck/log.txt,a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/mixed/ablation.csv,44932308bedd52eab54c4277b609bef59e3f2d8e645b767751728aebedec201b,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/aggregate.csv,7294a10fd68a57dfc94b694faba9a39555741a7b134bd2c45954c5a01ab571ea,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/check/check.csv,37dd9e6b9f406485534e19d9e984a0e03d64916a6e147b9e16cb7bdb107d84d6,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/dispatch.csv,25559070f71e1f38cd170e97020419adbe15b085e580e45ba68eaa3d0035cdc3,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/frozen.json,a2bb5d7646af8b6136033fac3decb58e0c0c1aea43b60b19561ece99cea40c9a,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/initcheck/log.txt,a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/mixed/memcheck/log.txt,a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/mixed/policy.txt,5ee3f8b3bad40f1e70e6c11aec7bc5f4cf37a11b186cee3bf99057d2fb104d3a,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/mixed/r0/after.csv,dcf942276ffe58324799d7987274a288bb7de63cee31cc5026058986d129d0e4,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r0/before.csv,09bdaee26836cf0aa506e75ee1ac08c5d1c3207cb7e3900152f9839fe9f9c0b3,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r0/check.csv,d93f3bd492a6e50cf1a28e175e124a48551cd9c5896e039d20e551cc3d53a83f,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r0/monitor.csv,218bbddc9dbf276ad10b3e31316fb14c6142d45b5e1c45f584d478a964313432,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r0/raw.csv,50140f9db8fa6e08826d01e90ec5633528f399a0202bf2b188a619762f4d95b2,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r1/after.csv,f9f5485a9be634c0baaf4af529a14ac9f581a5dfa3505fe7af7f98939dae2f0f,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r1/before.csv,457c18ceb2caba222e3d88c7f0b4c0af58416acef456cbd6a3c1745b476a1b2a,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r1/check.csv,f24d1ca75ebeac5948a06ce278d4f9733adc79ef98c9143b3c52c99c62e4eaa8,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r1/monitor.csv,add5ad2200456cec2b98190a9f25dcff524c05e27615366050618785bbd2d562,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r1/raw.csv,d88b437b060d3146c73766e91a96d3a3c79218e0b7aa5159d244d405bf4cb655,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r2/after.csv,e221f92f934e3a6ce44a3a2ea0173b2a05ebd03bf15b19dd84f78978298293d2,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r2/before.csv,cf6969e7416a99c59bd39209092e80f5f62e943f937d783970517b951f2fccb4,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r2/check.csv,1873dddcb767178a7f3abff57bc9eb258baa74c8783e23b177da82b5a2470deb,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r2/monitor.csv,c6f223498da74f6993ee30074884fc52df89344b5ed6a91071af2c63a46b366b,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r2/raw.csv,4612596bb527f6f0d6a75bcc548a19e77e41ad4874d12d63f19fcc347939556f,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r3/after.csv,0ab2ffcad4d554aa976067e38432fb60e4b47afcaa68e58c0de9d59598863d1b,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r3/before.csv,1a2a5eb7912f64bc83132462cc704d27261a24aa03d6784066ef93c7937819eb,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r3/check.csv,c84ce0c537e86862c81913eac5cd84e0a1fc14f1251e43d974eccf147b5ad548,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r3/monitor.csv,527bdb5906c494fb0e677bbe3911408a06618b33344eb7aa05cb800fbc2f2442,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/r3/raw.csv,2c83f8b91e69c19f75595156dc2d26f35d978492e4c293e7d13954b1eeae7d1b,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/racecheck/log.txt,91dbb142f8feb8786cd6fde6ac035e816b67db14e4b7b400a01386ec106b75c4,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/mixed/stats.csv,cefe79aa47769ce53de6ca19c758ffcab5a12d2bff6d72fa5a49be49d88f145f,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/mixed/synccheck/log.txt,a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/model_gate/control.csv,bec57185f16165a141eb4fca1b9d3c548d244aa82970b7bb8abbc6260f8bf88e,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/model_gate/fp_candidate.csv,c85ce0b2eb56d5f891c2adad3d34c2104ff35eaa5ca06c2c21656bc1aed498a2,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/model_gate/gate.txt,aa3ad3b91e24ec820a7dcd22a5866e8b13f7c7463d8fe750ceaec23e578cc15d,Operator lab project,environment or record,Apache-2.0,reviewed
+operators/results/model_gate/policy.sha256,120b05ae10e82dd547f2b16ec14e23fa62a09f643c5e6908379cd885e230843b,Operator lab project,digests,Apache-2.0,reviewed
+operators/results/model_gate/wmma_diagnostic.csv,bcc7b5a44038933bf9843acc0369d771e9d224e457737e69fe2e16ccba5dc0eb,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/results/profile.csv,a853741f61d24739c9d877e7334c08dc4a8df620e38ff184af09dd04ef16abeb,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/shapes.csv,0034f48a215438a3be4f1101b06238f865bf7473b06a4233f1172141488a0ff0,Operator lab project,experiment record,Apache-2.0,reviewed
+operators/stats.py,3caf54a71f11534756a5d444caed1f463d3b0301c17f688ec88b1a3dde1df4de,Operator lab project,implementation,Apache-2.0,reviewed
+parity.py,e4bf106dbe96bd7e4d5d4bbc1258eee87afc41c256f539cc9d3cabfbb97071aa,EP2 project,implementation,Apache-2.0,reviewed
+plan.json,1254559deb8e5864791b92e24660eb4e91cbd1652feb47250692e2d88e3126a3,EP2 project,fixture or configuration,Apache-2.0,reviewed
+pyproject.toml,c1e4831fcb5942031541f67363a79bbab2dec83e83fee6069a2a6d46f0f26e93,EP2 project,packaging,Apache-2.0,reviewed
+queue17.py,6f541727ea0f3eb48b0d41ce62a3d561cb294b0e821590f2ee297dac43cda383,EP2 project,implementation,Apache-2.0,reviewed
+reference.json,c3ee06ca902c74ec36c05ce409de6fe1e7ada7aaeb16c55141e228352ac3e11a,EP2 project,fixture or configuration,Apache-2.0,reviewed
+replay.py,6221e959bedddfc65b60de526ce4be4d7800886d726225b6392098bd5baf0f93,EP2 project,implementation,Apache-2.0,reviewed
+research/.gitattributes,0925a54b91a94634b59478cdbfd0b2faecc91e64a23d1717f23bb06a32cbc8d7,Release tooling and documentation,project metadata,Apache-2.0,reviewed
+research/README.md,1e635a7fd4a75889294af5bc98b1802c3288d2b5fa20f38bc3adfe2a9550857a,Release tooling and documentation,documentation,Apache-2.0,reviewed
+research/README.zh-CN.md,5d99ef26538d3bf6567de28a982dd7b464b04f8b583197c95e38e91477b30933,Release tooling and documentation,documentation,Apache-2.0,reviewed
+research/catalog.py,c82e08e8b7016bef1014965948a77d40431e6b8e7ff7115bfd206bbaaaecb487,Release tooling and documentation,implementation,Apache-2.0,reviewed
+research/experts/compare.py,82a09c0676d47fd3948c00dfbd8f1c531f582b8f451af79786646e6ef11bfe19,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/experts/engine.py,54d33c3c5e2691e808c79e2b8a0ee65ef398d1a1ea890c49335d0a240d14c85c,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/experts/fixture.py,9fc7dd92579239a270a75385f5cbcc8230e58e1025d2752daed5fc61e32899bc,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/experts/full.sh,084fcb6c1c4c51b78f1eabd6c856a9399069b2f969755fb03399bd15398be452,P11 / P15 project,launcher,Apache-2.0,reviewed
+research/experts/inputs.json,365afc8a2f9d0cb813f6a4ddf1df93283e5b02bd29a18231da3d7449317b9b5e,P11 / P15 project,fixture or configuration,Apache-2.0,reviewed
+research/experts/layer.py,a5c8ad784a7f956b5aaf92129a326f9f33b4ab31f7a12b6f58c054b1f87b81d8,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/experts/limits.json,ebaf90f15c6097c1b02969ed94d2240fef91b89970dca28cf0f7055ba6457e99,P11 / P15 project,fixture or configuration,Apache-2.0,reviewed
+research/experts/metrics.py,0e6cc01d4fd68970e2ff46a8be4060406d8d86ec3df6ab1613b9304aef9007aa,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/experts/pyproject.toml,6e47d16d445d7d3bdd3bc77d14c77457f499e69d8281a65daf03e98b8a2d5bb6,P11 / P15 project,packaging,Apache-2.0,reviewed
+research/experts/quant.py,78ffdbf4663edb4910a4cdb6704ef1c8e5a88ceec737d29a38b1cc181c69000b,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/experts/replay.sh,0c57df025b98effed51934de29c3e55f30f9d869f4926e1e0cba5779772c0f0f,P11 / P15 project,launcher,Apache-2.0,reviewed
+research/experts/results/all.json,16b717b52577d6d5535ef0e2f35694ef1c50c2db417c3cf7ec7dd4838c6805d2,P11 / P15 project,experiment record,Apache-2.0,reviewed
+research/experts/results/all_diff.json,1e77a5f6151436094d42b6d274553ccd73eebc79d643a652100f8e230f8a873d,P11 / P15 project,experiment record,Apache-2.0,reviewed
+research/experts/results/captures.sha256,cc522bd03ac6ee2e9741a3f425fe06b5eec59f7193970bda74d3f98967371cc6,P11 / P15 project,digests,Apache-2.0,reviewed
+research/experts/results/fixture.txt,966d4ed584c0a67aa1acecba01c14ff81696f4966d18ef776bd4cded730b509e,P11 / P15 project,environment or record,Apache-2.0,reviewed
+research/experts/results/layer.txt,7f756750a7a423b4404e425f613c0fc8e5d7e635f3be93af64d6ea869061eef3,P11 / P15 project,environment or record,Apache-2.0,reviewed
+research/experts/results/native.json,fb95583cfdaf7167d54db764cff24111b57fcfff84bb1c602a29f0b4e45939e8,P11 / P15 project,experiment record,Apache-2.0,reviewed
+research/experts/results/one.json,4f30ae892110bef1458c968da6110e6c9824a17515ae21e54d480ab2368dfcec,P11 / P15 project,experiment record,Apache-2.0,reviewed
+research/experts/results/one_diff.json,1e77a5f6151436094d42b6d274553ccd73eebc79d643a652100f8e230f8a873d,P11 / P15 project,experiment record,Apache-2.0,reviewed
+research/experts/results/stages.jsonl,18dc3ff4abd95039be506780de3919c596cdf62c19f6cbc38055550bd50f058d,P11 / P15 project,experiment record,Apache-2.0,reviewed
+research/experts/results/versions.txt,e13707af12df3d4035cd77eb96faf47d1cb221582d576fc59c522784ca554b37,P11 / P15 project,environment or record,Apache-2.0,reviewed
+research/experts/results/weights.sha256,a09b4bee23cef89602a604e4e7af9ece952ace8b99ae508c582f750b532e915d,P11 / P15 project,digests,Apache-2.0,reviewed
+research/experts/src/moelab_grouped/__init__.py,0bf583fe7617a0c8bddc93f9e0f78890c561395c6963998a8ca6bb35bfcd35a6,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/experts/src/moelab_grouped/kernels.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,P11 / P15 project (see NOTICE),implementation,Apache-2.0,reviewed
+research/experts/src/moelab_grouped/model.py,786bb23357eaef0ad81fd18d1090bd07578216257172324cef8d34bf7332f364,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/experts/w8.py,f92dab0fe26bfccaea850462da3e3ba76600f2564eb69e632ff5fdbbde762b13,P11 / P15 project (see NOTICE),implementation,Apache-2.0,reviewed
+research/experts/weights.py,1e5c3571d961f53e07b0ba4a4846899ad98e69db1681e2e6bad06063dcd21e47,P11 / P15 project,implementation,Apache-2.0,reviewed
+research/exports/baseline/__init__.py,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/baseline/export_weights.py,f93ee4ee00ffae75aa19ef727aa82ec75d816925a5ee79ac954b62c61ec80292,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/baseline/spec.json,5e87da260a1163abaa85363faf72c8bed3be3c4f0a3add947f57080c6cd15f20,P02 / P08 project,fixture or configuration,Apache-2.0,reviewed
+research/exports/baseline/weight_reader.py,65a19ee16ff64389fe8bd753b7a80a0527c336ce67ab415819187005233405e9,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/bench.py,f42fc661fafc1d26716b08a85478181f69b6a7ad00759a4ecd78c41cc3079408,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/common.py,b328e3d4cbabbc8479dde8e2074127af2d7cf0630a6f48081b82c78c7d7d0ed3,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/compare.py,8a5f04b51615d0d3d7580f75d8662333131d044a02a83883dbe2bdf6a5d3945b,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/fixtures.py,bc75f526b05b906b74e1691938a4dd8d56227cb1201fcb21b5a894bd57749650,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/replay.py,a3bdbd95cd8847446249cf4007dce3e3fe272f52f2dca5bf3c2577291bac8214,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/results/file_sha256.csv,026ea831c0ccad389a7f5c20a422502db705e7d5884b2a6a4601a850c90ec44f,P02 / P08 project,experiment record,Apache-2.0,reviewed
+research/exports/results/plan.json,6aa2549ad865a5d87946ac82c9b51aaf12c0c0cde2cdb8ad7a2fb0702e8c8f54,P02 / P08 project,experiment record,Apache-2.0,reviewed
+research/exports/results/rss.csv,82bbd041d6299edf9c9f5c5ce4c0893c1f792823b8eade5ed288762e7d598757,P02 / P08 project,experiment record,Apache-2.0,process alias
+research/exports/results/tensor_sha256.csv,066cd075076311ee413328f2deca5fa2e9f42d8b0d6ded3100be8ffac525d35c,P02 / P08 project,experiment record,Apache-2.0,reviewed
+research/exports/stream_export.py,6a9705e78416a485523db1ff00f4e8913845694679596f115f5722d6505d6e11,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/exports/worker.py,5c9f0aacc9b0d6a46d354dd784a09ffa816cc9c5ece8528f761435e0edb5667c,P02 / P08 project,implementation,Apache-2.0,reviewed
+research/history/p00/paper/tables/extended.csv,1ddfc64033ff14680d0617c60716dad5a270c0cb9d5acb96b89ffa1751e6d780,Lab archive P00,experiment record,Apache-2.0,reviewed
+research/history/p00/paper/tables/short.csv,92746dccd5c37694af1dc82dfd744a4c7b8f73ad07391edea88bc9eeff41d461,Lab archive P00,experiment record,Apache-2.0,reviewed
+research/history/p00/results/phase2/historical.csv,a84d544c0befc454d6422eefaa3e7d1fd4c00f7c5b03c14816ba54e975b615c2,Lab archive P00,experiment record,Apache-2.0,reviewed
+research/history/p00/source/cache/pool.py,c537ade8961e787678675d2a53699e805c788c7620c6687a89fec7138e7c26be,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/granite_fetch.py,114751a36b58802ed8a94f97addd4d96ace2e14bf5e24cc01207c5338a856162,Lab archive P00,implementation,Apache-2.0,configurable model source
+research/history/p00/source/kernels/expert.py,b22d06898629c99642d5d9d3b4f7b50552c64d3e3c541489e8fbd15f0fa3036e,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/kernels/fused.py,c0df04fbcf893825e4ab98ce637dccbda6e859a5aad6063b693d4c71fa40f9ff,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/multi_gpu/calibrate.py,6768bff66f9800d0ae7818b974effda5371d2e5cd5531e22a086ee7bd0eb8805,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/multi_gpu/place.py,685dbe1a350d27e0a46329d4398cd15b45d2dc950403e5def2b0cecae38cadc5,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/ranges.py,b0a62d71cccf935691d2691943b6bf145222c6120424e115e9b2cc603198f7a8,Lab archive P00,implementation,Apache-2.0,configurable model source
+research/history/p00/source/runtime/engine.py,d2a8176ad49b748d04c7e09159ae7ecfcd22b067506466af202a8666c8103ca6,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/runtime/request.py,56685ef738d93cd033558f8aefc46799a1b461d8921565dab68a29ec34899636,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/simulator/cache_simulator.py,9052aa47329e6bee5fb245514de24dd17c4003a4aee69e4986d2fffe7ba8e7b1,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/trace_analyzer/controls.py,6ac7164bcbe97471d87d5cff4378ff8515a4f68ed557f96f843d6c3dcc30315e,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/trace_analyzer/report.py,239a756dd9dd7136f2048c119a89da5f5d3d6be0346b44e4e71e87cb10818c99,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/trace_collector/collect.py,23f1cd1df2ad4fce733ca4f42cabeddf27c301b2e9edc39dc4faf09ad58af408,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/trace_collector/granite.py,5b4831164c12ea79299a69d883ee816c7f24b7031fc464b8cd638e5db319cf21,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/trace_collector/model.py,f95c0c5914b3443e36b5b0fd957336ac182c6ebd16a121a4b9386acfa560b0c2,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p00/source/verify.py,831a3a7d6d126e58852336330eb4cc51e43ce2dbcb18a7ddf02f1466287aec2c,Lab archive P00,implementation,Apache-2.0,reviewed
+research/history/p05/results.P16wYZ/stats.csv,2c738e008b2195ef7864a9d8ebfc20ec1a3aa8cf8bce81eeb4e16f586670804d,Lab archive P05,experiment record,Apache-2.0,reviewed
+research/history/p05/results.eisudf/stats.csv,88ca825efc40e0815a61d8c70f799c45afd5bb3e0498bfa42f78cd70119dca3d,Lab archive P05,experiment record,Apache-2.0,reviewed
+research/history/p06/fp/aggregate.csv,91c0f237cd06648400d0cf0b08eaf59d986b43cfa454e05205d6ce0888a81983,Lab archive P06,experiment record,Apache-2.0,reviewed
+research/history/p06/mixed/aggregate.csv,9df029d925fa8641ff4ab92a61fa363dbe38a7dfd10a4affb0a0f611a0dacbfa,Lab archive P06,experiment record,Apache-2.0,reviewed
+research/history/p07/correctness.csv,3d0cfd80d34d5d3607ad656b0dc2522fe8efb9f53a2a469e80f7ef55f0e732ea,Lab archive P07,experiment record,Apache-2.0,reviewed
+research/history/p07/prefix/results/ablation.csv,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,Lab archive P07,empty historical record,Apache-2.0,reviewed
+research/history/p07/results/ablation.csv,4c2ed61a835ddd96ac2c850a3169b1e1a51723d8f49508ce3c0eb0be3c0cd931,Lab archive P07,experiment record,Apache-2.0,reviewed
+research/history/p07/trace_summary.csv,b81e5033c1136bcffe05dc80ae84633c8e4771c294bbce421e8bd4b3d2c83538,Lab archive P07,experiment record,Apache-2.0,reviewed
+research/history/p08/run/logs/file_sha256.csv,026ea831c0ccad389a7f5c20a422502db705e7d5884b2a6a4601a850c90ec44f,Lab archive P08,experiment record,Apache-2.0,reviewed
+research/history/p08/run/logs/rss.csv,a316e89f5da035253fa7d2c4db720560f4d3ac959535335783774ed37db08bfc,Lab archive P08,experiment record,Apache-2.0,process alias
+research/history/p08/run/logs/tensor_sha256.csv,066cd075076311ee413328f2deca5fa2e9f42d8b0d6ded3100be8ffac525d35c,Lab archive P08,experiment record,Apache-2.0,reviewed
+research/history/p09/source/analyze.py,876eb1262d86aedfb16725aaf45c903a2a68894eb584c38aceccf722dbf38f9f,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/api.py,83f5e5578181d2e18a50b39ee808def88730194679674363250b2ac10b1fe724,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/audit.py,3a0ee0c3690872457b72406035683fdf62550f5f1e5de20f7a8a1c1863d93157,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/bench.py,4ad0e3be9f0c073a45900b0235a03973d227a8496653444757918fb80088d9fe,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/check.py,c4025cac61cf9cc381d9536f996f10c4de67b02824d9cfcf0fea10e213f19926,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/lock.json,242e847bb3dd48f969133396594bbe179d32e2a6dc4936c12e9e3e42732d4374,Lab archive P09,fixture or configuration,Apache-2.0,reviewed
+research/history/p09/source/native.py,20287ee48880b33f03ed1d27c6ff18d985ede725adf504808224990fcf762c00,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/nixl_test.py,be4b87ea2a05c8bbc2a2a4162fa6a9b2c2e86add2b22589ae0545c87865b1cb7,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/olmoe.json,365afc8a2f9d0cb813f6a4ddf1df93283e5b02bd29a18231da3d7449317b9b5e,Lab archive P09,fixture or configuration,Apache-2.0,reviewed
+research/history/p09/source/probe.py,f8b458f3488bc712c262113e8e1650ee46c00c256921ab0b291ceca7f3ddba04,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/qwen.json,c7019fcc614d5256cc5a368f058f5dfcb8e2a7a3a0aedb4392301e7054e6c70d,Lab archive P09,fixture or configuration,Apache-2.0,reviewed
+research/history/p09/source/tables.py,4e39c79401bcee8027089de0229c48b2374e195ab01644fb6427f114c76011c6,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/source/verify.py,63ab10349bb76431c5160318e8b1ddead0075cf28079b5ae92ea73ac45881193,Lab archive P09,implementation,Apache-2.0,reviewed
+research/history/p09/summary.csv,cc2b11d15c47dba47407bdc0c55d3d9112a39e62f4e7898931a8340a7a9f4a9b,Lab archive P09,experiment record,Apache-2.0,reviewed
+research/history/p10/source/inputs.json,365afc8a2f9d0cb813f6a4ddf1df93283e5b02bd29a18231da3d7449317b9b5e,Lab archive P10,fixture or configuration,Apache-2.0,reviewed
+research/history/p10/source/map.py,a28c170b2de3cc9b7c39af641c43778b68734950309d87343f5459fe49acd175,Lab archive P10,implementation,Apache-2.0,reviewed
+research/history/p10/source/pyproject.toml,be0bfec19c64f44cfc686cb0af74e4995c7d46829c89141bc928f0dbb159c540,Lab archive P10,packaging,Apache-2.0,reviewed
+research/history/p10/source/run.py,f642b73d35117e8b89f7a426be60909773de8b9ce2c7e2d8fd02897789e12a83,Lab archive P10,implementation,Apache-2.0,reviewed
+research/history/p10/source/src/moelab_probe/__init__.py,082f7a62dde83f90ba430964b3728584a186ea460e97d52ed855cce36458fff7,Lab archive P10,implementation,Apache-2.0,reviewed
+research/history/p10/source/src/moelab_probe/model.py,f3e9eb1b157283ee632d5dd1eb142512bbf7a49e6473d4d950c55093762344af,Lab archive P10,implementation,Apache-2.0,reviewed
+research/history/p10/source/standalone.py,ac641d8cf9ca7534430c552c5fe72378ba4b319163a3dc2d10401dd38e4154aa,Lab archive P10,implementation,Apache-2.0,reviewed
+research/history/p10/source/validate.py,f4b64d2cc37937ec9e4d16b68d170a8185046f4ae2f75166d8e30d5e26c0fe02,Lab archive P10,implementation,Apache-2.0,reviewed
+research/history/p10/workers.json,06c4c15cfb3547e7910175432868bd1f61939eee299c288d3da47b50343a09ad,Lab archive P10 derived observations,fixture or configuration,Apache-2.0,reviewed
+research/history/p11/experts.csv,850ca701bfbd5a7987f3d7da8dd0482d27d8d5a42322ac70522e521bb332b6c9,Lab archive P11,experiment record,Apache-2.0,reviewed
+research/history/p11/logits.csv,112721574a6098631726d1019879a9eccd01d7d972186978299079f3ebfc540b,Lab archive P11,experiment record,Apache-2.0,reviewed
+research/history/p11/source/audit_checkpoint.py,34107d2e2ca55cf76e3f8258459eb9f042d234c42a321285b38eed0216db8bd2,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/bench_layer.py,4d951474c21a2d461ee76fd4d5189b6918a54b0347eab0a0334374a4f3affdaf,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/compare.py,82a09c0676d47fd3948c00dfbd8f1c531f582b8f451af79786646e6ef11bfe19,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/diagnose.py,d820a4f6b60aaa619179d0be45f9335794e16421aeafa5ff45246ce39c27efc0,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/engine.py,54d33c3c5e2691e808c79e2b8a0ee65ef398d1a1ea890c49335d0a240d14c85c,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/inputs.json,365afc8a2f9d0cb813f6a4ddf1df93283e5b02bd29a18231da3d7449317b9b5e,Lab archive P11,fixture or configuration,Apache-2.0,reviewed
+research/history/p11/source/layer.py,a5c8ad784a7f956b5aaf92129a326f9f33b4ab31f7a12b6f58c054b1f87b81d8,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/limits.json,ebaf90f15c6097c1b02969ed94d2240fef91b89970dca28cf0f7055ba6457e99,Lab archive P11,fixture or configuration,Apache-2.0,reviewed
+research/history/p11/source/lock.json,242e847bb3dd48f969133396594bbe179d32e2a6dc4936c12e9e3e42732d4374,Lab archive P11,fixture or configuration,Apache-2.0,reviewed
+research/history/p11/source/metrics.py,0e6cc01d4fd68970e2ff46a8be4060406d8d86ec3df6ab1613b9304aef9007aa,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/pyproject.toml,6e47d16d445d7d3bdd3bc77d14c77457f499e69d8281a65daf03e98b8a2d5bb6,Lab archive P11,packaging,Apache-2.0,reviewed
+research/history/p11/source/report.py,a8c07f49d3fb177adf388d4ca53ca1c7d46291f9b17e9f834e2b72e5a38d48ad,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/router_check.py,2c489d189ded24379a1ceb7eeb67ee44a409766c05a42306b5bfdcbd131fa93a,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/src/moelab_grouped/__init__.py,0bf583fe7617a0c8bddc93f9e0f78890c561395c6963998a8ca6bb35bfcd35a6,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/src/moelab_grouped/kernels.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P11 (see NOTICE),implementation,Apache-2.0,reviewed
+research/history/p11/source/src/moelab_grouped/model.py,786bb23357eaef0ad81fd18d1090bd07578216257172324cef8d34bf7332f364,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/source/weights.py,1e5c3571d961f53e07b0ba4a4846899ad98e69db1681e2e6bad06063dcd21e47,Lab archive P11,implementation,Apache-2.0,reviewed
+research/history/p11/stages.csv,cca6d2b3551a906c54f792c5ba9abd1b9e9bad35d4a99c2e03451977f6a73ea1,Lab archive P11,experiment record,Apache-2.0,reviewed
+research/history/p11/times.csv,c4c1ca2063a16e70247051b719415fb80669d74a777bd9e0b7f04ec0c193dcb0,Lab archive P11,experiment record,Apache-2.0,reviewed
+research/history/p12/communication.csv,46aeab1e6ee2a69cafc16e1cd9eb3846835011f2b32e4403ba89a91533a0c868,Lab archive P12,experiment record,Apache-2.0,reviewed
+research/history/p12/critical.csv,8556ee8d8d5e139f5a2be14bbdd20c94588695d66403d7bde173720fafec80db,Lab archive P12,experiment record,Apache-2.0,reviewed
+research/history/p12/critical_steps.csv,857005ba49a6c08b2bbf9757b80e6493f5fba93daf268d74dc221a9b31a3b292,Lab archive P12,experiment record,Apache-2.0,reviewed
+research/history/p12/service.csv,ca74bee990b41ca9870213a2caa9502576bc6edb47f65869d04df20215c3b4af,Lab archive P12,experiment record,Apache-2.0,reviewed
+research/history/p12/source/audit_checkpoint.py,34107d2e2ca55cf76e3f8258459eb9f042d234c42a321285b38eed0216db8bd2,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/bench.py,4ad0e3be9f0c073a45900b0235a03973d227a8496653444757918fb80088d9fe,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/check_layer.py,f03397e8b57fc443f254affea5a138bc0d534f4e199dbeb98ab64dc387409fbc,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/compare.py,ee6b3d5d8f3ad3c04ea3f640193a8c0ba84e4c33c7d2043cb337dbfc5d79e097,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/critical.py,38d40055a61dc9776631f32b8eff5f2be42d542a60953f94f8cb3ab7c67203ed,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/critical_worker.py,bb9c59f7227c633c0f9e042045663207f4eba0c6a8fc7cfef5f599dc68d4bf7d,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/guard.py,3d258712e10a279dc0677952f6526452d0123e26a6884b6ab9b4436e4498a7d3,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/inputs.json,365afc8a2f9d0cb813f6a4ddf1df93283e5b02bd29a18231da3d7449317b9b5e,Lab archive P12,fixture or configuration,Apache-2.0,reviewed
+research/history/p12/source/instrument.py,fde7538c3002d0b213ec021e20ea96d15dd37f5a6071bc2016ed60357ca1cdbe,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/limits.json,ebaf90f15c6097c1b02969ed94d2240fef91b89970dca28cf0f7055ba6457e99,Lab archive P12,fixture or configuration,Apache-2.0,reviewed
+research/history/p12/source/lock.json,242e847bb3dd48f969133396594bbe179d32e2a6dc4936c12e9e3e42732d4374,Lab archive P12,fixture or configuration,Apache-2.0,reviewed
+research/history/p12/source/metrics.py,0e6cc01d4fd68970e2ff46a8be4060406d8d86ec3df6ab1613b9304aef9007aa,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/offline.py,bfadf1beeebe84015a751f5066e6d89e2aab03afc96c5a7db7586c52252a44d1,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/olmoe.json,365afc8a2f9d0cb813f6a4ddf1df93283e5b02bd29a18231da3d7449317b9b5e,Lab archive P12,fixture or configuration,Apache-2.0,reviewed
+research/history/p12/source/parse_trace.py,53ba6891e9ff2d9fe4a32673454714ae408f2d136dbed3183aef4313f574c819,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/pyproject.toml,d368d393a6ad668fa016bceccef5ba34ba7f16b4b45634336410c651f4165f21,Lab archive P12,packaging,Apache-2.0,reviewed
+research/history/p12/source/score_critical.py,21f8a759cbee54924c9de4c1a1bf8411f7e28cbc2c027f651bde388a17b453dc,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/service.py,18e7a622b9f18da6a4cc23aa923346e0dc5f3d200a2728070d1d72db91c029bf,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/service_report.py,87d0884f75a42b725b911d00194ef58eb2f65acf91b0221787b64c58dbdaf32f,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/src/moelab_ep/__init__.py,8cb7bb84284a18af5478f6c77eb7eb9a74d08e83eceda526af9bb322ea6765f2,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/src/moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/src/moelab_ep/model.py,1b8d6f38a35dd79c789e17a5cf8e71db056a754005bcff04076da1fcf25a37c7,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/src/moelab_ep/owner.py,6aaea066aa873590620181dedff64cbe7e0265c54980b47211552c066106dad3,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/stress.py,3d3e50072d81e1246f6d8ffde46da769f215de96ae7e03524fb43308bef87971,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/tables.py,7977d4cadc0c1067ee2400a6c8663f6723a9e9c9ffacd7bbd5653bfa77f01cee,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/verify_results.py,a62b908de602a068f0b275bcd80ef5fdb7e2c11ddbf4b3fbda2079b0e4cc34cc,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/source/weights.py,f37c50434c368f35d7ebc748c7b623f7e3a64adb50d5ae0a75f1f706d8d5e1e2,Lab archive P12,implementation,Apache-2.0,reviewed
+research/history/p12/trajectory.csv,0e8eed2540da99464c1595d4a3b96538ecde9a087deaa3f0be367bcfdc2b7759,Lab archive P12,experiment record,Apache-2.0,reviewed
+research/history/p13/source/bench.py,4ad0e3be9f0c073a45900b0235a03973d227a8496653444757918fb80088d9fe,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/check.py,ff9240fee975792bf54e74ebc510ce211acf53c708be75ce5061fba130982fe9,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/compare.py,066d9ee1989cefebf7c5abb365eb782e24d8f0b55d0b33b7439169f76e4e9d27,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/connector.py,768a6211ddb40ef6e0ae5baebff6e2ca89a2bd560253c9c8106ad00ccb43802e,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/delay.py,0e36109018558d18a8bcef5c8319c7c811f57782e789e2fdf6289901be810118,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/faults.py,c349623629c019d59d1090ace05350ec12e28eeaceecc07a77e174771ce8a7bf,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/gateway.py,1c6cb912283ed9be94f570db9d06d99719f46d6c4e9e7b578b263bea3aa1422d,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/isolation.py,7ac612628620548acc980941946e4bf7e7419adfeeceb102d182bf4cf1ee39bf,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/lease.py,ec9edfd42c65415e98cde95bc7961fc3ed2547eaeb92ea3a8b68caae17f3b44a,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/olmoe.json,365afc8a2f9d0cb813f6a4ddf1df93283e5b02bd29a18231da3d7449317b9b5e,Lab archive P13,fixture or configuration,Apache-2.0,reviewed
+research/history/p13/source/queue_d.py,a4d926a87a026283400c952b126372e8488d5c71f636b56b4032ee4b33e2f6cf,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/results.py,7db7bcf95de15976c9ef904f55667b6ce089cee9a62dc4a6d9be03ad5d34de63,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/smoke.py,ffc4e4dcbd2cdd949f78074876cb4eccf11948798445758e0b81108e2cef5837,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/stale.py,cc182206234d9e60a02b5c664fc3ca7e20dd02d457c7f73a320cb11a2c2319ab,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/source/verify.py,f1fbb3a57738442d6c3676e39ae81131e731d3222e4c1250573f629e66c69c4e,Lab archive P13,implementation,Apache-2.0,reviewed
+research/history/p13/transfers.jsonl,e7d5642e8493786c5a1a9f432292c8e0c8b9544757c44b13077244a49f94e54c,Lab archive P13 derived observations,experiment record,Apache-2.0,"process alias, request alias"
+research/history/p14/ablation.csv,6f5b6b09630866e79abc5ce765bfb4dd61e6df5c6e6aa5645febabee542d725b,Lab archive P14,experiment record,Apache-2.0,reviewed
+research/history/p14/accounting.csv,c5555d83e0432f461168630ccc9f29c9d1a5d73b43eb70684c509c7be7ec00d6,Lab archive P14,experiment record,Apache-2.0,request alias
+research/history/p14/invariants.csv,79cd3eaf187c4adfd819cf4383b1412876ac63dbe67aa5cfb53f54cc25ccc134,Lab archive P14,experiment record,Apache-2.0,reviewed
+research/history/p14/pd_transfers.csv,f012de8e2bdb71d26ceba5c0efe20f42bc5f1a7cf852ac322e05ec5e32830eec,Lab archive P14,experiment record,Apache-2.0,request alias
+research/history/p14/source/api.py,eed6ba787a84b8f7432133164a0eeb3e840264f405dd0c7eea7f749717d2c407,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/connector.py,01f3cce9feb9b057f1bbef54e7c5561dcda542d4960edc0d418b6023bfce74dd,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/gateway.py,28c4ac65daadc0e3bddb50227021ae3dd63fcfb7870af759c0cfb7e8c8236454,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/lease.py,ec9edfd42c65415e98cde95bc7961fc3ed2547eaeb92ea3a8b68caae17f3b44a,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/observer.py,936d659c151335fad6097724df0458dd28bc76ac3825f90d2b9c5608c6346645,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/pd_audit.py,5fd535683c8ea8f4e1c2b478e6bc7c525e003c56eda0aa1a77c708d166b0b076,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/probe.py,d6ca5acce5c6b187b009698f046a06195d17ca0a82dfcb438af2552b72da529b,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/summarize.py,7c279a0c8fc09a3e99f59645a118493a6584e4cc107fc6751e8831ca36c7991b,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/test.py,bd46175ef7e5a470876183edde43408feac31e640feff96f2d99f80f4ad20518,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p14/source/verify.py,d3a2f6d1a988790fecaeb4f60d03fa57924766e11daba92655351047e53cb373,Lab archive P14,implementation,Apache-2.0,reviewed
+research/history/p15/divergences.csv,71540059b5d979538d1ebdd70ea0f504b6815b404215f35a737c0590d0da2032,Lab archive P15,experiment record,Apache-2.0,reviewed
+research/history/p15/layers.csv,fb7368d0a53309217690e4972edb2f8d6be5548e83796db7dd3221edf44f2df7,Lab archive P15,experiment record,Apache-2.0,reviewed
+research/history/p15/memory.csv,5a6f1d14b44d6f29fb08646e7997f6c3de6ca0c5210773005dbc2e595ea99cda,Lab archive P15,experiment record,Apache-2.0,process alias
+research/history/p15/quality.csv,e36d84781cfaeb36ed9907b129a022f1630742a8a5ca4fbfac82cc1de6513dbc,Lab archive P15,experiment record,Apache-2.0,reviewed
+research/history/p15/source/cli.py,85aa8773986f17c92949812a128c5f27d53787df7abd5d565d1ae3791f478239,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/corpus.txt,7465b41608414c1d9d77b4e7babc495e6d5af72c20bdc344e1b0796c0e953134,Lab archive P15 project-authored fixture,environment or record,Apache-2.0,reviewed
+research/history/p15/source/diagnose.py,ed0ddc9592fc99e49ef25e531c4680be9bccb051369fa896a00f632a8a3dd6f9,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/engine.py,909cdb7cfc469ac27519fdceeb4e14239b6c5939c93115fd3d9ca6cde8c3a7b5,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/fixture.py,9fc7dd92579239a270a75385f5cbcc8230e58e1025d2752daed5fc61e32899bc,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/inputs.json,214c68717822d1656c8102deec40758c1341f23089948a00f54e035e9d139a67,Lab archive P15,fixture or configuration,Apache-2.0,reviewed
+research/history/p15/source/layers.py,3da71c9ca95291e5c22264c61a1607ac5bd24c40befa2ba1ef2658867ebbacbe,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/limits.json,8f4d2028a174a2f805d4d30c18bec825006acdeb7f664ce14345c93f9c23e69f,Lab archive P15,fixture or configuration,Apache-2.0,reviewed
+research/history/p15/source/measure.py,67a5bf6b0b27ddebc4c107ae0e852a4590ad952417ed1235fc0de9bb1d84065b,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/model15.py,97e3ea18e7ae91e0f265954a387b7e957212458ff7ca802ffcf9c39dfd08720a,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/plan.sha256,649a6ee1f9afe68be4e8fa7b21f6b26f9c59482cae3c53fb24103848f62b9712,Lab archive P15,digests,Apache-2.0,reviewed
+research/history/p15/source/prepare.py,efa37a86402263d9099a343d208bc9ca58eaff9ecb16cd027411d71b8a2e7e32,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/quality.py,79f66b690a11d401daaa08ede345f7317494ce6586a882b1c2317057e432c52f,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/quant.py,78ffdbf4663edb4910a4cdb6704ef1c8e5a88ceec737d29a38b1cc181c69000b,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/quick.py,3f69aa2f20df8c77b7f2958008eae747e4db6bdfd2b7412571973e20825e11d5,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/report.py,41ba784d780cd0f3d83ee7650ab67c5fb191586cd43260bf60b7858693f3ba17,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/score.py,e9a2790a52cd5b5218edc3d80b6c31fd4cc75052467ba3584be656d1aced3b8f,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/smoke.py,cf92d672b99c2e68443d7e3cdcdba7b3aec622ad2d85740ea5be38ac1d3155fb,Lab archive P15,implementation,Apache-2.0,reviewed
+research/history/p15/source/w8.py,f92dab0fe26bfccaea850462da3e3ba76600f2564eb69e632ff5fdbbde762b13,Lab archive P15 (see NOTICE),implementation,Apache-2.0,reviewed
+research/history/p15/timing.csv,b2e1621d59cbc7b8d43f570f4b180d217dbc9cae6b3f7d0449d12fe90334ecdf,Lab archive P15,experiment record,Apache-2.0,reviewed
+research/history/p16/cost.csv,7c3c832a9cb9ff851891e9e049e28047a191d909e6f7a68dbd7eb2e39b211fcb,Lab archive P16,experiment record,Apache-2.0,reviewed
+research/history/p16/greedy.csv,07717c9ad442f9d69aba4093fba65e77f234749de89d712d5ceedfade0de2083,Lab archive P16,experiment record,Apache-2.0,reviewed
+research/history/p16/kv.csv,e9750a3e8db87b6db41cbdb9a78982e6afddb0fb4f03742d4c823b29a6242aa2,Lab archive P16,experiment record,Apache-2.0,reviewed
+research/history/p16/logits.csv,ae14c43a2f1209791ea5e8911857019d5bcf35da7794a544f10ca1879d1d14c2,Lab archive P16,experiment record,Apache-2.0,reviewed
+research/history/p16/rowcheck.csv,22743bcc243f36b2bc4b59d2dd38a0ec798394ea82a669a84cb7351373277e3e,Lab archive P16,experiment record,Apache-2.0,reviewed
+research/history/p16/rowtime.csv,a6d9cee20311ab4a3f8b5a377952880d2628c73003ff04bc049e9cc823b6ee50,Lab archive P16,experiment record,Apache-2.0,reviewed
+research/history/p16/source/analyse.py,d0ebfbf32fa2c50a34258bdde6af2f5688fdb0951473c824fd4543eebdbd701f,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/audit.py,545d1bbbf8168363061d70b7821c54c31d1821e1e4b0292dbb4dcec61ca5e391,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/distribution.py,fe249d33473b2739b658baab0501415f3b00a7e8530d139e8f6ecd7ce10dc7dc,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/engine16.py,4169b587b9333972467522d6ab744be6e9d4fc7cb9a32ae31717b3ae7c5fa3d7,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/mimo_config.py,4281e83a9b86dce29ebee272f65f82beece1499c731b155f958eae435c03a422,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/pd/audit.py,f4a33d7ab75368932b3959982bf69821d1ddc0e0a8eabd9f88ff2d807bf5ee31,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/pd/client.py,b868c75bc6a127d08f570a74d85abb8e9a8a96ab4abf37e8afb99c2629ebcb62,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/pd/connector.py,01f3cce9feb9b057f1bbef54e7c5561dcda542d4960edc0d418b6023bfce74dd,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/pd/gateway.py,28c4ac65daadc0e3bddb50227021ae3dd63fcfb7870af759c0cfb7e8c8236454,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/pd/lease.py,ec9edfd42c65415e98cde95bc7961fc3ed2547eaeb92ea3a8b68caae17f3b44a,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/probe.py,a76d6f7d39916eddb658f60c3a228c839f57e8c0c640963790fd4e785da81816,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/rowcheck.py,ef398a8e4f59c238a985b5dac156d2fbaae27c31f81b01dcde0a29bae53cc4da,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/rowreport.py,9fd6052e3599b701a6277639d344e5abf6c89d72cbfb20a6fb568e3b7faf3a77,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/source/run.py,3349fd568a64194598b5b4af90c6fae65f38963048a8b36a5e9679aae520ea8a,Lab archive P16,implementation,Apache-2.0,reviewed
+research/history/p16/spread.csv,f9dfa5bed09cc93d4cf5dd21381c09de8b95b3a65bbb0a212d27d6ebdfd1f20f,Lab archive P16,experiment record,Apache-2.0,reviewed
+research/history/p16/timing.csv,6aca0329686a31511b2883261394b54bcf24b9f221feb18c369e7a206127f77f,Lab archive P16,experiment record,Apache-2.0,reviewed
+research/history/p17/apc_pairs.csv,997e00612facded02b57f1077a03c306994afcca0e72d6fe0a72b433acf8a932,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/crosscheck.csv,011161ffa36ac4d7a423c6b2b00cb01d538c2403203befc9c2a331b8e03333bd,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/cuda_correctness.csv,4ba1c5a6ea4d93622e5ea9cc36165c5b7aec7dea1c745547aaf649bd5e9b29f8,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/fp16.csv,edf8ce13cf5c10a7e9b2f290793d54315fe39d10a3c52eb6379ae2315a0d3b3c,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/fp32.csv,d254f1ac3e99ac9285650349057827a24deba2d942c58f9d29d1f76d05f44270,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/matches.csv,88c1093e03f8dd4c2d009f673b5dd844752a837ce0af5f59a36a4d9f9ab75d3f,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/pd_transfers.csv,ec61e9cbfb043b5aa328efef4b04f2104a3b14fc9d57be9ef9c8ab7331acc5ac,Lab archive P17,experiment record,Apache-2.0,request alias
+research/history/p17/quality.csv,2751119a41efcc23d9033853dd92a4f24315c22891b8aae5c2901eb8a5723086,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/ranks.csv,9e347b708e38781873f68e8a4b23e5ced4f3c23806fe833941a04100c28b85e9,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/resources.csv,af7245d445d35115c2a683235e443821d56062c4fa4214810c2f2832fd2110f8,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/rounds.csv,c677f8a221ee4d32f676a491a904cd93972d9cb600df3362e5f4ab63b657dea7,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/runs.csv,2a591f90badb5af49d6593315258abe8f69cfb488dc682b5f1a3b45985d94261,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/scheduling.csv,45414809298fdb9f2cd689a0e8e51f4a9970075eb799ddcf81d02ca295568440,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/service.csv,e873878e2bfec67ac3ff192248a429387e5c9c772ccfddb1a61f51cacd40d57b,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/source/audit.py,d7cf04e3ea011704c1018a4bbad62ac9290afb3d50f05e17477ce4b2bb940cdc,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/client.py,7e7454d7022913f651495207b4b41d3f4523fd9c04189eb3cecf05f672264255,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/connector.py,01f3cce9feb9b057f1bbef54e7c5561dcda542d4960edc0d418b6023bfce74dd,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/cuda_report.py,138aa8761b4aaa05d938b6abb0485c84dac03e768a3d13aa52051b9d5f14f185,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/figures.py,929c1cb2756d200a4604ecd576d78cded1ef377705cb6e4ed5d9d0a4ceeaf653,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/gateway.py,28c4ac65daadc0e3bddb50227021ae3dd63fcfb7870af759c0cfb7e8c8236454,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/lease.py,ec9edfd42c65415e98cde95bc7961fc3ed2547eaeb92ea3a8b68caae17f3b44a,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/plan.json,0534f27fc7ae36b32cd63f9b320b4e9202463214e783756e6ecf2e32a83a873b,Lab archive P17,fixture or configuration,Apache-2.0,reviewed
+research/history/p17/source/plan.py,8195d9eea557c2f4c13776197f9840151727e95be033e1917a74a8a3bfea219a,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/prepare_steady.py,8eea1eb89112ce79e8740e13cb8b3ea32ce5c3e117c089a64912f81f8d996d56,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/quality.py,dbdb2c6f4e751d83acb689aa5f33411b934fa9bf74871185f90af1873ee009d3,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/queue17.py,6f541727ea0f3eb48b0d41ce62a3d561cb294b0e821590f2ee297dac43cda383,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/resources.py,4d0d3c3907f56d463c77afd2afb38ff17e3425070050e5a4cab77b3f0ab0eb39,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/service_report.py,a43fb5d800f6e1f43f30f9052a41e2ccf239e8862e29ff6dd657fe8f51e1d232,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/teacher.py,ffa9aed68a41f7f0a8dc0379d7e9ae426b470585276e5ae6b750fed847335034,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/teacher_score.py,32d92ae5c4cf74a953ac186c40f51343f2faa4eeefc4558643b9a99de3086a5a,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/teacher_worker.py,cf7b5b6e55958c25de8ec66fd2a51c59029e1081146f6e83a5493e10ab872eb3,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/tf17.py,b550f178b650bad7262c86ad18ef2b307cca9e9cc4ec14632d7c2c703db9ac6f,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/validate.py,ce8548507d8e4091022ab16b8a1086822524e3df010d46edff3d07886951913d,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/verify_weights.py,9e376f7fa28bb6930a92a1622885b3bfe91f623f1938915124f97ecaed7d0cd2,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/source/window.py,a3226d894785b505d836ef0f29a34fe33649ac181478da7317371dc0347f7556,Lab archive P17,implementation,Apache-2.0,reviewed
+research/history/p17/teacher_summary.csv,3b5108e9a8373b60779cf88acdee5bdc48bfa1cfaadc46c4e6ca45e47a7c4e60,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/teacher_tokens.csv,f169a3c9c09a9e5e2aa086f204b6b5370b4089f7f87c04b9cfc1df1d8d4153c8,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/transformers.csv,c6ec7a35baddda60f356fc12189d05e76421f3daf86e7e2b89ea4d427d43d734,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p17/workloads.csv,075e615e65ff9c5a96e750bc9306f3cd96bbf3e4cc41d656095088fd47dfd677,Lab archive P17,experiment record,Apache-2.0,reviewed
+research/history/p18/cuda_audit.csv,fc521c27ea2b36c9a0659f152e4b14ffa4f9269dff495ba7c3c994111ce5a174,Lab archive P18,experiment record,Apache-2.0,reviewed
+research/history/p18/history_audit.csv,8fab48b46b6d141fb17220f0cef0e4387cbaa4c8c452118bc78f933dc14f150c,Lab archive P18,experiment record,Apache-2.0,reviewed
+research/history/p18/pd_audit.csv,a7cfccf3d559620e47af421a1924f1fcc03d3a57ba459e507bdbb04649ac6eea,Lab archive P18,experiment record,Apache-2.0,request alias
+research/history/p18/quality_audit.csv,6918bc0d8e3504c72b5a48f79a3bb46ecbec9a63f0c46fbd112ea883c042bfcf,Lab archive P18,experiment record,Apache-2.0,reviewed
+research/history/p18/service_audit.csv,e98daf69dba371c26c5b7184a51351c311387f4ab06d8852bf7b6aab9e6c1e05,Lab archive P18,experiment record,Apache-2.0,reviewed
+research/history/p18/source/history.py,4b5c4f3309998ebf11ce915c3a2c415955020915f3d169fe8ac411fd93796bfe,Lab archive P18,implementation,Apache-2.0,configurable root
+research/history/p18/source/review.py,f7f869aa74f34b5524700008d253d48fe9b90025e5a95daebfd8eaed72a3314f,Lab archive P18,implementation,Apache-2.0,configurable root
+research/history/p18/steady_audit.csv,81f3ece1ce3daf7b872819cda71da8cd47eef25f442a8ea858b7b93677917dc3,Lab archive P18,experiment record,Apache-2.0,reviewed
+research/history/p19/check.tNnecDlg/conflicts.csv,b8e62aead751cb6ce87c6c094068dfe30eaea72bf0534d665ced79a92c634d9a,Lab archive P19,experiment record,Apache-2.0,reviewed
+research/history/p19/check.tNnecDlg/norm64.csv,3e30cd5aa89d39a0da252bbc1a61db607981c37a3ae3d54e70624c9992353de6,Lab archive P19,experiment record,Apache-2.0,reviewed
+research/history/p19/source/cli.cpp,e128a0d87c5bac8c989e74f42b6c4e42d241da21b8dbc495ea6e4430f75b8779,Lab archive P19,C++,Apache-2.0,reviewed
+research/history/p19/source/compare.py,726fde9000c4ae35e20998090a7ec9ab2c17a6ac5c10661e2f7549a57c4f2e47,Lab archive P19,implementation,Apache-2.0,reviewed
+research/history/p19/source/export_weights.py,f93ee4ee00ffae75aa19ef727aa82ec75d816925a5ee79ac954b62c61ec80292,Lab archive P19,implementation,Apache-2.0,reviewed
+research/history/p19/source/intervals.py,37c807f19cae5d29dbfb4c0d946fafb084e446ff27b5ac3c0b3e2cc905d37c3f,Lab archive P19,implementation,Apache-2.0,reviewed
+research/history/p19/source/inv_freq.hpp,42d9a7e352686476dc793f3eceb98995d7829e34601a6f861aa264024d0574c2,Lab archive P19,C++,Apache-2.0,reviewed
+research/history/p19/source/isolate.py,f50ca075b24283fff048f813bc1dbcf9ff2105483934444d78d4c47aefe32cfb,Lab archive P19,implementation,Apache-2.0,reviewed
+research/history/p19/source/model.cu,84f790fc41efb908fb3995e6d221343e7b66891ebd9e42b2697f8ae81de5060b,Lab archive P19,CUDA,Apache-2.0,reviewed
+research/history/p19/source/model.hpp,709d21720e5e9efd3e897b0040fd47feedd2616bd5c9d64bcca87f9f1a448ec8,Lab archive P19,C++,Apache-2.0,reviewed
+research/history/p19/source/norm64.py,7041c68c19d5ac46417076b9c61cf42576ec013179c4ae187c8426fb9bf89a3c,Lab archive P19,implementation,Apache-2.0,reviewed
+research/history/p19/source/plan.json,debb4025e8b6f40148dd17150b90dcd255c833ee8bd5e473d53fb9bc86cd9e18,Lab archive P19,fixture or configuration,Apache-2.0,reviewed
+research/history/p19/source/prepare_rope.py,64788c82ad56f28741341373d260c2768872b017bfbc6113557ec85323226faa,Lab archive P19,implementation,Apache-2.0,reviewed
+research/history/p19/source/spec.json,5e87da260a1163abaa85363faf72c8bed3be3c4f0a3add947f57080c6cd15f20,Lab archive P19,fixture or configuration,Apache-2.0,reviewed
+research/history/p19/source/weight_reader.py,65a19ee16ff64389fe8bd753b7a80a0527c336ce67ab415819187005233405e9,Lab archive P19,implementation,Apache-2.0,reviewed
+research/history/p19/source/weights.cpp,bb96cf31997b5d031c6c0486e0acbcd95642cf8f6baddb2b0440f8693f8a5955,Lab archive P19,C++,Apache-2.0,reviewed
+research/history/p20/run.dSU3SP4S/deployed.csv,bec57185f16165a141eb4fca1b9d3c548d244aa82970b7bb8abbc6260f8bf88e,Lab archive P20,experiment record,Apache-2.0,reviewed
+research/history/p20/run.dSU3SP4S/rejected.csv,c85ce0b2eb56d5f891c2adad3d34c2104ff35eaa5ca06c2c21656bc1aed498a2,Lab archive P20,experiment record,Apache-2.0,reviewed
+research/history/p20/source/bench.cu,829e6e7b118a248d4aa84df0b39045d7e94e27838244a2798030165b854ecccb,Lab archive P20,CUDA,Apache-2.0,reviewed
+research/history/p20/source/calls.hpp,037cfc0917b66852d7e87b444df19b3a91bf8bccee947375e0aeb5e618e3c7ba,Lab archive P20,C++,Apache-2.0,reviewed
+research/history/p20/source/half.cuh,e7d17ae965db879a012508ae3232d8bd85f3015a09fa4da85c449d7468bc2ca8,Lab archive P20,CUDA,Apache-2.0,reviewed
+research/history/p20/source/inv_freq.hpp,42d9a7e352686476dc793f3eceb98995d7829e34601a6f861aa264024d0574c2,Lab archive P20,C++,Apache-2.0,reviewed
+research/history/p20/source/model.cu,b8d2e25f7c8a5b4a8f28885da3afa8464c38e020bd4b8e33954ea521b8dc1e8e,Lab archive P20,CUDA,Apache-2.0,reviewed
+research/history/p20/source/model.hpp,613dfb54db84ef8469d994e4ba4e6d339d6a31d7a706a36691a036c85b9bf6b3,Lab archive P20,C++,Apache-2.0,reviewed
+research/history/p20/source/ops.cuh,35695b791fbd6361851c42399112ec60f082e38dbbb02e9bab7ebc2869ec720c,Lab archive P20,CUDA,Apache-2.0,reviewed
+research/history/p20/source/regression.cpp,79f4c5a7e66dd22d43e3bee615f400c10d38447e374e7cc590f7859abececbd0,Lab archive P20,C++,Apache-2.0,reviewed
+research/history/p20/source/regression_model.cu,6ae30c3b3ec295a67baf14698d96640f427df695211a242350ec193329a41271,Lab archive P20,CUDA,Apache-2.0,reviewed
+research/history/p20/source/requests.hpp,9c13b81cc141f90651a6302edb2e400b125377f70c23129470481f4a9f9109a1,Lab archive P20,C++,Apache-2.0,reviewed
+research/history/p20/source/select.cu,96d8c36463302735c42e056e98c3010359ec6ee33fdec292a96c9c5159330ae6,Lab archive P20,CUDA,Apache-2.0,reviewed
+research/history/p20/source/shadow.inc,ef33214c273001e4242fd7c029e3bf4835298ef67bace4ba9004af099c94b788,Lab archive P20,CUDA,Apache-2.0,reviewed
+research/history/p20/source/weights.cpp,bb96cf31997b5d031c6c0486e0acbcd95642cf8f6baddb2b0440f8693f8a5955,Lab archive P20,C++,Apache-2.0,reviewed
+research/history/p21/decode.csv,01b564795c587cd395fe2acdaea5b475ec15a1181bea4cb6127d0d013bc3a3fd,Lab archive P21,experiment record,Apache-2.0,reviewed
+research/history/p21/ep32.csv,b842cf927b59143702b5d3f95d61f72290490b4ae74d65b02ffc709bbe1afc83,Lab archive P21,experiment record,Apache-2.0,reviewed
+research/history/p21/epnative.csv,4c750c0a36b5e138cb6752f297195c81ee644da2d50c3fbbc19dcbdaeeceb8fd,Lab archive P21,experiment record,Apache-2.0,reviewed
+research/history/p21/exact.csv,3e39e26d9c1047461db48df78f7670054d3edef9745b61423e4b79e6cad59852,Lab archive P21,experiment record,Apache-2.0,reviewed
+research/history/p21/fullqkv.csv,63f36feb50bc04a5d854f28154865d59281a7eebe6405cb87015e7e5ce6f6b9f,Lab archive P21,experiment record,Apache-2.0,reviewed
+research/history/p21/source/compare_decode.py,54398d0ae08f0d55356e8bdc42caa4c54e30f0c1622d4baf7d7614cdba772e46,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/decode.py,4c2651f63880fdd164994279439eb1ffb52df360e705029494a5db0b6b5e7d35,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/decode_worker.py,7ffc7f7bfce62aba34c0baaa71bd7da12d713947ca6de551b197a0272a1ed0b8,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/moelab_ep/__init__.py,8cb7bb84284a18af5478f6c77eb7eb9a74d08e83eceda526af9bb322ea6765f2,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/moelab_ep/model.py,01e98cc5f8308639428f50548e30383eaf73f68c2ca1b2b057c33f79183fa532,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/moelab_ep/owner.py,65c4c05447ac92673959fcae65ef6d88b2191c98e2078135b00ff7dfc4611f17,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/parity.py,a41436e50c079a3254ad3a2167d830ccb5036ffaa8fadded42e610f27917fa5c,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/probes.py,3f067f64ea91974487e9442bfccf99fac692e42bdfc3909f366049ca2c220041,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/score.py,141125e68bc0d32cd4365e94f1bec45dc37a014de61d7fc54754590c74814a1e,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/teacher.py,ffdda1c65993e99cabe56ed8d27fa63a1c73727d65e5ba550398fe8baa092b84,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/source/teacher_worker.py,26c83a7cf68d717cf6c3af492a5ab919dafe6ae0e56a9e600a6df4d3499cd973,Lab archive P21,implementation,Apache-2.0,reviewed
+research/history/p21/tp.csv,a40589867d5e5b81fddabf5b290a5103e2b96ab6e6d84bc7ba05469d75fca905,Lab archive P21,experiment record,Apache-2.0,reviewed
+research/history/p21/tp32.csv,d2a4942046ded4b39628f3521ba458c40844f77ae6b76078bc3bf5a3ce422fb6,Lab archive P21,experiment record,Apache-2.0,reviewed
+research/history/p22/proof.csv,80fc63c76bf6125d2a54647baf67e4d64ead41d94afcaf2c7224171cbd20fb79,Lab archive P22,experiment record,Apache-2.0,request alias
+research/history/p22/source/client.py,7e7454d7022913f651495207b4b41d3f4523fd9c04189eb3cecf05f672264255,Lab archive P22,implementation,Apache-2.0,reviewed
+research/history/p22/source/connector.py,01f3cce9feb9b057f1bbef54e7c5561dcda542d4960edc0d418b6023bfce74dd,Lab archive P22,implementation,Apache-2.0,reviewed
+research/history/p22/source/drain.py,f0ce1dd07b299cea8fc054d60143f9cff3e68c0ea08e283248a353e96a079192,Lab archive P22,implementation,Apache-2.0,reviewed
+research/history/p22/source/gateway.py,28915fe8c3d718e6880a93fa04e038065d8ba7d7f8a35fb7533f5378e3988bb9,Lab archive P22,implementation,Apache-2.0,reviewed
+research/history/p22/source/lease.py,ec9edfd42c65415e98cde95bc7961fc3ed2547eaeb92ea3a8b68caae17f3b44a,Lab archive P22,implementation,Apache-2.0,reviewed
+research/history/p22/source/plan.json,0534f27fc7ae36b32cd63f9b320b4e9202463214e783756e6ecf2e32a83a873b,Lab archive P22,fixture or configuration,Apache-2.0,reviewed
+research/history/p22/source/proof.py,0babdab485da952078f1a037a8fca371a7fd3f88fcf07a9f3f23f13bcd9d7f0f,Lab archive P22,implementation,Apache-2.0,reviewed
+research/history/p22/source/queue17.py,4edd101fb1824284967d0c65c09d03f86dd2dec5c7abcaaf59e45958ce2bf3a9,Lab archive P22,implementation,Apache-2.0,reviewed
+research/history/p23/quality.csv,a1c871d0f94a8e87ec080545a74d14e41ec1039ad922d4370c81759d3ab809c8,Lab archive P23,experiment record,Apache-2.0,reviewed
+research/history/p23/source/check.py,0a4c6c8dd7b5c64f625cf134369816cd3879dc49135d572dea9bf6dd7829ee35,Lab archive P23,implementation,Apache-2.0,reviewed
+research/history/p23/source/engine16.py,13e6290f876373a36e8dae44812edb63a2c2cb99a4d0cef5da91acdb0cb07fe6,Lab archive P23,implementation,Apache-2.0,reviewed
+research/history/p23/source/rowcheck.py,288922b3b70318d785fbad692211686c726f20c772ddc58e664f527206b32317,Lab archive P23,implementation,Apache-2.0,reviewed
+research/history/p23/source/run.py,d3bb64d8de5609ccd8c57a4ae78e782fec5ce42266d509f58eca8faa257a15d8,Lab archive P23,implementation,Apache-2.0,reviewed
+research/history/p24/final.log,fb2154d8bfc151d63a300316fa632dbbf2c2d72a510c3d3f34e996f8c493bf1c,Lab archive P24,gate record,Apache-2.0,reviewed
+research/history/p24/source/gate.py,f44da09212eeffb7a6d8e83a30512f6d63e14b57229fc7534f84dd08c4a8d9bc,Lab archive P24,implementation,Apache-2.0,configurable root
+research/history/p24/source/score_pd.py,9f9700bd59b4172c0eed832a482d289b05a4ff672c7a176750d58f4c561e949d,Lab archive P24,implementation,Apache-2.0,reviewed
+research/history/p24/source/stage.py,0bede2a7658a9ac470c5b45e64871506c3ec2d04126badffc8abcf5403055e30,Lab archive P24,implementation,Apache-2.0,configurable root
+research/history/p25/differences.csv,568a486ffea3db41971c33de42e4ff6d76e04a0888052aaf9648a75204042da4,Lab archive P25,experiment record,Apache-2.0,reviewed
+research/history/p25/service.csv,e0992b853bb435236a94bd08dfad776cd30d5dd356e041d9cb3c7b293da77bd4,Lab archive P25,experiment record,Apache-2.0,reviewed
+research/history/p25/source/analysis.py,221f079633848199148add1f60460b4b1a36c98d566f5fdfd17671658a281148,Lab archive P25,implementation,Apache-2.0,reviewed
+research/history/p25/source/connector.py,393643cc287f5cfc86048b3c718dc16cd424750da3307467c251fcd6c20494d0,Lab archive P25,implementation,Apache-2.0,reviewed
+research/history/p25/source/quality.py,56d6684da03ce041acf7d72291e5786b900e3cb24c1f123d1748148c8826dc1c,Lab archive P25,implementation,Apache-2.0,reviewed
+research/history/p25/source/service_metrics.py,c64555666356a9272c207e2af383599846e8fef07250606260fa8ad3599675f8,Lab archive P25,implementation,Apache-2.0,reviewed
+research/history/p25/transfers.csv,62cccda045e551733340988ec3d8db98177d51e0ef36cf75a9ec5cdac6f985db,Lab archive P25,experiment record,Apache-2.0,reviewed
+research/history/p25/verified.csv,64462fd3a685c01f1db31138dd246c13ff86ce6084c544f48b7ac4dfc9bdb1c8,Lab archive P25,experiment record,Apache-2.0,reviewed
+research/history/p26/engine.csv,10a04c64ffdd19fcadc355f78e4738cad8d0818e3ee5722978569bd5f56c5dc6,Lab archive P26,experiment record,Apache-2.0,reviewed
+research/history/p26/ep.csv,7a4ceb60606656d4275f1e726deaad3f8fd11ba389c919ee26cdfef2cc319bcd,Lab archive P26,experiment record,Apache-2.0,reviewed
+research/history/p26/operator.csv,8d837133f392dbaddcf8aa26fee3f1e834873030fdf7e4924f299bbda5a0c074,Lab archive P26,experiment record,Apache-2.0,reviewed
+research/history/p26/source/bench.py,49501ee914349b3d66cead123d39ae5ef3ef348b4b0e409cd8540a056524c236,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/compare_decode.py,54398d0ae08f0d55356e8bdc42caa4c54e30f0c1622d4baf7d7614cdba772e46,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/decode.py,4c2651f63880fdd164994279439eb1ffb52df360e705029494a5db0b6b5e7d35,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/decode_worker.py,7ffc7f7bfce62aba34c0baaa71bd7da12d713947ca6de551b197a0272a1ed0b8,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/main.inc,d30e6de4e010af5f41b2a0da53cdcc526791971890d3ce6996bbf9b9772b75aa,Lab archive P26,CUDA,Apache-2.0,reviewed
+research/history/p26/source/moelab_ep/__init__.py,8cb7bb84284a18af5478f6c77eb7eb9a74d08e83eceda526af9bb322ea6765f2,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/moelab_ep/direct.py,682d720c8e6c862a02f11ce595daee4b7b2b65a22a1b95515a2b9382de3f0718,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/moelab_ep/model.py,c4a626b102a5063b98b5c5d544e62999d9350bb53aa7c9a47b258ebd23167d4e,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/moelab_ep/owner.py,7cc9eee820baffbf950437171ab4fc23914f53cd75b35af08f68ca9b8187ed25,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/parity.py,708dbfa719727083f87e8d0e81ca8491a817fc838d8425ee933bb49b499b1068,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/probes.py,3f067f64ea91974487e9442bfccf99fac692e42bdfc3909f366049ca2c220041,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/score.py,141125e68bc0d32cd4365e94f1bec45dc37a014de61d7fc54754590c74814a1e,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/summary.py,f9f270ed2324c86bc5e49c7030a6bfe719e89a23bdd52d6fdb3007d86a782fa8,Lab archive P26,implementation,Apache-2.0,configurable root
+research/history/p26/source/switch.py,231791363bdc3f27f49f5f724e8dc0a1d471520d7edb4b51ea6346911a5bb337,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/teacher.py,ffdda1c65993e99cabe56ed8d27fa63a1c73727d65e5ba550398fe8baa092b84,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p26/source/teacher_worker.py,26c83a7cf68d717cf6c3af492a5ab919dafe6ae0e56a9e600a6df4d3499cd973,Lab archive P26,implementation,Apache-2.0,reviewed
+research/history/p27/1.csv,bec57185f16165a141eb4fca1b9d3c548d244aa82970b7bb8abbc6260f8bf88e,Lab archive P27,experiment record,Apache-2.0,reviewed
+research/history/p27/2.csv,bec57185f16165a141eb4fca1b9d3c548d244aa82970b7bb8abbc6260f8bf88e,Lab archive P27,experiment record,Apache-2.0,reviewed
+research/history/p27/events.csv,a46bce8ec29c08d1cc94db0f9e0e5433514dcb96b013fb3e0ec9f1fb8fc22f88,Lab archive P27,experiment record,Apache-2.0,reviewed
+research/history/p27/logits.csv,bfd386a3010a033f461dc8b8259b63fa3c3ab5cd480e005c553e2a78e38d651c,Lab archive P27,experiment record,Apache-2.0,reviewed
+research/history/p27/rejected/1.csv,25006c62d084e157b0d67fb636c2a69a0bc0a63d8554768200e765f27780ff66,Lab archive P27,experiment record,Apache-2.0,reviewed
+research/history/p27/rejected/2.csv,f1e30cd955bfa026fc9eec69256fc63152b12eac0693961ec1e4df555f90fcb9,Lab archive P27,experiment record,Apache-2.0,reviewed
+research/history/p27/source/bench.cpp,0f75bdd65cb5500e232b185816c508915820c256c214cf4c83ac77c5ada916dd,Lab archive P27,C++,Apache-2.0,reviewed
+research/history/p27/source/calls.hpp,037cfc0917b66852d7e87b444df19b3a91bf8bccee947375e0aeb5e618e3c7ba,Lab archive P27,C++,Apache-2.0,reviewed
+research/history/p27/source/inv_freq.hpp,42d9a7e352686476dc793f3eceb98995d7829e34601a6f861aa264024d0574c2,Lab archive P27,C++,Apache-2.0,reviewed
+research/history/p27/source/model.cu,88093d1d5aa1efb61a20b0a2d76602f711245f3de9f53a6b33a9b73859a93b9c,Lab archive P27,CUDA,Apache-2.0,reviewed
+research/history/p27/source/model.hpp,3d5cea2a10cfaf59b354fc80b1c1dad6a81105995668dfea034d14e1b5f42221,Lab archive P27,C++,Apache-2.0,reviewed
+research/history/p27/source/ops.cuh,35695b791fbd6361851c42399112ec60f082e38dbbb02e9bab7ebc2869ec720c,Lab archive P27,CUDA,Apache-2.0,reviewed
+research/history/p27/source/pair.cu,58c2200a4e48aa8e32aac2759265236baf28cabb347ec474b1810ae36d98e468,Lab archive P27,CUDA,Apache-2.0,reviewed
+research/history/p27/source/probe.cu,b07be228324323a636963f387708d4d279374b384b48e665de31140cedaaadd6,Lab archive P27,CUDA,Apache-2.0,reviewed
+research/history/p27/source/regression.cpp,738b196b3da0166accafb168728c58c2838e4ae4051ed6e4c99b05daec312e06,Lab archive P27,C++,Apache-2.0,reviewed
+research/history/p27/source/weights.cpp,358e90ef500e0feffd4b8cab5d2a25e5fcc34e6909f50b5cdaf925ff1d09c310,Lab archive P27,C++,Apache-2.0,reviewed
+research/history/p27/times.csv,f40e9be2acbe0ec61697dd8c812e68da66068c0906d7f2300c95d78b2151672e,Lab archive P27,experiment record,Apache-2.0,reviewed
+research/history/p28/base_base-vs-direct_base.csv,d0307d42d2d2fd71c097628192d73720cd522dd5a55b9ceba0ccafa662245a69,Lab archive P28,experiment record,Apache-2.0,reviewed
+research/history/p28/base_base-vs-direct_direct.csv,2bd58deab8b54f6e0236a9098a679921879ca05e43fc6acdecd046658701abb3,Lab archive P28,experiment record,Apache-2.0,reviewed
+research/history/p28/live.csv,8cb0a1187b890775957de1f5717c8fde952185140206e9eae7551879c3e8ce66,Lab archive P28,experiment record,Apache-2.0,reviewed
+research/history/p28/source/audit.py,b908aeba6cbc5e6f34fb0224a7d4983d8e4707e2b7480e14db52ea4e2856fe9a,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/base.json,8cc473902ac37384498697f396e4be0065cb917a0b7698f2f918a0ff84919074,Lab archive P28,fixture or configuration,Apache-2.0,reviewed
+research/history/p28/source/compare.py,a8c5b6cd3d557ee993896bd72d366b0db31da8ca61294ad40b3d8d8946df2fb8,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/decode_worker.py,7ffc7f7bfce62aba34c0baaa71bd7da12d713947ca6de551b197a0272a1ed0b8,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/direct.json,ef5402ab2f47efc44bfb24dab8c769beef2456babd69bf2342e4646186b103b3,Lab archive P28,fixture or configuration,Apache-2.0,reviewed
+research/history/p28/source/loop.inc,e28ad406bd33c96e959ef9c4d2876229e7ff9bb0e392398946352d60c8e2abe2,Lab archive P28,CUDA,Apache-2.0,reviewed
+research/history/p28/source/moelab_ep/__init__.py,8cb7bb84284a18af5478f6c77eb7eb9a74d08e83eceda526af9bb322ea6765f2,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/moelab_ep/direct.py,682d720c8e6c862a02f11ce595daee4b7b2b65a22a1b95515a2b9382de3f0718,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/moelab_ep/model.py,9ab7025ba5661ce35aa37475fd29cc8eb063e6693ca276e8e6faf90905f2cd01,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/moelab_ep/owner.py,7cc9eee820baffbf950437171ab4fc23914f53cd75b35af08f68ca9b8187ed25,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/observe.py,877397a2980317901c7b91c7caeb405e418d091378e9b3f2983b20a7bdb1db40,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/parity.py,eadc9da672ef0a21b35b330f8802638d46736af3948d1854ee823497cb58389d,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/plan.py,e0c431e2dd0540d61a04e4e88c2859d646dc9b6d1ed6be616a6994c53617746b,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/replay.py,f706bd1358a5492eac9d9a099b180fa49a8f51cb8d418f76c877493de14efbce,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/service_check.py,095e5413f9ff8b2ebbd59b9e824f978c305a8f7cd72a8e488a8fd450794030e4,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/source/stable.py,388f59bca33a3f2dc117f5922bfeb9d5916b8e6f672f130143ac15c5b9c284be,Lab archive P28,implementation,Apache-2.0,reviewed
+research/history/p28/stable_base-vs-stable_direct.csv,eb48c0f2287154247dce6d0771c64a45e6caaf248eb37adcdac75345ea9b4d4c,Lab archive P28,experiment record,Apache-2.0,reviewed
+research/history/p28/teacher_base-vs-teacher_direct.csv,6916a55cc79b800468b53ffe38b81529ac48190e21e8c425c421257051674dfd,Lab archive P28,experiment record,Apache-2.0,reviewed
+research/history/p28/teacher_solo-vs-teacher_base.csv,d775bf490fb2324081c203f12931d478a23ec566e4f32a872fe724e429dadff2,Lab archive P28,experiment record,Apache-2.0,reviewed
+research/history/p28/teacher_solo-vs-teacher_direct.csv,c58271c9c6b1aa98651b913d89d533c83a208074093c33c2c30c68d0af1e02f4,Lab archive P28,experiment record,Apache-2.0,reviewed
+research/history/p29/differences.csv,4efbe281883ec3d0342fdbdf1bf7a6b1ee7223958c6656e343cb30f60d63d83e,Lab archive P29,experiment record,Apache-2.0,reviewed
+research/history/p29/service.csv,f2c0308607e200decd839014079fb402df97436ae34e1d04600f5b24809a634f,Lab archive P29,experiment record,Apache-2.0,reviewed
+research/history/p29/slo.csv,aa9ab18014957199289c39f8c979aa3d0b4fa108b5aa40f043a4f018362e4b6c,Lab archive P29,experiment record,Apache-2.0,reviewed
+research/history/p29/source/analysis.py,edc8bc94caa22033ce919fc59b0d3e6ee0fd2505be48f47b6efe5a74c8ee9ef0,Lab archive P29,implementation,Apache-2.0,reviewed
+research/history/p29/source/check.py,7e8e5a98c6f8ba1d5b32f133cec15c671792cf8d3861f8bb9fd887fa22e74b0d,Lab archive P29,implementation,Apache-2.0,reviewed
+research/history/p29/source/graph.py,8f9cafa647968d1b1b17d3b51ee812b99c8dfa06189cb12146a2e19fdcb1e874,Lab archive P29,implementation,Apache-2.0,reviewed
+research/history/p29/source/graph_gate.py,a396e88443d9414f933b5a8dddb8f3ce4d7511983c3ce475745724bc5308030f,Lab archive P29,implementation,Apache-2.0,reviewed
+research/history/p29/source/probe.py,a11d13101678cd4180aa8a73ea753f2de300dfd12a494deaf55babb3584478dd,Lab archive P29,implementation,Apache-2.0,reviewed
+research/history/p29/source/service_metrics.py,378620e96f869c3b4dc78565313972e55d4d5620d75dc7da2c01188e4902947d,Lab archive P29,implementation,Apache-2.0,reviewed
+research/history/p29/source/slo.py,ec363b0f37c48252d8964cf0a56bdcdc1d26f371cdb2b88269a13f7d73217fe3,Lab archive P29,implementation,Apache-2.0,reviewed
+research/history/p29/transfers.csv,82cc11af140f74d4c52857a32e6d49972bbfde3d222e25a3ea6c25eead596a58,Lab archive P29,experiment record,Apache-2.0,reviewed
+research/history/p29/verified.csv,080b8173bff58e12004ad6e88821d7764911f2baf65edaf9cdff54b3c8ea9739,Lab archive P29,experiment record,Apache-2.0,reviewed
+research/history/p30/P28_stable_base-vs-stable_base.csv,d244bad63830c514e4964c7220b95810e97d3be15b721c95306fb23e5a09cdba,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/differences.csv,cbc975ca41e948f766f3fbd486d838611269b4adfc3cf5a7a2c9e189adc1f119,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/dispatch.csv,abb53dba50a867ca523ccad070a3c53c5a53375bee553db22b13e5cf1475398a,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/events.csv,0ec5693bd094005eb7ea2ae96d211fe4432a8eca057969d161b40bc725b1f76b,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/kernels.csv,6cdf825afda0c4f2e2c11bed173fc50a70cf35e54d91c04f0c059becf7365d09,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/live.csv,e8941b84739aeeb90aa88dd40980f721515ac52b8920d7412c94501f8189cda9,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/operator.csv,2986e71fefa5514362a0ae23659bf999107f30da23c0babf4f8ff3bb051c75ad,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/pooled.csv,4353e419feb5c2a4dcb683f25082cfcf339decb6ffe6ad9a36c90c54053cbea8,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/service.csv,c449f904c9f8c5b47bd95b28a35c8d3a62d8cde32022e0a5f5b4b42e70b3d2dd,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/source/audit.py,b908aeba6cbc5e6f34fb0224a7d4983d8e4707e2b7480e14db52ea4e2856fe9a,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/base.json,8cc473902ac37384498697f396e4be0065cb917a0b7698f2f918a0ff84919074,Lab archive P30,fixture or configuration,Apache-2.0,reviewed
+research/history/p30/source/breakdown.py,3a1545ab019f3869fc74b5d188e9ed682e6523babbd0c3a36f60319e1912e24d,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/compact.py,800cf9942a491e328e1a05487fe351f8a3774ee90384212358f24a90f3f6372a,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/compare.py,ff347e1000728b0d2df27c2b29a2af7b08ce944e074566ee0cf951798c01a46f,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/decode_worker.py,7ffc7f7bfce62aba34c0baaa71bd7da12d713947ca6de551b197a0272a1ed0b8,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/direct.json,ef5402ab2f47efc44bfb24dab8c769beef2456babd69bf2342e4646186b103b3,Lab archive P30,fixture or configuration,Apache-2.0,reviewed
+research/history/p30/source/gate.py,bccc075613bb0def4db6c3ebc0c53075a1cc1010469cd9e3f7f91c4af7e686d7,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/moelab_ep/__init__.py,8cb7bb84284a18af5478f6c77eb7eb9a74d08e83eceda526af9bb322ea6765f2,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/moelab_ep/direct.py,682d720c8e6c862a02f11ce595daee4b7b2b65a22a1b95515a2b9382de3f0718,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/moelab_ep/model.py,9ab7025ba5661ce35aa37475fd29cc8eb063e6693ca276e8e6faf90905f2cd01,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/moelab_ep/owner.py,7cc9eee820baffbf950437171ab4fc23914f53cd75b35af08f68ca9b8187ed25,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/observe.py,9cd23d4ba60947d3976f3309fab64268f01c70a69bd5c3b8ebab8ff1b4c3ebea,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/op.py,b648f5c52c9cd2a9d5d5da03def3a3ccc3d4efabb5547ff4cbeb5dceb7502a19,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/op_stats.py,e282269fc15f776ddc50d8b6966c903fa0af8e37599bc5a88845b482ef13ea1f,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/parity.py,e4bf106dbe96bd7e4d5d4bbc1258eee87afc41c256f539cc9d3cabfbb97071aa,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/plan.py,e0c431e2dd0540d61a04e4e88c2859d646dc9b6d1ed6be616a6994c53617746b,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/profile_gate.py,0ebb5b5afa465f96b9702cf92be9c8b09d8c60e732f4bfe7cfd8a22963333cc6,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/replay.py,044b12ca5112308db7fdeb9e0b5a696cd24e633d19a14adf9846d6b9997606be,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/report.py,2f07a60a9f17b45c1128d0fcd0e23b6094dcc5e76b0972f8a82544e45aa4c80e,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/service_check.py,095e5413f9ff8b2ebbd59b9e824f978c305a8f7cd72a8e488a8fd450794030e4,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/service_metrics.py,1266bed158eeadf248387708af9af8f85960eb39c6b497441644ab860f63b66c,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/source/stable.py,79d1d4f25ded2d13becc95744aa4c466d4e71ee92f63b5ca14d86f52623be6b4,Lab archive P30,implementation,Apache-2.0,reviewed
+research/history/p30/stable_base-vs-stable_direct.csv,eb48c0f2287154247dce6d0771c64a45e6caaf248eb37adcdac75345ea9b4d4c,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p30/workloads.csv,4847e61459fc149e4aa45d828c4130895e4864dd2c803c0dedb0701d51e5b4c1,Lab archive P30,experiment record,Apache-2.0,reviewed
+research/history/p31/arrival_gate.csv,fdce38a6edf83e52d259ae25f326f58eb2509707a4ab7ff44c21dd6dc3000731,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/bmm_base.csv,fcf65224f5883a4cbccb6b035ee2e31a88e200ade7b905a82099afb5fa3a3cc6,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/bmm_direct.csv,8fe68fbc30ab662d26d6661f5557f3b1b831198c09013f9eeaae766a2bdc5b00,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/differences.csv,18a655b79e5b94940976ae8a22fc3f09802890b33f43ed06446f92b15dd0b7be,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/edges.csv,f6b2830c9f5e708ff83cc0265ab97b9a912c0fa1b1149e94788a0da60f6d950f,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/expert_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/expert_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/graph_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/graph_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/latency.csv,ae40bcd41d184f1158d5bbae4a521772252e36c3152ccf7b493ca7e37b1052ca,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/live.csv,4a38a2d005c4a14dfb2e015118896f263c52a37d0dfb379277c48a02d17924ae,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/logits_digest.csv,6f01e3c137db39c32565e60a92755bdfddd86b8e6a3aaef34213d1d0188c193b,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/mix_summary.csv,566ef84275093c6b1b90d769d98b330ef16fb5f2748b6f13d15254ef3ac89699,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/mix_times.csv,20b3883d92419c8a2e51b88d525b34249206f2f3fa3ee11f72832cc5b729bd95,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/mixed_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/mixed_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/owner_summary.csv,7242d51560cf3c240532362f30414cf29ea8e91762aa0f25062ef2b46ac0dfd6,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/owner_times.csv,8a676efd1d8fbe07377c05c7f5ddc05aec89a83d49cec24c8589fa3ee8f39624,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/pooled.csv,55a74bbf1c9ee4a0e3a99ee9bf4caf756086a05190bf4e9f5bc0debac60f9ce5,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/requests.csv,6947e578433fc2388ac1191d37ce3b652fddaf59f6493c0a691826a971e2e82a,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/service.csv,0caed4e98dbc4dd1df4b52d213efe51ccab5a005878d910b5b198268887c7b5e,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p31/source/base.json,8cc473902ac37384498697f396e4be0065cb917a0b7698f2f918a0ff84919074,Lab archive P31,fixture or configuration,Apache-2.0,reviewed
+research/history/p31/source/bench_mix.py,28aa82046804535dccdd0e160c651340f433a6e31d701be8c33448aff84ca9f5,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/bench_owner.py,04ded7562c45831018d93204a2fb3419e1f66763658f940ef532d2e2cf2af3d1,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/breakdown.py,2c323d6fa8d42a8de156a7503a2ccf3f84108e831ce2fa17ff422505d9f195fa,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/check.py,331302adf5361d5b6892287e1219037c117d2dcde4e7abb5a1bf9d6975f91922,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/compact.py,14f14c8527fbcaa95c38db7ba28e919ee4a5d84378bb0c94b7755d1465cff179,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/direct.json,ef5402ab2f47efc44bfb24dab8c769beef2456babd69bf2342e4646186b103b3,Lab archive P31,fixture or configuration,Apache-2.0,reviewed
+research/history/p31/source/edge.py,fd3e6671dffa6e476d122afc15d18182ff739088e833a82ea4dfa1b9979aafb9,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/expert_patch.py,bcedeb6bc4ff41c6ac837ec708fac6cf56beb56e2e4fdbc1176436e6192040fe,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/graph_args.py,3a3f296e24a98e6ca8496e0bd76751c42cefc2ad950b5ca3ad1734aa94be8f08,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/graph_patch.py,bd51adbbc297137c451d16c7e5bff2d67fc53cdbd71e34ec79cc08a5677e5810,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/loop.inc,1a2b32430d7b616e7d4e72af14cdff44f7cb2e2a8ff359330ddd3862960e5ed9,Lab archive P31,CUDA,Apache-2.0,reviewed
+research/history/p31/source/mix_patch.py,7788c46bda49d1110343e2572f136aaf1855349b8361e009ef7ffec37ee53545,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/moelab_ep/__init__.py,8cb7bb84284a18af5478f6c77eb7eb9a74d08e83eceda526af9bb322ea6765f2,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/moelab_ep/direct.py,682d720c8e6c862a02f11ce595daee4b7b2b65a22a1b95515a2b9382de3f0718,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/moelab_ep/indexed.py,0722f6b9f3814c30ca9a9d9637829afe1913dae36ed266b3eff5d55bf9158d4f,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/moelab_ep/model.py,39a5db12b56fc10ae504488731ece599775dfb2f8d6100c3919b442e5e475790,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/moelab_ep/owner.py,9215bf69345147de71258e604bc7ea6418a69a15e08a0b5d487ddd992b7366fa,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/parity.py,e4bf106dbe96bd7e4d5d4bbc1258eee87afc41c256f539cc9d3cabfbb97071aa,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/replay.py,7d4b5cbfea614bb9fee33baa5519df0adf77d8529de6dda0b1e74b70b7bf9e6c,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/report.py,90f9a629e416751cbe69d21ce5617b13b02f9d318e4e859d9a6799c3b14ecd0b,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/select_runs.py,8df8d54576cc286d2f716ee6a400a6533fb56d908f50c7465839bb7b7df6a782,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/service_check.py,b43705ec633f6921d5ccdff9f70402a3ef932f2195ac038c054cb73bb43bc56c,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/service_metrics.py,a9cd4f06dfcc18e5904a623c9f7bff2dc02bfeae30d98381086f402c5a870062,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/stable.py,817a1801fbcdaa1ab5e5b387c520a7affd6778040de9d6b71d00117bd3de87c8,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/trace.py,1b2ccf4509a6d09366a4bd8d3dc051418470177f634d5749eaa1c34c5759c87c,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/verify.py,136ef3d014306082e0ed515730974cdeb5d38706086f3dd3e2990e96ee7ef716,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/source/watch.py,f24c4ea74e4651c16b3101a8c55ce3b5014ca3a2a165dd057c65614414cd9ecc,Lab archive P31,implementation,Apache-2.0,reviewed
+research/history/p31/workloads.csv,b27d6139d4c7a822a5ba5cafaf60de9711905f75bed5327e8af77465b454199c,Lab archive P31,experiment record,Apache-2.0,reviewed
+research/history/p32/bmm_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/bmm_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/capacity.csv,2c5121152f493e98604a1d41542ea4e2dd52c275411b4dd6c457ca7aaf21b260,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/expert_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/expert_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/graph_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/graph_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/misses.csv,b6e2c323b81c0ac186d0c1c34b9f69a0800d41f0b035ffb0c2b1ad0162e586a8,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/points.csv,1eb668c0c3f0222261a9012835943538975322c735f43bc3fa67baa613093cd6,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/replay.csv,ee1f34e9950d20fbdd351fc4727b92371dcb9464060ffc1466b32dbc40f8e5d7,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/requests.csv,b69b7b2e9762ed42c159e3940e927ec525ab46011dba4398ab6370a72fbf8078,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p32/source/analyse.py,41601b9dd3eff0173b41d3456b9178e1d39f1dc58b11ca7cbf43aeb7a8693112,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/audit.py,dac16b2f02ee5e85c9f9dd1d8cd50a766fdd3fbd09fce9d6931290a410d33a20,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/base.json,8cc473902ac37384498697f396e4be0065cb917a0b7698f2f918a0ff84919074,Lab archive P32,fixture or configuration,Apache-2.0,reviewed
+research/history/p32/source/build.py,a8274ae84ef1ca327f2211ac719eb719ed2b11dd81d092043aa22d0140fb6336,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/check.py,331302adf5361d5b6892287e1219037c117d2dcde4e7abb5a1bf9d6975f91922,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/client.py,ba7aef7baed8b3a04770f956acd785103a487e49abbd18b96ab4ddcfe5e33dda,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/design.json,2b1b2e44e597bee4fa7038b1da487fa81ad2076fd863a830293bb53d5b80384b,Lab archive P32,fixture or configuration,Apache-2.0,reviewed
+research/history/p32/source/direct.json,ef5402ab2f47efc44bfb24dab8c769beef2456babd69bf2342e4646186b103b3,Lab archive P32,fixture or configuration,Apache-2.0,reviewed
+research/history/p32/source/driver.inc,1578423367f4deda30e5007a7e8b53c0c8dc091da27446f013ae6679ed866b49,Lab archive P32,CUDA,Apache-2.0,reviewed
+research/history/p32/source/graph_args.py,3a3f296e24a98e6ca8496e0bd76751c42cefc2ad950b5ca3ad1734aa94be8f08,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/measure.py,d1c19f9598222bf2353bbfed60b958f3e581fa949484dbf89d45658ee8c405a3,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/moelab_ep/__init__.py,8cb7bb84284a18af5478f6c77eb7eb9a74d08e83eceda526af9bb322ea6765f2,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/moelab_ep/direct.py,682d720c8e6c862a02f11ce595daee4b7b2b65a22a1b95515a2b9382de3f0718,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/moelab_ep/indexed.py,0722f6b9f3814c30ca9a9d9637829afe1913dae36ed266b3eff5d55bf9158d4f,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/moelab_ep/model.py,39a5db12b56fc10ae504488731ece599775dfb2f8d6100c3919b442e5e475790,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/moelab_ep/owner.py,9215bf69345147de71258e604bc7ea6418a69a15e08a0b5d487ddd992b7366fa,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/parity.py,e4bf106dbe96bd7e4d5d4bbc1258eee87afc41c256f539cc9d3cabfbb97071aa,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/plan.json,1254559deb8e5864791b92e24660eb4e91cbd1652feb47250692e2d88e3126a3,Lab archive P32,fixture or configuration,Apache-2.0,reviewed
+research/history/p32/source/replay.py,7d4b5cbfea614bb9fee33baa5519df0adf77d8529de6dda0b1e74b70b7bf9e6c,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/stable.py,817a1801fbcdaa1ab5e5b387c520a7affd6778040de9d6b71d00117bd3de87c8,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/summary.py,6a70e4f636f1f588ebf6b5ff56bc998111ea8f48c29b10fc3ee814f1e02313cd,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/verify_replay.py,93d9f08495643691d1b99f5ac7160867e0634def878c47e88d96d1fd67ff22f3,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/source/watch.py,f24c4ea74e4651c16b3101a8c55ce3b5014ca3a2a165dd057c65614414cd9ecc,Lab archive P32,implementation,Apache-2.0,reviewed
+research/history/p32/workloads.csv,876161312d3f14141be21d037afa3055c0276e110f7c3d7f497b8156cf936382,Lab archive P32,experiment record,Apache-2.0,reviewed
+research/history/p33/capacity.csv,2b9d01e6dd0d6bb279e6ee325fc1069f0f1d4d11cd9f4e7919f4d62b0060aba3,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/combine.csv,03fb358066e28ae7c865942428323b345f95c68da58ee4823107bb8420be7497,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/combine_p33fix.csv,03fb358066e28ae7c865942428323b345f95c68da58ee4823107bb8420be7497,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/combine_p33tile.csv,958458fac91633455da554b9e96a569e5518d8d528deb758d31b3c103e737f8c,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/effects.csv,a742c4d1e4030483da69316000ad5dff4346eb7bdeb3a098008c3dd4c46b453a,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/expert_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/expert_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/fusion_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/fusion_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/graph_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/graph_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/mixed_base.csv,79a360a89e7514602f5ee9cc3e8e330e9b0dd2fb7c2a17bc8dd68d9a62181fa3,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/mixed_direct.csv,c1e210506243e0870100731c4039bc3c9d8dce836653abe09411ee2e1bdc7b79,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/network.csv,a9c5bf1d08e1dfa9d0ef451886801eca7a205b05b9ab6c0518e952e5440f6118,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/paired_points.csv,49af63f510ce0008db1839a8f6cae6b09b9b0482ecc946b11d21bc478dbb71a1,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/paired_requests.csv,e5536dadc611fd56a9cf0d81275266bfce4b302e287195081795de9e8fda20c5,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/paired_workloads.csv,49be342d7779b70da5a1ed1bfe53d62e41799db7d548660acf42620fb186531a,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/points.csv,f6642ef76dbf9494a1beb31b875d385907194eff36349f7696db8cb7149f8348,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/replay.csv,75ba457b1e83b712a671539fbd20f06b17a51b3c03b1d2c44ce34b5d123ceb72,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/requests.csv,3163c07e1e5c4be4b8e472153e8ccbf713dabcf2ee400357ad4cab9fb1a4d2e5,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/source/analyse.py,53c7827582f42d0a6933608886b6b691e3afd5171c41968943a94d2a04244715,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/audit.py,dac16b2f02ee5e85c9f9dd1d8cd50a766fdd3fbd09fce9d6931290a410d33a20,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/base.json,8cc473902ac37384498697f396e4be0065cb917a0b7698f2f918a0ff84919074,Lab archive P33,fixture or configuration,Apache-2.0,reviewed
+research/history/p33/source/build.py,a8274ae84ef1ca327f2211ac719eb719ed2b11dd81d092043aa22d0140fb6336,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/check.py,91ff027d43036a229776711175774dae786a8f443f476b254155c7daeaf0144e,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/client.py,f87f822e0221a4cf9d1e936abdf05caaa2cc659a9df89558b5101cfbe6d757c8,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/design.json,c4fe8be350cdefb1931261a3d027989b70e3781a025ff15f8a5bf6f0def6fc0a,Lab archive P33,fixture or configuration,Apache-2.0,reviewed
+research/history/p33/source/direct.json,ef5402ab2f47efc44bfb24dab8c769beef2456babd69bf2342e4646186b103b3,Lab archive P33,fixture or configuration,Apache-2.0,reviewed
+research/history/p33/source/effects.py,2611a3fa3f04d7f2b28940b0f5e4a5213c91a4bc8837cb47967bb4e9a3d84051,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/extend.py,1033bda2f8c95c5fdbfca470b3a6fcd649113f90ef9dd3939acdf6bf7716624b,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/graph_args.py,3a3f296e24a98e6ca8496e0bd76751c42cefc2ad950b5ca3ad1734aa94be8f08,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/measure.py,d1c19f9598222bf2353bbfed60b958f3e581fa949484dbf89d45658ee8c405a3,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/moelab_ep/__init__.py,8cb7bb84284a18af5478f6c77eb7eb9a74d08e83eceda526af9bb322ea6765f2,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/moelab_ep/base.py,be3da44b5c434d153db64bcfc0e8700ec95bd1a7bf8e5e5403c42dd0283329d7,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/moelab_ep/direct.py,682d720c8e6c862a02f11ce595daee4b7b2b65a22a1b95515a2b9382de3f0718,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/moelab_ep/indexed.py,0722f6b9f3814c30ca9a9d9637829afe1913dae36ed266b3eff5d55bf9158d4f,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/moelab_ep/model.py,39a5db12b56fc10ae504488731ece599775dfb2f8d6100c3919b442e5e475790,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/moelab_ep/owner.py,8483bd456c3452b3e6617488005a18ae5369191bfc9585d3cc52dd81e8da9c16,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/net_summary.py,1613e305c38df415183a497708d3f16512df1cf578f1045695f88e470e3868b8,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/paired.py,d05a158410d386be81e67844031805441df9ea2fad51019d9ce062b18d932d0b,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/parity.py,e4bf106dbe96bd7e4d5d4bbc1258eee87afc41c256f539cc9d3cabfbb97071aa,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/plan.json,1254559deb8e5864791b92e24660eb4e91cbd1652feb47250692e2d88e3126a3,Lab archive P33,fixture or configuration,Apache-2.0,reviewed
+research/history/p33/source/replay.py,7d4b5cbfea614bb9fee33baa5519df0adf77d8529de6dda0b1e74b70b7bf9e6c,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/replays.py,a50ece6ec07d1563815f18c85f1b060c6fcce6331975c211d5d5a847597297f3,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/report.py,c00719a2fac62fbb9ed4b4308195a90d75fc3a05a1f93814162e0262434e5d67,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/setup.py,d74bc0a50e1cb25f99ecc3ac67dcf2f6df8c7c904675615935cd1f6a02526496,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/stable.py,817a1801fbcdaa1ab5e5b387c520a7affd6778040de9d6b71d00117bd3de87c8,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/summary.py,6a70e4f636f1f588ebf6b5ff56bc998111ea8f48c29b10fc3ee814f1e02313cd,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/transport.py,bffbd3b08e2998043eba4626148548d8c9b0ab101dfd2b0342409a118d472fb4,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/verify_replay.py,93d9f08495643691d1b99f5ac7160867e0634def878c47e88d96d1fd67ff22f3,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/source/watch.py,f24c4ea74e4651c16b3101a8c55ce3b5014ca3a2a165dd057c65614414cd9ecc,Lab archive P33,implementation,Apache-2.0,reviewed
+research/history/p33/transport_channels0.csv,df18e924e545c05b72b5a3b35bc8228008d96e08264565016449dc3c0b70629c,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_channels1.csv,495f9a6ef30488aaa2826738ee41f93b1775c72becdfc2856e65957fec6c57ac,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_copy0.csv,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_copy1.csv,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_default0.csv,81ce130a7f869746803b6210a306572190ecf31f5fbdbad5dd2b804dc666eac7,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_default1.csv,230639488eec2131fc9a7fb88a85d9abaef5b6673b5d23bc2e2ce9d293c83ead,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_host0.csv,efd0259a623996faaef834d04e405651ffd5a190709d97559b2a49dbeb796833,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_host1.csv,2d501b26b82df14dd96cfbb8cedf6791e8d51c6dc6ba711cf0f2448d030f8f2e,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_local0.csv,01135a08ebaf138bd69c2f4f4c2af62fdf783d0d8ace8fd9d1578713e6875aec,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_local1.csv,629ada24f883857ca844abff3973af3dd3192f4befa8de9ccb65eda1c720fbbc,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_one0.csv,7a228361c581f64c79c1ff0ad7452468effbe2524ad4d92e18e91f255cce4a2b,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_one1.csv,da4ca27e18f1c382bb05b65a6791ab822503f19d14def111fa6afd6a7d152db5,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_simple0.csv,73a927bf26ada45fb57d8d561c36bdc8cf81b0e22dabfca704265497c94ccd46,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/transport_simple1.csv,3e463aaf16a264a089a694527f656ebd0f4b2e035ae4592f5ed34507ab976f0e,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/history/p33/workloads.csv,d5a108c4e79dfbbec38c5aad38eae3c17e9499101b69e2101dfe5fd9e2703516,Lab archive P33,experiment record,Apache-2.0,reviewed
+research/index.html,280f6bc05c7c2bb1b0e4e2128552358ec4d6b8e62c99bbb69ddb22185157c97d,Release tooling and documentation,generated index,Apache-2.0,reviewed
+research/manifest.csv,d992e3d44d4b06f06e4bf053e1df3205af182462cf5c37b297e674ab136ca5bf,Release tooling and documentation,inventory,Apache-2.0,reviewed
+results/network.csv,a9c5bf1d08e1dfa9d0ef451886801eca7a205b05b9ab6c0518e952e5440f6118,EP2 project,experiment record,Apache-2.0,reviewed
+results/paired_points.csv,49af63f510ce0008db1839a8f6cae6b09b9b0482ecc946b11d21bc478dbb71a1,EP2 project,experiment record,Apache-2.0,reviewed
+results/points.csv,f6642ef76dbf9494a1beb31b875d385907194eff36349f7696db8cb7149f8348,EP2 project,experiment record,Apache-2.0,reviewed
+results/replay.csv,75ba457b1e83b712a671539fbd20f06b17a51b3c03b1d2c44ce34b5d123ceb72,EP2 project,experiment record,Apache-2.0,reviewed
+results/workloads.csv,d5a108c4e79dfbbec38c5aad38eae3c17e9499101b69e2101dfe5fd9e2703516,EP2 project,experiment record,Apache-2.0,reviewed
+run.sh,c6ffde158c8244ebb7b2f9575aaabb0a7a65ddda96d569a9c7f7f173ac17edc3,EP2 project,launcher,Apache-2.0,reviewed
+stable.py,817a1801fbcdaa1ab5e5b387c520a7affd6778040de9d6b71d00117bd3de87c8,EP2 project,implementation,Apache-2.0,reviewed
+test_engine.py,22e29c9751cb4057e636e38d5e98da2d02b145729bb5e72524f4afe8c295b6c7,EP2 project,offline test,Apache-2.0,reviewed
+test_kv.py,61b8430af21d2072a73ffc3b3a54d526757fa2edf5b1a14f0439058a0e6cef8e,Release tooling and documentation,offline test,Apache-2.0,reviewed
+test_operators.py,760391697d5a7abe0797bea6e2256bd4da8058bba4565466a42599b318a33d06,EP2 project,offline test,Apache-2.0,reviewed
+test_public_data.py,bb4b54b4e1e856eb984a788ace0822a96f670f7fc84b7593e4fede4170020a65,Release tooling and documentation,offline test,Apache-2.0,reviewed
+test_release.py,95b866c4abd163724f3e400013daeebe5494faa50f35222c95c03b7a4fc701d4,EP2 project,offline test,Apache-2.0,reviewed
+test_research.py,ba529f18605293441c6aeef0e1c9afe4fb078e7c3e9e9f5d7c8ee1e3aad6494c,Release tooling and documentation,offline test,Apache-2.0,reviewed
+verify_distribution.py,977e9e67855f4b280eea563058076b475465a205199c274fdb5f37a32d0b8296,Release tooling and documentation,implementation,Apache-2.0,reviewed
+versions.txt,9f62f284ccf2e83578cd24e2d6688c7c8d495456ca01ee738e2afb1165f8484a,EP2 project,environment or record,Apache-2.0,reviewed
+watch.py,f24c4ea74e4651c16b3101a8c55ce3b5014ca3a2a165dd057c65614414cd9ecc,EP2 project,implementation,Apache-2.0,reviewed

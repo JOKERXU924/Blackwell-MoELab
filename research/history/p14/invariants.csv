@@ -1,0 +1,28 @@
+mode,role,cls,async_on,chunk,apc,blocks,budget,max_tokens,budget_violations,checks,invalid_refs,min_free,peak_ref,final_free,final_active,mixed_steps,preemptions,aborted,cold,hot,shared,private,cold_tokens,hot_tokens,shared_tokens,private_tokens,ahead,unexpected,errors,plugin_calls,stagnant,no_release
+base,P,Scheduler,False,True,False,80,1024,1016,0,366,0,1,1,79,0,5,1,1,0.0,0.0,0.0,0.0,264.0,264.0,264.0,264.0,0,[],[],{},0,[]
+c32,P,Scheduler,False,True,False,80,32,32,0,583,0,0,1,79,0,73,3,1,0.0,0.0,0.0,0.0,264.0,264.0,264.0,264.0,0,[],[],{},0,[]
+c128,P,Scheduler,False,True,False,80,128,128,0,418,0,0,1,79,0,24,7,1,0.0,0.0,0.0,0.0,264.0,264.0,264.0,264.0,0,[],[],{},0,[]
+apc,P,Scheduler,False,True,True,80,1024,1016,0,362,0,1,4,79,0,4,1,1,0.0,256.0,240.0,0.0,264.0,8.0,24.0,264.0,0,[],[],{},0,[]
+plugin,P,Scheduler,False,True,False,80,1024,1016,0,362,0,1,1,79,0,5,1,1,0.0,0.0,0.0,0.0,264.0,264.0,264.0,264.0,0,[],[],"{'(0, 0)': 303, '(0, 15)': 303}",0,[]
+async,P,AsyncScheduler,True,True,False,80,128,128,0,388,0,0,1,10,6,22,7,1,0.0,0.0,0.0,0.0,265.0,265.0,265.0,265.0,31,[],"['pressure2', 'pressure3', 'pressure4', 'pressure5', 'pressure6', 'pressure7', 'final']",{},0,"['pressure2', 'pressure3', 'pressure4', 'pressure5']"
+combo,P,Scheduler,False,True,True,80,128,128,0,396,0,0,4,79,0,14,2,1,0.0,256.0,240.0,0.0,264.0,8.0,24.0,264.0,0,[],[],"{'(0, 0)': 332, '(0, 15)': 332}",0,[]
+comboasync,P,AsyncScheduler,True,True,True,80,128,128,0,363,0,0,4,8,7,13,3,1,0.0,256.0,240.0,0.0,265.0,9.0,25.0,265.0,30,[],"['pressure1', 'pressure2', 'pressure3', 'pressure4', 'pressure5', 'pressure6', 'pressure7', 'final']","{'(0, 0)': 307, '(0, 15)': 306}",0,"['pressure1', 'pressure2', 'pressure3', 'pressure4', 'pressure5']"
+epnative,P,Scheduler,False,True,True,80,128,128,0,396,0,0,4,79,0,14,2,1,0.0,256.0,240.0,0.0,264.0,8.0,24.0,264.0,0,[],[],{},0,[]
+ep,P,Scheduler,False,True,True,80,128,128,0,396,0,0,4,79,0,14,2,1,0.0,256.0,240.0,0.0,264.0,8.0,24.0,264.0,0,[],[],"{'(0, 0)': 332, '(1, 0)': 332, '(0, 15)': 332, '(1, 15)': 332}",0,[]
+pd,P,Scheduler,False,True,False,80,1024,1016,0,65,0,5,1,79,0,0,0,0,0.0,0.0,0.0,0.0,257.0,257.0,257.0,257.0,0,[],[],{},0,[]
+pd,D,Scheduler,False,True,False,80,1024,156,0,351,0,1,1,79,0,0,1,1,0.0,0.0,0.0,0.0,7.0,7.0,7.0,7.0,0,[],[],{},0,[]
+pdp,P,Scheduler,False,True,False,80,1024,1016,0,65,0,5,1,79,0,0,0,0,0.0,0.0,0.0,0.0,257.0,257.0,257.0,257.0,0,[],[],"{'(0, 0)': 32, '(0, 15)': 32}",0,[]
+pdp,D,Scheduler,False,True,False,80,1024,152,0,349,0,1,1,79,0,0,1,1,0.0,0.0,0.0,0.0,7.0,7.0,7.0,7.0,0,[],[],"{'(0, 0)': 291, '(0, 15)': 291}",0,[]
+pdchunk,P,Scheduler,False,True,False,80,128,128,0,187,0,0,1,79,0,2,27,0,0.0,0.0,0.0,0.0,257.0,257.0,257.0,257.0,0,[],[],{},0,[]
+pdchunk,D,Scheduler,False,True,False,80,128,128,0,381,0,1,1,79,0,5,4,1,0.0,0.0,0.0,0.0,7.0,7.0,7.0,7.0,0,[],[],{},0,[]
+pdcache,P,Scheduler,False,True,True,80,128,128,0,1357,0,0,4,79,0,1,1,0,0.0,256.0,240.0,0.0,257.0,1.0,17.0,257.0,0,[],[],{},0,[]
+pdcache,D,Scheduler,False,True,True,80,128,37,0,365,0,1,4,79,0,1,1,1,0.0,256.0,240.0,0.0,7.0,7.0,7.0,7.0,0,[],[],{},0,[]
+pdcombo,P,Scheduler,False,True,True,80,128,128,0,1166,0,0,4,79,0,1,1,0,0.0,256.0,240.0,0.0,257.0,1.0,17.0,257.0,0,[],[],"{'(0, 0)': 70, '(0, 15)': 70}",0,[]
+pdcombo,D,Scheduler,False,True,True,80,128,34,0,377,0,1,4,79,0,1,1,1,0.0,256.0,240.0,0.0,7.0,7.0,7.0,7.0,0,[],[],"{'(0, 0)': 314, '(0, 15)': 314}",0,[]
+ref,P,Scheduler,False,True,False,80,1024,1016,0,382,0,1,1,79,0,5,1,1,0.0,0.0,0.0,0.0,264.0,264.0,264.0,264.0,0,[],[],{},0,[]
+small,P,Scheduler,False,True,False,80,32,32,0,619,0,0,1,79,0,73,3,1,0.0,0.0,0.0,0.0,264.0,264.0,264.0,264.0,0,[],[],{},0,[]
+medium,P,Scheduler,False,True,False,80,128,128,0,442,0,0,1,79,0,24,7,1,0.0,0.0,0.0,0.0,264.0,264.0,264.0,264.0,0,[],[],{},0,[]
+cache128,P,Scheduler,False,True,True,80,128,128,0,418,0,0,4,79,0,14,2,1,0.0,256.0,240.0,0.0,264.0,8.0,24.0,264.0,0,[],[],{},0,[]
+cacheasync,P,AsyncScheduler,True,True,True,80,128,128,0,367,0,0,4,8,7,14,3,1,0.0,256.0,240.0,0.0,265.0,9.0,25.0,265.0,30,[],"['pressure1', 'pressure2', 'pressure3', 'pressure4', 'pressure5', 'pressure6', 'pressure7', 'final']",{},0,"['pressure1', 'pressure2', 'pressure3', 'pressure4', 'pressure5']"
+roomnative,P,AsyncScheduler,True,True,True,520,128,128,0,421,0,424,4,519,0,14,0,1,0.0,256.0,240.0,0.0,265.0,9.0,25.0,265.0,40,[],[],{},0,[]
+room,P,AsyncScheduler,True,True,True,520,128,128,0,416,0,424,4,519,0,13,0,1,0.0,256.0,240.0,0.0,265.0,9.0,25.0,265.0,40,[],[],"{'(0, 0)': 344, '(0, 15)': 344}",0,[]

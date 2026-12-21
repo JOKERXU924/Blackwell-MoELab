@@ -1,0 +1,15 @@
+mode,role,rank,world,dp,pp,tp,ep,ep_enabled,source
+single,P,0,1,0,0,0,0,False,raw/single-P-1797575052.log
+tp,P,0,2,0,0,0,0,False,raw/tp-P-1797575098.log
+tp,P,1,2,0,0,1,1,False,raw/tp-P-1797575098.log
+rep,P,0,1,0,0,0,0,False,raw/rep-P-1797575146.log
+rep,D,0,1,0,0,0,0,False,raw/rep-D-1797575146.log
+epnative,P,0,2,0,0,0,0,True,raw/epnative-P-1797575185.log
+epnative,P,1,2,0,0,1,1,True,raw/epnative-P-1797575185.log
+ep,P,0,2,0,0,0,0,True,raw/ep-P-1797575233.log
+ep,P,1,2,0,0,1,1,True,raw/ep-P-1797575233.log
+pd,P,0,1,0,0,0,0,False,raw/pd-P-1797575289.log
+pd,D,0,1,0,0,0,0,False,raw/pd-D-1797575289.log
+apc,P,0,1,0,0,0,0,False,raw/apc-P-1797575910.log
+nochunk,P,0,1,0,0,0,0,False,raw/nochunk-P-1797575366.log
+chunk128,P,0,1,0,0,0,0,False,raw/chunk128-P-1797575952.log

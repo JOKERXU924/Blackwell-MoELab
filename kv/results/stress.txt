@@ -1,0 +1,50 @@
+seed=20261215 rounds=40 weights=2384199680
+PASS bounds, exhaustion, duplicate batch, terminal, stale generation 1 -> 2
+PASS cancelled owner=0 retiring=1 pending=1 blocked reuse until consumer event
+PASS injected failure committed=2, rollback by discard, reallocation, failure during consumer
+PASS last owner outlives pool facade, drains pending consumer
+batch 1 order 102 101 100
+batch 2 order 101 102
+batch 3 order 102
+round 0 checks=9 active=0 reserved=16515072
+round 1 checks=18 active=0 reserved=16515072
+round 2 checks=27 active=0 reserved=16515072
+round 3 checks=43 active=0 reserved=16515072
+round 4 checks=56 active=0 reserved=16515072
+round 5 checks=65 active=0 reserved=16515072
+round 6 checks=75 active=0 reserved=16515072
+round 7 checks=89 active=0 reserved=16515072
+round 8 checks=102 active=0 reserved=16515072
+round 9 checks=113 active=0 reserved=16515072
+round 10 checks=125 active=0 reserved=16515072
+round 11 checks=133 active=0 reserved=16515072
+round 12 checks=141 active=0 reserved=16515072
+round 13 checks=153 active=0 reserved=16515072
+round 14 checks=161 active=0 reserved=16515072
+round 15 checks=169 active=0 reserved=16515072
+round 16 checks=179 active=0 reserved=16515072
+round 17 checks=188 active=0 reserved=16515072
+round 18 checks=199 active=0 reserved=16515072
+round 19 checks=212 active=0 reserved=16515072
+round 20 checks=227 active=0 reserved=16515072
+round 21 checks=237 active=0 reserved=16515072
+round 22 checks=246 active=0 reserved=16515072
+round 23 checks=258 active=0 reserved=16515072
+round 24 checks=269 active=0 reserved=16515072
+round 25 checks=277 active=0 reserved=16515072
+round 26 checks=286 active=0 reserved=16515072
+round 27 checks=295 active=0 reserved=16515072
+round 28 checks=307 active=0 reserved=16515072
+round 29 checks=316 active=0 reserved=16515072
+round 30 checks=327 active=0 reserved=16515072
+round 31 checks=334 active=0 reserved=16515072
+round 32 checks=341 active=0 reserved=16515072
+round 33 checks=349 active=0 reserved=16515072
+round 34 checks=358 active=0 reserved=16515072
+round 35 checks=365 active=0 reserved=16515072
+round 36 checks=373 active=0 reserved=16515072
+round 37 checks=383 active=0 reserved=16515072
+round 38 checks=393 active=0 reserved=16515072
+round 39 checks=402 active=0 reserved=16515072
+PASS churn replacements=63 cancelled=22 injected=18 completed=23 stale_rejections=126 peer_KV_checks=189 async_release=22
+PASS checks=548 KV_bytes=915439616 logits_elements=83260928 final_resources=0

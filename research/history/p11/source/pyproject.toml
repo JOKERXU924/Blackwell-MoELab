@@ -1,0 +1,12 @@
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "moelab-grouped"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["vllm==0.11.0"]
+
+[project.entry-points."vllm.general_plugins"]
+moelab_grouped = "moelab_grouped:register"

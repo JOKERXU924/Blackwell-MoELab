@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(KVLifecycle LANGUAGES CXX)
+add_subdirectory(../engine engine EXCLUDE_FROM_ALL)
+add_executable(lifecycle lifecycle.cpp requests.cpp)
+target_compile_features(lifecycle PRIVATE cxx_std_17)
+target_include_directories(lifecycle PRIVATE ../engine)
+target_link_libraries(lifecycle PRIVATE qwen_engine)

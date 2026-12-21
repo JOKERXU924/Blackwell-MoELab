@@ -1,0 +1,182 @@
+[
+  {
+    "mode": "count",
+    "step": 0,
+    "rank": 0,
+    "world": 2,
+    "model": "MoelabOlmoeForCausalLM",
+    "registrations": 1,
+    "calls": 2,
+    "rows": 4104
+  },
+  {
+    "mode": "count",
+    "step": 0,
+    "rank": 1,
+    "world": 2,
+    "model": "MoelabOlmoeForCausalLM",
+    "registrations": 1,
+    "calls": 2,
+    "rows": 4104
+  },
+  {
+    "mode": "count",
+    "step": 1,
+    "rank": 0,
+    "world": 2,
+    "model": "MoelabOlmoeForCausalLM",
+    "registrations": 1,
+    "calls": 6,
+    "rows": 4112
+  },
+  {
+    "mode": "count",
+    "step": 1,
+    "rank": 1,
+    "world": 2,
+    "model": "MoelabOlmoeForCausalLM",
+    "registrations": 1,
+    "calls": 6,
+    "rows": 4112
+  },
+  {
+    "mode": "count",
+    "step": 2,
+    "rank": 0,
+    "world": 2,
+    "model": "MoelabOlmoeForCausalLM",
+    "registrations": 1,
+    "calls": 13,
+    "rows": 4135
+  },
+  {
+    "mode": "count",
+    "step": 2,
+    "rank": 1,
+    "world": 2,
+    "model": "MoelabOlmoeForCausalLM",
+    "registrations": 1,
+    "calls": 13,
+    "rows": 4135
+  },
+  {
+    "mode": "native",
+    "step": 0,
+    "rank": 0,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "native",
+    "step": 0,
+    "rank": 1,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "native",
+    "step": 1,
+    "rank": 0,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "native",
+    "step": 1,
+    "rank": 1,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "native",
+    "step": 2,
+    "rank": 0,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "native",
+    "step": 2,
+    "rank": 1,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "off",
+    "step": 0,
+    "rank": 0,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "off",
+    "step": 0,
+    "rank": 1,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "off",
+    "step": 1,
+    "rank": 0,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "off",
+    "step": 1,
+    "rank": 1,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "off",
+    "step": 2,
+    "rank": 0,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  },
+  {
+    "mode": "off",
+    "step": 2,
+    "rank": 1,
+    "world": 2,
+    "model": "OlmoeForCausalLM",
+    "registrations": 0,
+    "calls": null,
+    "rows": null
+  }
+]

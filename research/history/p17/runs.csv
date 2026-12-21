@@ -1,0 +1,118 @@
+run_id,source,fixture,summary
+P17-20261218T142412-apc-closed-0,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-closed-1,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-closed-2,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-cold-0,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-cold-1,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-cold-2,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-hot-0,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-hot-1,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-hot-2,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-open-0,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-open-1,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-apc-open-2,raw/apc.jsonl,plan.json,rounds.csv
+P17-20261218T142412-chunk128-closed-0,raw/chunk128.jsonl,plan.json,rounds.csv
+P17-20261218T142412-chunk128-closed-1,raw/chunk128.jsonl,plan.json,rounds.csv
+P17-20261218T142412-chunk128-closed-2,raw/chunk128.jsonl,plan.json,rounds.csv
+P17-20261218T142412-chunk128-open-0,raw/chunk128.jsonl,plan.json,rounds.csv
+P17-20261218T142412-chunk128-open-1,raw/chunk128.jsonl,plan.json,rounds.csv
+P17-20261218T142412-chunk128-open-2,raw/chunk128.jsonl,plan.json,rounds.csv
+P17-20261218T142412-ep-closed-0,raw/ep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-ep-closed-1,raw/ep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-ep-closed-2,raw/ep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-ep-open-0,raw/ep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-ep-open-1,raw/ep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-ep-open-2,raw/ep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-epnative-closed-0,raw/epnative.jsonl,plan.json,rounds.csv
+P17-20261218T142412-epnative-closed-1,raw/epnative.jsonl,plan.json,rounds.csv
+P17-20261218T142412-epnative-closed-2,raw/epnative.jsonl,plan.json,rounds.csv
+P17-20261218T142412-epnative-open-0,raw/epnative.jsonl,plan.json,rounds.csv
+P17-20261218T142412-epnative-open-1,raw/epnative.jsonl,plan.json,rounds.csv
+P17-20261218T142412-epnative-open-2,raw/epnative.jsonl,plan.json,rounds.csv
+P17-20261218T142412-halfblas[1-3]-128-decode,raw/halfblas[1-3].csv,cuda/main.cpp or tf17.py,halfblas length 128
+P17-20261218T142412-halfblas[1-3]-128-ttft,raw/halfblas[1-3].csv,cuda/main.cpp or tf17.py,halfblas length 128
+P17-20261218T142412-halfblas[1-3]-32-decode,raw/halfblas[1-3].csv,cuda/main.cpp or tf17.py,halfblas length 32
+P17-20261218T142412-halfblas[1-3]-32-ttft,raw/halfblas[1-3].csv,cuda/main.cpp or tf17.py,halfblas length 32
+P17-20261218T142412-halfblas[1-3]-512-decode,raw/halfblas[1-3].csv,cuda/main.cpp or tf17.py,halfblas length 512
+P17-20261218T142412-halfblas[1-3]-512-ttft,raw/halfblas[1-3].csv,cuda/main.cpp or tf17.py,halfblas length 512
+P17-20261218T142412-nochunk-closed-0,raw/nochunk.jsonl,plan.json,rounds.csv
+P17-20261218T142412-nochunk-closed-1,raw/nochunk.jsonl,plan.json,rounds.csv
+P17-20261218T142412-nochunk-closed-2,raw/nochunk.jsonl,plan.json,rounds.csv
+P17-20261218T142412-nochunk-open-0,raw/nochunk.jsonl,plan.json,rounds.csv
+P17-20261218T142412-nochunk-open-1,raw/nochunk.jsonl,plan.json,rounds.csv
+P17-20261218T142412-nochunk-open-2,raw/nochunk.jsonl,plan.json,rounds.csv
+P17-20261218T142412-pd-closed-0,raw/pd.jsonl,plan.json,rounds.csv
+P17-20261218T142412-pd-closed-1,raw/pd.jsonl,plan.json,rounds.csv
+P17-20261218T142412-pd-closed-2,raw/pd.jsonl,plan.json,rounds.csv
+P17-20261218T142412-pd-open-0,raw/pd.jsonl,plan.json,rounds.csv
+P17-20261218T142412-pd-open-1,raw/pd.jsonl,plan.json,rounds.csv
+P17-20261218T142412-pd-open-2,raw/pd.jsonl,plan.json,rounds.csv
+P17-20261218T142412-prefix[1-3]-128-decode,raw/prefix[1-3].csv,cuda/main.cpp or tf17.py,prefix length 128
+P17-20261218T142412-prefix[1-3]-128-ttft,raw/prefix[1-3].csv,cuda/main.cpp or tf17.py,prefix length 128
+P17-20261218T142412-prefix[1-3]-32-decode,raw/prefix[1-3].csv,cuda/main.cpp or tf17.py,prefix length 32
+P17-20261218T142412-prefix[1-3]-32-ttft,raw/prefix[1-3].csv,cuda/main.cpp or tf17.py,prefix length 32
+P17-20261218T142412-prefix[1-3]-512-decode,raw/prefix[1-3].csv,cuda/main.cpp or tf17.py,prefix length 512
+P17-20261218T142412-prefix[1-3]-512-ttft,raw/prefix[1-3].csv,cuda/main.cpp or tf17.py,prefix length 512
+P17-20261218T142412-quality-epnative-ep,raw/teacher_epnative/rows.jsonl + raw/teacher_ep/rows.jsonl,evidence/p15/inputs.json,teacher_tokens.csv
+P17-20261218T142412-quality-q0-q64,evidence/p15/q0/rows.jsonl + evidence/p15/q64/rows.jsonl,evidence/p15/inputs.json,teacher_tokens.csv
+P17-20261218T142412-quality-single-epnative,raw/teacher_single/rows.jsonl + raw/teacher_epnative/rows.jsonl,evidence/p15/inputs.json,teacher_tokens.csv
+P17-20261218T142412-quality-single-q0,raw/teacher_single/rows.jsonl + evidence/p15/q0/rows.jsonl,evidence/p15/inputs.json,teacher_tokens.csv
+P17-20261218T142412-quality-single-tp,raw/teacher_single/rows.jsonl + raw/teacher_tp/rows.jsonl,evidence/p15/inputs.json,teacher_tokens.csv
+P17-20261218T142412-rep-closed-0,raw/rep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-rep-closed-1,raw/rep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-rep-closed-2,raw/rep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-rep-open-0,raw/rep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-rep-open-1,raw/rep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-rep-open-2,raw/rep.jsonl,plan.json,rounds.csv
+P17-20261218T142412-s2-ep-open-0,steady/raw/ep.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-ep-open-1,steady/raw/ep.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-ep-open-2,steady/raw/ep.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-epnative-open-0,steady/raw/epnative.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-epnative-open-1,steady/raw/epnative.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-epnative-open-2,steady/raw/epnative.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-pd-open-0,steady/raw/pd.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-pd-open-1,steady/raw/pd.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-pd-open-2,steady/raw/pd.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-rep-open-0,steady/raw/rep.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-rep-open-1,steady/raw/rep.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-rep-open-2,steady/raw/rep.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-single-open-0,steady/raw/single.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-single-open-1,steady/raw/single.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-single-open-2,steady/raw/single.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-tp-open-0,steady/raw/tp.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-tp-open-1,steady/raw/tp.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-s2-tp-open-2,steady/raw/tp.jsonl,steady/plan.json,steady/rounds.csv
+P17-20261218T142412-sequence[1-3]-128-decode,raw/sequence[1-3].csv,cuda/main.cpp or tf17.py,sequence length 128
+P17-20261218T142412-sequence[1-3]-128-ttft,raw/sequence[1-3].csv,cuda/main.cpp or tf17.py,sequence length 128
+P17-20261218T142412-sequence[1-3]-32-decode,raw/sequence[1-3].csv,cuda/main.cpp or tf17.py,sequence length 32
+P17-20261218T142412-sequence[1-3]-32-ttft,raw/sequence[1-3].csv,cuda/main.cpp or tf17.py,sequence length 32
+P17-20261218T142412-sequence[1-3]-512-decode,raw/sequence[1-3].csv,cuda/main.cpp or tf17.py,sequence length 512
+P17-20261218T142412-sequence[1-3]-512-ttft,raw/sequence[1-3].csv,cuda/main.cpp or tf17.py,sequence length 512
+P17-20261218T142412-single-closed-0,raw/single.jsonl,plan.json,rounds.csv
+P17-20261218T142412-single-closed-1,raw/single.jsonl,plan.json,rounds.csv
+P17-20261218T142412-single-closed-2,raw/single.jsonl,plan.json,rounds.csv
+P17-20261218T142412-single-open-0,raw/single.jsonl,plan.json,rounds.csv
+P17-20261218T142412-single-open-1,raw/single.jsonl,plan.json,rounds.csv
+P17-20261218T142412-single-open-2,raw/single.jsonl,plan.json,rounds.csv
+P17-20261218T142412-teach[1-3]-128-decode,raw/teach[1-3].csv,cuda/main.cpp or tf17.py,teach length 128
+P17-20261218T142412-teach[1-3]-128-ttft,raw/teach[1-3].csv,cuda/main.cpp or tf17.py,teach length 128
+P17-20261218T142412-teach[1-3]-32-decode,raw/teach[1-3].csv,cuda/main.cpp or tf17.py,teach length 32
+P17-20261218T142412-teach[1-3]-32-ttft,raw/teach[1-3].csv,cuda/main.cpp or tf17.py,teach length 32
+P17-20261218T142412-tf[1-3]-128-decode,raw/tf.csv,cuda/main.cpp or tf17.py,tf length 128
+P17-20261218T142412-tf[1-3]-128-ttft,raw/tf.csv,cuda/main.cpp or tf17.py,tf length 128
+P17-20261218T142412-tf[1-3]-32-decode,raw/tf.csv,cuda/main.cpp or tf17.py,tf length 32
+P17-20261218T142412-tf[1-3]-32-ttft,raw/tf.csv,cuda/main.cpp or tf17.py,tf length 32
+P17-20261218T142412-tf[1-3]-512-decode,raw/tf.csv,cuda/main.cpp or tf17.py,tf length 512
+P17-20261218T142412-tf[1-3]-512-ttft,raw/tf.csv,cuda/main.cpp or tf17.py,tf length 512
+P17-20261218T142412-tp-closed-0,raw/tp.jsonl,plan.json,rounds.csv
+P17-20261218T142412-tp-closed-1,raw/tp.jsonl,plan.json,rounds.csv
+P17-20261218T142412-tp-closed-2,raw/tp.jsonl,plan.json,rounds.csv
+P17-20261218T142412-tp-open-0,raw/tp.jsonl,plan.json,rounds.csv
+P17-20261218T142412-tp-open-1,raw/tp.jsonl,plan.json,rounds.csv
+P17-20261218T142412-tp-open-2,raw/tp.jsonl,plan.json,rounds.csv
+P17-20261218T142412-wmma[1-3]-128-decode,raw/wmma[1-3].csv,cuda/main.cpp or tf17.py,wmma length 128
+P17-20261218T142412-wmma[1-3]-128-ttft,raw/wmma[1-3].csv,cuda/main.cpp or tf17.py,wmma length 128
+P17-20261218T142412-wmma[1-3]-32-decode,raw/wmma[1-3].csv,cuda/main.cpp or tf17.py,wmma length 32
+P17-20261218T142412-wmma[1-3]-32-ttft,raw/wmma[1-3].csv,cuda/main.cpp or tf17.py,wmma length 32
+P17-20261218T142412-wmma[1-3]-512-decode,raw/wmma[1-3].csv,cuda/main.cpp or tf17.py,wmma length 512
+P17-20261218T142412-wmma[1-3]-512-ttft,raw/wmma[1-3].csv,cuda/main.cpp or tf17.py,wmma length 512

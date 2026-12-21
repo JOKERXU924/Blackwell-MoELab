@@ -1,0 +1,39 @@
+{
+  "sweep": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    36,
+    40
+  ],
+  "cycles": 3,
+  "confirm_cycles": 6,
+  "trim": 25,
+  "queue_segment": 30,
+  "drift_ms": 100,
+  "knee_ms": 50,
+  "min_complete": 0.95,
+  "stop_after_unstable": 2,
+  "min_stop_rate": 10,
+  "attempts": 4,
+  "refine_step": 1,
+  "arms": [
+    "bmm",
+    "graph",
+    "expert"
+  ]
+}

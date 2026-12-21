@@ -1,4 +1,4 @@
-"""Verify v0.4.0 publication inventory in a checkout or an extracted source archive."""
+"""Verify v0.5.0 publication inventory in a checkout or an extracted source archive."""
 import csv
 import hashlib
 import subprocess

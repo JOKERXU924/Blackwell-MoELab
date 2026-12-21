@@ -1,8 +1,20 @@
-# v0.4.0 · Scope, attribution and public data
+# v0.5.0 · Scope, attribution and public data
 
 [File-by-file inventory](FILE_REVIEW.csv) · [Research map](RESEARCH.md) · [中文复测](research/README.zh-CN.md) · [Reproduce](research/README.md)
 
-## 发布范围
+## v0.5.0 · MoELab Bench
+
+[Standalone benchmark](benchmark/README.md) · [测量结果](benchmark/RESULTS.md)
+
+The CLI adapts the project's existing client timing and CUDA measurement methods in client.py, measure.py and operators/bench.cu. Its source, tests, synthetic fixtures and measurements are distributed under Apache-2.0. The standalone package uses the same LICENSE. No model, framework binary or external implementation ships in the wheel. The tested optional dependencies are external PyTorch 2.8.0 (BSD-3-Clause), aiohttp 3.14.5 (Apache-2.0 AND MIT per installed metadata) and the separate validation server vLLM 0.11.0 (Apache-2.0). Dependencies retain their own terms.
+
+The attached moelab_bench-0.5.0-py3-none-any.whl has SHA256 `5ca6310e5125f66c034d42310ead391bded9bb4d94a5886fbd6ee43c3c26de44`. All five packaged Python files match the repository source byte for byte. The remaining entries are the Apache license and standard packaging metadata.
+
+Both the schedule failure and repeat are included. Server logs, endpoint credentials, responses, generated IDs, system paths and model files are excluded. Raw event measurements use relative times and synthetic job indices. The public model alias and workload are reproducible. Device model, driver and clock snapshots are intentional. Hashes of arbitrary user workloads and aliases can still identify them. Review local files before redistribution.
+
+本次按文件核对新增框架、示例、双语文档、测试和两轮原始记录。复用项目已有的计时方法，第三方框架和推理服务为外部依赖。公开包保留初测未达发送计划的证据，排除服务器日志、密钥、机器路径、请求正文日志和模型输出。示例为合成输入。逐文件摘要见上方清单。
+
+## v0.4.0 · 发布范围
 
 本版从 v0.3.0 的公开提交创建，未合并本地研究分支。新增固定槽位 KV 生命周期、权重转换、单卡分组专家复测和 W8A16 夹具。其余历史代码按阶段作为参考快照发布，部分依赖原环境和未分发的文件。原始计时、退化项、失败与回退说明保留。离线测试检查记录一致性，不能代替重新执行 GPU 实验。
 
@@ -12,7 +24,7 @@
 
 ## Provenance checks
 
-- The release starts at the public v0.3.0 tree. The full private history and its commits are excluded. [FILE_REVIEW.csv](FILE_REVIEW.csv) covers every tracked file except itself, including inherited files. Digests refer to the published bytes. The license column records distribution terms for the included material, without relicensing external dependencies.
+- The v0.4.0 release started at the public v0.3.0 tree. Version 0.5.0 builds on that release. The full private history and its commits are excluded. [FILE_REVIEW.csv](FILE_REVIEW.csv) covers every tracked file except itself, including inherited files. Digests refer to the published bytes. The license column records distribution terms for the included material, without relicensing external dependencies.
 - Historical snapshots were matched to project records by digest with line endings normalized. P10 worker projections and P13 transfer joins are derived records. The [P15 corpus](research/history/p15/source/corpus.txt) contains 16 project-written passages. Its original [plan](research/history/p15/source/plan.sha256) pins the text, token IDs and thresholds.
 - The engineering review checked origin, attribution markers, dependency boundaries, embedded identifiers, endpoints and paths. A supplementary source comparison checked consecutive windows of six non-comment lines with whitespace removed and at least 110 bytes against the installed vLLM, Triton, Transformers, NIXL and Torch distributions and the upstream proxy and grouped GEMM example. No matching windows were found. Shorter fragments, other upstream versions and semantic adaptations may evade this check.
 - Request IDs and process IDs are pseudonyms. The public data retain run IDs, event clock readings, durations, counts, error values and unsuccessful cases. The research host's paths and mirror URLs were removed. Historical source snapshots are for inspection. Only run documented entry points in isolated directories.

@@ -1,0 +1,11 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain matrix multiplication in one sentence."
+      }
+    ],
+    "max_tokens": 32
+  }
+]

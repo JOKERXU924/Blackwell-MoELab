@@ -1,0 +1,18 @@
+{
+  "warmup": 4,
+  "concurrency": 4,
+  "requests": 36,
+  "rounds": 3,
+  "mode": "closed",
+  "timing": "ids",
+  "endpoint": "completions",
+  "temperature": 0,
+  "ignore_eos": true,
+  "timeout_s": 30,
+  "max_lag_ms": 10,
+  "slo_ms": {
+    "ttft": 350,
+    "tpot": 35,
+    "e2e": 1500
+  }
+}

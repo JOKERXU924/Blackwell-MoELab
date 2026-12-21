@@ -1,5 +1,7 @@
 # Blackwell-MoELab · 研究证据与交接 / Evidence map
 
+[v0.5.0 通用基准工具](benchmark/README.zh-CN.md) · [New measurements and invalid pilot](benchmark/RESULTS.md)
+
 [离线索引](research/index.html) · [中文复测](research/README.zh-CN.md) · [Reproduction](research/README.md) · [文件摘要](research/manifest.csv)
 
 公开标签覆盖 [EP2](README.md)、[原生引擎](engine/README.md) 和 [算子实验室](operators/README.md)。[v0.4.0](RELEASE_AUDIT.md) 新增 [P04 KV 生命周期](kv/README.zh-CN.md)、P08、P11、P15 夹具及历史资料。离线审计不等于在新环境中复现全部系统。表中“历史”表示沿用已有记录。Archived sources and historical observations are labeled separately from executable reproductions.

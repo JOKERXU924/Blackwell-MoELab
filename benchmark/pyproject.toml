@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moelab-bench"
+version = "0.5.0"
+description = "CUDA matrix and streaming inference benchmarks with offline replay"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.optional-dependencies]
+llm = ["aiohttp>=3.9,<4"]
+gpu = ["torch>=2.4"]
+
+[project.scripts]
+moelab-bench = "moelab_bench.__main__:main"
+
+[tool.setuptools]
+packages = ["moelab_bench"]

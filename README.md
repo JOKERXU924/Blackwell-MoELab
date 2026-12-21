@@ -1,9 +1,10 @@
 # Blackwell-MoELab
 
-**v0.4.0** · [License and privacy review](RELEASE_AUDIT.md) · [File inventory](FILE_REVIEW.csv) · [Additional research and limitations](RESEARCH.md) · [KV lifecycle](kv/README.md) · [Export and grouped experts](research/README.md)
+**v0.5.0** · [MoELab Bench](benchmark/README.md) · [License and privacy review](RELEASE_AUDIT.md) · [File inventory](FILE_REVIEW.csv) · [Additional research and limitations](RESEARCH.md) · [KV lifecycle](kv/README.md) · [Export and grouped experts](research/README.md)
 
 |Module|Model|Start here|
 |---|---|---|
+|v0.5.0 · MoELab Bench|CUDA matmul and streaming completions/chat|[Standalone CLI](benchmark/README.md) · [Protocol](benchmark/PROTOCOL.md) · [Measurements](benchmark/RESULTS.md)|
 |v0.4.0 · KV slots, export and grouped experts|Qwen3-0.6B FP32, OLMoE BF16|[KV lifecycle](kv/README.md) · [Reproduce](research/README.md) · [Evidence](RESEARCH.md)|
 |v0.3.0 · CUDA operator lab · one GPU|Qwen3-0.6B shapes, FP32 and FP16 inputs|[Reproduce](operators/README.md) · [Results and model rejection](operators/RESULTS.md)|
 |v0.2.0 · Native C++/CUDA, one GPU|Qwen3-0.6B FP32|[Build, test and benchmark](engine/README.md) · [Results](engine/RESULTS.md)|

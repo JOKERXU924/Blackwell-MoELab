@@ -1,9 +1,10 @@
 # Blackwell-MoELab
 
-**v0.4.0** · [许可与脱敏审查](RELEASE_AUDIT.md) · [逐文件清单](FILE_REVIEW.csv) · [研究交接与限制](RESEARCH.md) · [KV 生命周期](kv/README.zh-CN.md) · [权重转换和专家复测](research/README.zh-CN.md)。
+**v0.5.0** · [通用基准框架](benchmark/README.zh-CN.md) · [许可与脱敏审查](RELEASE_AUDIT.md) · [逐文件清单](FILE_REVIEW.csv) · [研究交接与限制](RESEARCH.md) · [KV 生命周期](kv/README.zh-CN.md) · [权重转换和专家复测](research/README.zh-CN.md)。
 
 |模块|模型|入口|
 |---|---|---|
+|v0.5.0 · MoELab Bench|CUDA 矩阵乘与流式推理服务|[独立安装](benchmark/README.zh-CN.md) · [计时规范](benchmark/PROTOCOL.md) · [实测](benchmark/RESULTS.md)|
 |v0.4.0 · KV 管理、流式转换和分组专家|Qwen3-0.6B FP32、OLMoE BF16|[KV 测试](kv/README.zh-CN.md) · [复现](research/README.zh-CN.md) · [证据索引](RESEARCH.md)|
 |v0.3.0 · 单卡 CUDA 算子实验室|Qwen3-0.6B 形状，FP32 与 FP16 输入|[一键复现](operators/README.zh-CN.md) · [实测和整模超差](operators/RESULTS.md)|
 |v0.2.0 · 单卡 C++/CUDA 引擎|Qwen3-0.6B FP32|[一键构建与验证](engine/README.zh-CN.md) · [实测报告](engine/RESULTS.md)|

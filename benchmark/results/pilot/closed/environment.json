@@ -1,0 +1,30 @@
+{
+  "run_id": "7939e8747dbd45bf",
+  "version": "0.5.0",
+  "kind": "llm",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "config_sha256": "d654125465833a212c1fb80a1045db631f24d0ccc701306ea20ae2e74a740a31",
+  "workload_sha256": "f9df193b62ed99c8e041e346e200552526db597a86f02af604e77863f7585535",
+  "model_sha256": "bd515ea85eeac938029285df77f4b4363a002965566d4506b4a483b1c7d18d39",
+  "aiohttp": "3.14.5",
+  "warmup": [
+    {
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "status": "ok",
+      "http": 200
+    }
+  ],
+  "samples_sha256": "6d5e6a71abe4327a57f509aa4ed0dc5a49b6b7367734a20afc2476e5654373f6"
+}

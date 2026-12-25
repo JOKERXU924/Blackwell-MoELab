@@ -1,0 +1,5 @@
+        /*0480*/                   QMMA.16832.F32.E4M3.E4M3 R12, R12, R18, RZ                     &req={2}                 ?WAIT8_END_GROUP;  /* 0x000000120c0c727a */
+        /*04d0*/                   QMMA.16832.F32.E4M3.E4M3 R8, R8, R16, R12                      &req={3}                 ?WAIT5_END_GROUP;  /* 0x000000100808727a */
+        /*0820*/                   QMMA.16832.F32.E4M3.E4M3 R8, R12, R30, R8                      &req={4}                 ?WAIT15_END_GROUP; /* 0x0000001e0c08727a */
+        /*0840*/                   QMMA.16832.F32.E4M3.E4M3 R8, R16, R26, R8                      &req={2}                 ?trans1;           /* 0x0000001a1008727a */
+        /*0b90*/                   QMMA.16832.F32.E4M3.E4M3 R8, R16, R24, R8                      &req={2}                 ?WAIT15_END_GROUP; /* 0x000000181008727a */

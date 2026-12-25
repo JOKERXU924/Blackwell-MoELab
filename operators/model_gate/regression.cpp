@@ -23,6 +23,8 @@ pair<double, double> tolerance(string s) {
       return {1e-4, 5e-5};
   return {5e-5, 3e-5};
 }
+#include <chrono>
+#include "../../runtime/ordered_bench.inc"
 int main(int argc, char **argv) {
   using json = nlohmann::json;
   if (argc != 6)
@@ -32,6 +34,7 @@ int main(int argc, char **argv) {
   load_table(argv[2]);
   int baseline = stoi(argv[3]), candidate = stoi(argv[4]);
   Weights w(argv[1]);
+  if(candidate==4)return replay_wall(p,w,argv[5]);
   Model a(w, 64), b(w, 64);
   ofstream log(argv[5]);
   log.exceptions(ios::failbit | ios::badbit);

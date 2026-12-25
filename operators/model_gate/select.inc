@@ -1,4 +1,5 @@
 #include <map>
+#include "../../runtime/ordered.cuh"
 int backend = 0;
 int replacements = 0;
 map<string, int> table;
@@ -17,6 +18,15 @@ void select_call(cublasHandle_t handle, Call d, const float *w,
                  const float *x, float *y) {
   if (!d.trans || d.batch != 1 || backend == 0 || backend == 2) {
     d.invoke(handle, w, x, y);
+    return;
+  }
+  if (backend == 3) {
+    auto it=table.find(d.id());
+    if (it!=table.end() && it->second && (d.n==1||d.n==7||(d.n==32&&d.m==3072&&d.k==1024))
+        && d.k%256==0 && d.lda==d.k && d.ldb==d.k && d.ldc==d.m) {
+      ordered_projection<<<(d.n*d.m+7)/8,256>>>(w,x,y,d.n,d.m,d.k);
+      replacements++;
+    } else d.invoke(handle,w,x,y);
     return;
   }
   if (backend == 1) {

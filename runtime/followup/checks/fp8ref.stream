@@ -1,0 +1,4 @@
+{"active":0,"block":4,"fp8_calls":0,"free":32,"mode":"fp8ref","model":"qwen3","pages":32,"reserved":0,"w4_calls":0,"w4_fused":0,"waiting":0}
+{"generation":1,"id":"x"}
+{"events":[{"accepted":0,"committed":5,"count":5,"generation":1,"id":"x","pages":[31,30],"phase":"prefill","proposed":0,"rollback":0,"token":60,"tokens":[60]}],"routes":[],"rows":5,"state":{"active":1,"block":4,"fp8_calls":196,"free":30,"mode":"fp8ref","model":"qwen3","pages":32,"reserved":2,"w4_calls":0,"w4_fused":0,"waiting":0}}
+{"events":[{"accepted":0,"committed":6,"count":1,"finish":"length","generation":1,"id":"x","pages":[31,30],"phase":"decode","proposed":0,"rollback":0,"token":284,"tokens":[284]}],"routes":[],"rows":1,"state":{"active":0,"block":4,"fp8_calls":392,"free":32,"mode":"fp8ref","model":"qwen3","pages":32,"reserved":0,"w4_calls":0,"w4_fused":0,"waiting":0}}

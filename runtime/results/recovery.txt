@@ -1,0 +1,6 @@
+draft 0 [0, 0, 0]
+draft 5 [52, 47, 5]
+worker recovery ConnectionError
+cold failover 0 1
+recovered 4 24 1
+reopened 4 24

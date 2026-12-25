@@ -1,0 +1,104 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoELab / 推理控制台</title>
+<style>
+*{box-sizing:border-box}body{background:#0c1321;color:#dfeafa;font:15px system-ui;margin:0 auto;padding:24px;max-width:1260px}
+header,.line{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{justify-content:space-between;margin-bottom:22px}
+h1{font-size:23px;letter-spacing:-.5px}h2{font-size:16px;margin:0 0 14px}
+section,.tile{padding:20px;background:#131f32;border:1px solid #283b54;border-radius:14px;min-width:0}
+.wrap,.tiles{display:grid;gap:14px;margin:14px 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+small,label,summary{color:#92aac8}strong{display:block;font-size:24px;margin-top:7px}
+button,input,textarea,select{font:inherit;color:inherit;border:1px solid #374f6d;border-radius:7px;padding:9px;background:#0f192b}
+button{cursor:pointer}button:hover{border-color:#54e2c4}.accent{background:#54e2c4;color:#052921;font-weight:600}
+input[type=number]{width:84px}textarea{width:100%;resize:vertical;margin-bottom:10px}label input{display:block;margin-top:5px}
+canvas{width:100%;height:auto;display:block;margin:12px 0}#status{color:#59e4c6}#jobs{max-height:350px;overflow:auto}
+.job{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #293b56;padding:7px 0;gap:8px}.job span{flex:1;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#aad4ff;max-height:230px;overflow:auto}
+</style>
+<header><h1>MoELab <small> / 推理控制台</small></h1><div class=line><span id=status>未连接</span><input id=key type=password placeholder="本地管理密钥" autocomplete=off><button id=connect class=accent>连接</button></div></header>
+<div class=line><label>模型 <select id=model></select></label><button id=start>加载</button><button id=stop>空闲卸载</button></div>
+<div id=tiles class=tiles></div>
+<div class=wrap>
+<section><h2>请求调度</h2><select id=format aria-label="Input"><option value=ids>Token IDs</option><option value=text>文本 · 不加模板</option></select><textarea id=prompt rows=3 aria-label="token IDs">17,15,14499,404,253</textarea>
+<div class=line><label>生成上限<input id=cap type=number value=24 min=1></label><label>草稿长度<input id=draft type=number min=0 max=8 value=0></label><label>位置偏移<input id=offset type=number value=0 min=0></label></div>
+<p><button id=submit class=accent>提交请求</button> <button id=inspect>刷新输出</button></p><pre id=output>在右侧选择请求查看输出</pre></section>
+<section><h2>最近请求</h2><div id=jobs></div></section>
+<section><h2>每轮耗时 · ms</h2><canvas id=chart width=720 height=270></canvas><small id=chartText></small></section>
+<section><h2>物理页占用</h2><canvas id=cache width=720 height=270></canvas><small>最近 64 轮 · 已用页 / 总页数</small></section>
+</div>
+<section><div class=line><h2>专家路由 · 每层分支计数</h2><button id=load>导入 JSON</button><input type=file id=file accept=".json" hidden><button id=live>实时</button></div><canvas id=heat width=1120 height=340></canvas><small id=detail>支持任意非负整数矩阵 [layer][expert]。悬停查看计数。</small></section>
+<script>
+const el=id=>document.getElementById(id)
+let key="", current="",timer=null, imported=false, matrix=[]
+async function api(url,method="GET",body){
+ const r=await fetch(url,{method,headers:{...(el("model").value?{"X-Model":el("model").value}:{}),"Authorization":"Bearer "+key,"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined})
+ if(!r.ok)throw Error("HTTP "+r.status)
+ return r.json()
+}
+function node(tag,text){const n=document.createElement(tag);n.textContent=text;return n}
+function fail(e){el("status").textContent=e.message}
+function plot(id,a,limit){
+ const c=el(id),g=c.getContext("2d");g.clearRect(0,0,c.width,c.height)
+ const max=limit||Math.max(1,...a);g.fillStyle="#8ca4c1";g.font="20px monospace";g.fillText(max.toFixed(1),5,20)
+ g.strokeStyle="#5adbbd";g.lineWidth=3;g.beginPath()
+ a.forEach((v,i)=>{let x=12+i*695/Math.max(1,a.length-1),y=255-218*v/max;g.lineTo(x,y);g.fillStyle="#91baff";g.fillRect(x-2,y-2,5,5)})
+ g.stroke()
+}
+function heat(m){
+ const c=el("heat"),g=c.getContext("2d");g.clearRect(0,0,c.width,c.height);matrix=m
+ if(!m.length){g.fillStyle="#9eb4d2";g.font="24px system-ui";g.fillText("等待 MoE 前向数据，或导入本地矩阵",30,140);return}
+ const max=Math.max(1,...m.map(row=>Math.max(...row))),w=c.width/m[0].length,h=c.height/m.length
+ m.forEach((row,i)=>row.forEach((v,j)=>{g.fillStyle="hsl("+(220-60*v/max)+" 72% "+(16+50*v/max)+"%)";g.fillRect(j*w,i*h,Math.max(w-1,1),Math.max(h-1,1))}))
+}
+el("heat").onmousemove=e=>{
+ if(!matrix.length)return
+ const i=Math.floor(e.offsetY/e.target.clientHeight*matrix.length),j=Math.floor(e.offsetX/e.target.clientWidth*matrix[0].length)
+ el("detail").textContent="层 "+i+" · 专家 "+j+" · 分支 "+matrix[i]?.[j]
+}
+async function inspect(){
+ if(!current)return
+ const job=await api("/jobs/"+current)
+ if(job.tokens.length){
+  try{job.text=(await api("/tokenize","POST",{tokens:job.tokens})).text}
+  catch{job.text="无可用分词器"}
+ }
+ if(current===job.id)el("output").textContent=JSON.stringify(job,null,2)
+}
+async function update(){
+ const x=await api("/state"),s=x.state,m=x.metrics
+ if(!el("model").options.length)for(const id of x.models)el("model").add(new Option(id,id))
+ if(el("model").value!==x.selected)return
+ el("status").textContent=!x.loaded?"已卸载":x.ready?s.model+" · "+s.mode:"正在启动 / 恢复"
+ const cards={"GPU":x.device??"默认","活跃":s.active,"排队":s.waiting,"空闲页":s.free??"—","混合批次":m.mixed,"输出 token":m.outputs,"接受 / 提议":m.accepted+"/"+m.proposed,"重启":x.restarts}
+ el("tiles").replaceChildren(...Object.entries(cards).map(([k,v])=>{let t=node("div","");t.className="tile";t.append(node("small",k),node("strong",v??"—"));return t}))
+ el("jobs").replaceChildren(...x.jobs.map(([id,status])=>{
+ let row=node("div","");row.className="job";let b=node("button","查看")
+ b.onclick=()=>{current=id;inspect().catch(fail)};row.append(node("span",id),node("small",status),b)
+ if(["queued","active"].includes(status)){let stop=node("button","取消");stop.onclick=()=>api("/jobs/"+id,"DELETE").then(inspect).catch(fail);row.append(stop)}return row}))
+ const h=x.history;plot("chart",h.map(y=>y.ms));plot("cache",h.filter(y=>y.used!==null).map(y=>y.used),s.pages)
+ el("chartText").textContent=h.length?"最近一轮 "+h.at(-1).ms+" ms · "+h.at(-1).batch+" 请求 · "+h.at(-1).rows+" token":"等待请求"
+ if(!imported)heat(h.at(-1)?.routes||[])
+ await inspect()
+}
+el("model").onchange=()=>{current="";imported=false;el("output").textContent="";update().catch(fail)}
+for(const name of ["start","stop"])el(name).onclick=()=>api("/models/"+name,"POST").then(update).catch(fail)
+el("connect").onclick=()=>{key=el("key").value;el("key").value="";clearInterval(timer);update().catch(fail);timer=setInterval(()=>update().catch(fail),1200)}
+el("submit").onclick=async()=>{try{
+ const selected=el("model").value
+ const value=el("prompt").value
+ if(!value.trim())throw Error("请输入请求")
+ const tokens=el("format").value==="text"?(await api("/tokenize","POST",{text:value})).tokens:value.trim().split(/[ ,\n]+/).map(Number)
+ if(!tokens.every(Number.isSafeInteger))throw Error("需要整数 ID")
+ if(selected!==el("model").value)throw Error("模型已更换，请重新提交")
+ current=crypto.randomUUID()
+ await api("/jobs","POST",{id:current,tokens,max_tokens:+el("cap").value,draft:+el("draft").value,offset:+el("offset").value});await update()
+}catch(e){fail(e)}}
+el("inspect").onclick=()=>inspect().catch(fail);el("load").onclick=()=>el("file").click();el("live").onclick=()=>{imported=false}
+el("file").onchange=async e=>{try{
+ const f=e.target.files[0];if(f.size>2000000)throw Error("文件过大")
+ const m=JSON.parse(await f.text())
+ if(!Array.isArray(m)||!m.length||m.length>512||!m.every(r=>Array.isArray(r)&&r.length>0&&r.length<=1024&&r.length===m[0].length&&r.every(v=>Number.isSafeInteger(v)&&v>=0)))throw Error("无效矩阵")
+ imported=true;heat(m)
+}catch(e){fail(e)}}
+heat([])
+</script></html>

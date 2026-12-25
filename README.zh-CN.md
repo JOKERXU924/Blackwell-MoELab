@@ -1,9 +1,43 @@
 # Blackwell-MoELab
 
-**v0.5.0** · [通用基准框架](benchmark/README.zh-CN.md) · [许可与脱敏审查](RELEASE_AUDIT.md) · [逐文件清单](FILE_REVIEW.csv) · [研究交接与限制](RESEARCH.md) · [KV 生命周期](kv/README.zh-CN.md) · [权重转换和专家复测](research/README.zh-CN.md)。
+**v0.6.0** · [English](README.md) · [复测报告](runtime/FOLLOWUP.zh-CN.md) · [复现命令](runtime/FOLLOWUP.md) · [发布审查](RELEASE_AUDIT.md) · [逐文件清单](FILE_REVIEW.csv)
+
+在双 RTX 5090 上研究有限显存下的推理正确性和服务容量。独立 CUDA 推理、可选的一致性程序、TensorRT 和 vLLM EP2 分开运行。图中虚线表示可选后端。
+
+```mermaid
+flowchart TB
+    B["Browser / HTTP"] --> S["Local supervisor · SQLite WAL"]
+    S --> Q["GPU 0 · Qwen3"]
+    S --> O["GPU 1 · OLMoE"]
+    Q --> N["C++ / CUDA · paged KV"]
+    O --> N
+    Q -.-> C["Optional ATen + cuBLASLt · FP8 / INT4"]
+    S -.-> T["Separate TensorRT-LLM worker"]
+    E["vLLM · OLMoE EP2"] --> R["Two-rank replay and capacity"]
+    N --> V["Tensor checks and failure tests"]
+    C --> V
+    T --> V
+```
+
+|实验|实测结果|边界|
+|---|---|---|
+|[BF16 EP2](results/points.csv)|11 → 15 请求/秒|同机共享内存设置，16 请求/秒未通过|
+|[FP32 教师轨迹](runtime/followup/ordered-times.csv)|cuBLAS 103.87 ms，自研 119.89 ms|9 次中位数，自研慢 15.4%|
+|[仅 MLP FP8](runtime/followup/quality/fp8mlp.json)|KL 0.01168，PPL 比值 0.9844|504 个预测位置，显存采样峰值 2446 MiB|
+|[单机故障注入](runtime/followup/soak.jsonl)|2,517 完成，328 取消，4 次重启|300.54 秒，完成请求无分叉|
+
+原手写 FP8 仍有分叉。全投影 FP8 和 INT4 未达到全部质量目标。跨机 RDMA 未验证。无需 GPU 即可运行以下命令核对归档数据。
+
+```bash
+python verify_distribution.py
+python runtime/review.py
+python runtime/verify_followup.py
+python -m unittest discover -q
+```
 
 |模块|模型|入口|
 |---|---|---|
+|v0.6.0 · 分页推理、量化与本机恢复|Qwen3、OLMoE|[使用说明](runtime/README.zh-CN.md) · [结果](runtime/FOLLOWUP.zh-CN.md)|
 |v0.5.0 · MoELab Bench|CUDA 矩阵乘与流式推理服务|[独立安装](benchmark/README.zh-CN.md) · [计时规范](benchmark/PROTOCOL.md) · [实测](benchmark/RESULTS.md)|
 |v0.4.0 · KV 管理、流式转换和分组专家|Qwen3-0.6B FP32、OLMoE BF16|[KV 测试](kv/README.zh-CN.md) · [复现](research/README.zh-CN.md) · [证据索引](RESEARCH.md)|
 |v0.3.0 · 单卡 CUDA 算子实验室|Qwen3-0.6B 形状，FP32 与 FP16 输入|[一键复现](operators/README.zh-CN.md) · [实测和整模超差](operators/RESULTS.md)|

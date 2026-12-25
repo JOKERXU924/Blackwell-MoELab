@@ -1,0 +1,39 @@
+W8A8 m=1 n=33 k=1024 max_abs=0.000134032
+W8A8 m=7 n=33 k=1024 max_abs=0.000145808
+W8A8 m=17 n=33 k=1024 max_abs=0.000148577
+W8A8 m=32 n=33 k=1024 max_abs=0.000142217
+{'active': 0, 'block': 4, 'fp8_calls': 0, 'free': 8, 'mode': 'fp32', 'model': 'qwen3', 'pages': 8, 'reserved': 0, 'w4_calls': 0, 'waiting': 0} 15
+{'logits': 0, 'kv': 0, 'top1': 0}
+{'active': 0, 'block': 4, 'fp8_calls': 0, 'free': 8, 'mode': 'fp32', 'model': 'olmoe', 'pages': 8, 'reserved': 0, 'w4_calls': 0, 'waiting': 0} 15
+{'logits': 0, 'kv': 0, 'top1': 0}
+draft 0 [0, 0, 0]
+draft 5 [52, 47, 5]
+HTTP PASS qwen3 [60, 284, 220, 16]
+page sizes 4 and 17, S=133, bitwise KV and logits 9
+HTTP PASS olmoe [4473, 273, 247, 346]
+{"rank": 0, "bytes": 2064384, "ms": 50.255149, "tokens": [15, 15, 15, 15, 15, 15, 15, 15], "path": "local NCCL", "recomputed_prompt": 0}
+{"rank": 1, "bytes": 2064384, "ms": 50.340068, "tokens": [15, 15, 15, 15, 15, 15, 15, 15], "path": "local NCCL", "recomputed_prompt": 0}
+{"active":0,"block":4,"fp8_calls":0,"free":32,"mode":"w8a8","model":"qwen3","pages":32,"reserved":0,"w4_calls":0,"waiting":0}
+{"generation":1,"id":"x"}
+{"events":[{"accepted":0,"committed":5,"count":5,"generation":1,"id":"x","pages":[31,30],"phase":"prefill","proposed":0,"rollback":0,"token":60,"tokens":[60]}],"routes":[],"rows":5,"state":{"active":1,"block":4,"fp8_calls":196,"free":30,"mode":"w8a8","model":"qwen3","pages":32,"reserved":2,"w4_calls":0,"waiting":0}}
+{"events":[{"accepted":0,"committed":6,"count":1,"finish":"length","generation":1,"id":"x","pages":[31,30],"phase":"decode","proposed":0,"rollback":0,"token":284,"tokens":[284]}],"routes":[],"rows":1,"state":{"active":0,"block":4,"fp8_calls":392,"free":32,"mode":"w8a8","model":"qwen3","pages":32,"reserved":0,"w4_calls":0,"waiting":0}}
+projections 392 outside 0 peak 0.025390625
+awq 196 238551040
+gptq 196 238551040
+{'active': 0, 'block': 4, 'fp8_calls': 1372, 'free': 8, 'mode': 'w8a8', 'model': 'qwen3', 'pages': 8, 'reserved': 0, 'w4_calls': 0, 'waiting': 0} 15
+{'logits': 5008596, 'kv': 5075143, 'top1': 5}
+REJECTED w8a8 reference=fp32
+{'active': 0, 'block': 4, 'fp8_calls': 1372, 'free': 8, 'mode': 'w8a8', 'model': 'qwen3', 'pages': 8, 'reserved': 0, 'w4_calls': 0, 'waiting': 0} 15
+{'logits': 4849281, 'kv': 3611476, 'top1': 3}
+REJECTED w8a8 reference=same
+{'active': 0, 'block': 4, 'fp8_calls': 0, 'free': 8, 'mode': 'awq', 'model': 'qwen3', 'pages': 8, 'reserved': 0, 'w4_calls': 1372, 'waiting': 0} 15
+{'logits': 5012174, 'kv': 5093519, 'top1': 10}
+REJECTED awq reference=fp32
+{'active': 0, 'block': 4, 'fp8_calls': 0, 'free': 8, 'mode': 'awq', 'model': 'qwen3', 'pages': 8, 'reserved': 0, 'w4_calls': 1372, 'waiting': 0} 15
+{'logits': 0, 'kv': 6, 'top1': 0}
+REJECTED awq reference=same
+{'active': 0, 'block': 4, 'fp8_calls': 0, 'free': 8, 'mode': 'gptq', 'model': 'qwen3', 'pages': 8, 'reserved': 0, 'w4_calls': 1372, 'waiting': 0} 15
+{'logits': 5012342, 'kv': 5096047, 'top1': 15}
+REJECTED gptq reference=fp32
+{'active': 0, 'block': 4, 'fp8_calls': 0, 'free': 8, 'mode': 'gptq', 'model': 'qwen3', 'pages': 8, 'reserved': 0, 'w4_calls': 1372, 'waiting': 0} 15
+{'logits': 0, 'kv': 0, 'top1': 0}

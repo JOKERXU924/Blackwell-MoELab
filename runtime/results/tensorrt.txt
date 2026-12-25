@@ -1,0 +1,4 @@
+[12/22/2026-10:20:53] [TRT-LLM] [I] Using LLM with TensorRT backend
+[TensorRT-LLM][INFO] Engine load time 1088 ms
+[TensorRT-LLM][INFO] Number of tokens per block: 32.
+[TensorRT-LLM][INFO] [MemUsageChange] Allocated 0.44 GiB for max tokens in paged KV cache (4096).

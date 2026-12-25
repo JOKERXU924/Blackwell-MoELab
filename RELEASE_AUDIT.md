@@ -1,6 +1,12 @@
-# v0.5.0 · Scope, attribution and public data
+# v0.6.0 · Scope, attribution and public data
 
 [File-by-file inventory](FILE_REVIEW.csv) · [Research map](RESEARCH.md) · [中文复测](research/README.zh-CN.md) · [Reproduce](research/README.md)
+
+## v0.6.0 · Inference runtime
+
+The new runtime and model-gate extensions are project code under Apache-2.0. The generated RoPE table and MIT-licensed nlohmann JSON header come from the existing engine. See NOTICE and the original header. AWQ and GPTQ are project-specific experiments in activation scaling and Hessian error feedback. No upstream quantizer source, GPU binary, model, tokenizer, SDK or environment is distributed. External dependencies retain their original terms, including PyTorch/ATen, NVIDIA CUDA, cuBLASLt, TensorRT, TensorRT-LLM, NCCL, Transformers, tokenizers, safetensors, NumPy, aiohttp and Firefox.
+
+The public records include token IDs from project fixtures and a checked-in evaluation passage, synthetic job identifiers, numerical measurements, package versions, kernel names and sanitized error summaries. No customer conversation, host login, private network address, database or raw activation dump is needed. For scope and known negative results see [the follow-up](runtime/FOLLOWUP.md). The MoELab Bench package remains at 0.5.0. The root EP2 Python package keeps its own version.
 
 ## v0.5.0 · MoELab Bench
 

@@ -1,0 +1,3 @@
+HTTP PASS qwen3 [60, 284, 220, 16]
+page sizes 4 and 17, S=133, bitwise KV and logits 9
+HTTP PASS olmoe [4473, 273, 247, 346]

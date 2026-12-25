@@ -1,9 +1,43 @@
 # Blackwell-MoELab
 
-**v0.5.0** · [MoELab Bench](benchmark/README.md) · [License and privacy review](RELEASE_AUDIT.md) · [File inventory](FILE_REVIEW.csv) · [Additional research and limitations](RESEARCH.md) · [KV lifecycle](kv/README.md) · [Export and grouped experts](research/README.md)
+**v0.6.0** · [中文](README.zh-CN.md) · [Runtime and reproduction](runtime/FOLLOWUP.md) · [Release audit](RELEASE_AUDIT.md) · [File inventory](FILE_REVIEW.csv)
+
+Inference correctness and serving capacity on two RTX 5090 GPUs. The native engine, consistency build, TensorRT adapter and vLLM EP2 experiments run separately. Dashed edges show optional backends.
+
+```mermaid
+flowchart TB
+    B["Browser / HTTP"] --> S["Local supervisor · SQLite WAL"]
+    S --> Q["GPU 0 · Qwen3"]
+    S --> O["GPU 1 · OLMoE"]
+    Q --> N["C++ / CUDA · paged KV"]
+    O --> N
+    Q -.-> C["Optional ATen + cuBLASLt · FP8 / INT4"]
+    S -.-> T["Separate TensorRT-LLM worker"]
+    E["vLLM · OLMoE EP2"] --> R["Two-rank replay and capacity"]
+    N --> V["Tensor checks and failure tests"]
+    C --> V
+    T --> V
+```
+
+|Experiment|Measurement|Scope|
+|---|---|---|
+|[BF16 EP2](results/points.csv)|11 → 15 requests/s|Same-host shared-memory setting. 16 requests/s failed|
+|[FP32 teacher replay](runtime/followup/ordered-times.csv)|cuBLAS 103.87 ms, custom 119.89 ms|Median of nine runs. Custom was 15.4% slower|
+|[MLP-only FP8](runtime/followup/quality/fp8mlp.json)|KL 0.01168, PPL ratio 0.9844|504 predictions, sampled peak 2446 MiB|
+|[Local fault injection](runtime/followup/soak.jsonl)|2,517 completed, 328 cancelled, four restarts|300.54 s, no divergence in completed jobs|
+
+The original PTX FP8 path still diverges. Full-projection FP8 and INT4 missed quality targets. Cross-host RDMA remains unverified. Check the saved evidence without a GPU using the commands below.
+
+```bash
+python verify_distribution.py
+python runtime/review.py
+python runtime/verify_followup.py
+python -m unittest discover -q
+```
 
 |Module|Model|Start here|
 |---|---|---|
+|v0.6.0 · Paged inference, quantization and recovery|Qwen3, OLMoE|[Runtime](runtime/README.md) · [Validation](runtime/FOLLOWUP.md)|
 |v0.5.0 · MoELab Bench|CUDA matmul and streaming completions/chat|[Standalone CLI](benchmark/README.md) · [Protocol](benchmark/PROTOCOL.md) · [Measurements](benchmark/RESULTS.md)|
 |v0.4.0 · KV slots, export and grouped experts|Qwen3-0.6B FP32, OLMoE BF16|[KV lifecycle](kv/README.md) · [Reproduce](research/README.md) · [Evidence](RESEARCH.md)|
 |v0.3.0 · CUDA operator lab · one GPU|Qwen3-0.6B shapes, FP32 and FP16 inputs|[Reproduce](operators/README.md) · [Results and model rejection](operators/RESULTS.md)|

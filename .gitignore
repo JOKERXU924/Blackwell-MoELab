@@ -10,3 +10,6 @@ dist/
 *.safetensors
 *.pt
 *.bin
+/run-*/
+/consistent/
+*.sqlite*
